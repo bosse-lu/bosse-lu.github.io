@@ -1,102 +1,5 @@
 [
   {
-    "id": "2026-11-19-young-inventor-challenge",
-    "date": "2026-11-19",
-    "level": "5e · 4e",
-    "topic": "Young inventors",
-    "country": "USA",
-    "flag": "usa",
-    "emoji": "🎲",
-    "title": "Young inventors win prizes for their games",
-    "lead": "In the USA, a competition gives prizes to children and teenagers who invent new toys and games.",
-    "body": [
-      "Do you like board games? Do you have ideas for new ones? In the USA, young people can enter a competition called the Young Inventor Challenge. On 7 November 2026, the winners got their awards at the Chicago Toy & Game Fair, in Illinois.",
-      "This year, there were nearly 250 inventions from 7 countries, for example the USA, Canada, Spain and South Korea. The inventors were aged 6 to 18. Experts from the toy industry worked for almost 300 hours to choose the best games.",
-      "Julia Black, from Massachusetts, is in 8th grade, like a pupil in 4e in France. Her game won the prize for the most innovative idea. It is a matching game with bird calls, the songs of birds. And it is for everybody: blind and sighted players can play together!",
-      "Younger children won prizes too. William Safianoff, a 5th grader from Connecticut, invented a game about monarch butterflies, and Vidal Opanuga, from Canada, won a prize for his game, Elementiq."
-    ],
-    "keywords": [
-      [
-        "invent",
-        "inventer"
-      ],
-      [
-        "competition",
-        "concours"
-      ],
-      [
-        "winners",
-        "gagnants"
-      ],
-      [
-        "awards",
-        "prix, récompenses"
-      ],
-      [
-        "nearly",
-        "presque"
-      ],
-      [
-        "toy industry",
-        "industrie du jouet"
-      ],
-      [
-        "innovative",
-        "innovant, nouveau"
-      ],
-      [
-        "blind",
-        "aveugles"
-      ],
-      [
-        "sighted",
-        "voyants"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Where did the winners get their awards?",
-        "options": [
-          "In New York",
-          "In Canada",
-          "At a toy and game fair in Illinois"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "How many inventions were there this year?",
-        "options": [
-          "Nearly 250",
-          "About 25",
-          "More than 2,500"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "Who can play Julia Black's game?",
-        "options": [
-          "Only adults",
-          "Blind and sighted players together",
-          "Only birds"
-        ],
-        "answer": 1
-      }
-    ],
-    "turn": "Invent your own game! Describe it to the class: My game is called… It is a board game / a card game / a video game. You can play it with… To win, you must…",
-    "sources": [
-      {
-        "name": "The Toy Association (USA)",
-        "date": "16 November 2026",
-        "url": "https://www.toyassociation.org/PressRoom2/News/2026-News/2026-young-inventor-challenge-honors-next-generation-of-toy-and-game-innovators.aspx"
-      },
-      {
-        "name": "The Toy Book (USA)",
-        "date": "18 November 2026",
-        "url": "https://toybook.com/young-inventor-winners-2026/"
-      }
-    ]
-  },
-  {
     "id": "2026-11-22-voyager-one-light-day",
     "date": "2026-11-22",
     "level": "5e",
@@ -295,8 +198,8 @@
     "body": [
       "Thanksgiving Day is a big holiday in the USA. Every year, on that day, millions of people watch the Macy's Thanksgiving Day Parade in New York City. Giant balloons, floats and marching bands go down the streets for about 4 kilometres. This year is special: it is the 100th parade! The first one was in 1924.",
       "But weather experts said that a big storm was coming to New York on Thursday 26 November 2026, with heavy rain and very strong winds, up to nearly 100 kilometres per hour. Giant balloons can't fly in strong winds because it is dangerous. So the organisers postponed the parade.",
-      "The new date is Saturday 28 November, at 8:30 in the morning. There will be a record number of balloons and other inflatables: 100! Some of them are new, for example Bluey, the dog from the cartoon.",
-      "In more than 100 years, the parade has never changed its day before. It only stopped for 3 years, from 1942 to 1944, during World War II."
+      "So the parade took place 2 days later, on Saturday 28 November, in the morning. It had a record number of balloons and other inflatables: 100! Some of them were new, for example Bluey, the dog from the cartoon.",
+      "In more than 100 years, the parade had never changed its day before. It only stopped for 3 years, from 1942 to 1944, during World War II."
     ],
     "keywords": [
       [
@@ -360,7 +263,7 @@
         "answer": 0
       },
       {
-        "q": "When is the new date of the parade?",
+        "q": "When did the parade finally take place?",
         "options": [
           "Friday 27 November",
           "Sunday 29 November",
@@ -380,6 +283,108 @@
         "name": "Secret NYC (USA)",
         "date": "25 November 2026",
         "url": "https://secretnyc.co/100th-macys-thanksgiving-day-parade-2026-guide-postponed-balloons/"
+      },
+      {
+        "name": "ABC7 / Associated Press (USA)",
+        "date": "28 November 2026",
+        "url": "https://abc7news.com/post/postponed-new-york-city-macys-100th-thanksgiving-day-parade-gets-do-saturday-100-balloons-1000-clowns/20094633/"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-longleat-baby-hippo",
+    "date": "2026-11-29",
+    "level": "5e",
+    "topic": "Animals",
+    "country": "England",
+    "flag": "england",
+    "emoji": "🦛",
+    "title": "A baby hippo at Longleat!",
+    "lead": "For the first time in more than 40 years, a baby hippo was born at Longleat Safari Park, in England.",
+    "body": [
+      "Longleat is a safari park in Wiltshire, in the south-west of England. Visitors drive their cars through the park and see wild animals. In November 2026, the keepers were very happy: a baby hippo was born! It is the first one at Longleat in more than 40 years.",
+      "The mother is called Matylda. She came from the Czech Republic in summer 2025 with her sister, Manon. Then two more hippos arrived from Whipsnade Zoo: Lola and her son, Hodor.",
+      "The birth took a few hours. The baby has no name, and the keepers don't know if it is a boy or a girl! Now it stays with its mum in the hippo house.",
+      "An adult hippo can weigh 4.5 tonnes and eat 40 kilograms of grass every day! But hippos are in danger in the wild, so every baby is important. For the keepers, it is a 'special Christmas gift'."
+    ],
+    "keywords": [
+      [
+        "keepers",
+        "soigneurs"
+      ],
+      [
+        "born",
+        "né"
+      ],
+      [
+        "came from",
+        "venait de"
+      ],
+      [
+        "arrived",
+        "sont arrivés"
+      ],
+      [
+        "birth",
+        "naissance"
+      ],
+      [
+        "weigh",
+        "peser"
+      ],
+      [
+        "grass",
+        "herbe"
+      ],
+      [
+        "in danger",
+        "en danger"
+      ],
+      [
+        "gift",
+        "cadeau"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When was the last hippo born at Longleat before this baby?",
+        "options": [
+          "More than 40 years ago",
+          "4 years ago",
+          "Last summer"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where did Matylda come from?",
+        "options": [
+          "Whipsnade Zoo",
+          "The Czech Republic",
+          "Africa"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Is the baby hippo a boy or a girl?",
+        "options": [
+          "A boy",
+          "A girl",
+          "Nobody knows yet"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Choose a name for the baby hippo and present it to the class: I think the baby hippo's name should be… because… It is a good name for a hippo because…",
+    "sources": [
+      {
+        "name": "The Independent, via AOL (UK)",
+        "date": "26 November 2026",
+        "url": "https://www.aol.com/articles/uk-safari-park-welcomes-first-160053000.html"
+      },
+      {
+        "name": "Warminster Journal (England)",
+        "date": "26 November 2026",
+        "url": "https://warminsterjournal.co.uk/longleat-hippo-calf-born/"
       }
     ]
   }
