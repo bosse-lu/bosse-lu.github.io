@@ -100,8 +100,7 @@
       <div class="sw-intro"><p>${T("Before reading, discover the article: the picture, the title and the source. Same questions as your sheet « Before reading: what is it? ».", "Avant de lire, découvre l'article : l'image, le titre et la source. Ce sont les questions de ta fiche d'anticipation.")}</p></div>
       <figure class="sw-fig">${SCENE}<figcaption>${T("The two buses of the article: the W12 and the W14, in London.", "Les deux bus de l'article : le W12 et le W14, à Londres.")}</figcaption></figure>
       <div class="sw-paper"><p class="sw-k">The article</p><p class="sw-title" lang="en">Late for school? Blame the bus!</p>
-        <p class="sw-src"><i>The Independent</i> · by Amelia Neath · Friday 4 April 2025</p>
-        <p class="sw-orig"><span class="sw-k">Original title</span> <span lang="en">“${TITLE}”</span></p></div>
+        <p class="sw-src"><i>The Independent</i> · by Amelia Neath · Friday 4 April 2025</p></div>
       ${box(1, "What is it?", ["Choose the right answer, then the clues that help you.", "Coche la bonne réponse, puis les indices qui t'aident."],
         `<p>${opts("a1", ["a poster", "a newspaper article", "a letter", "an advertisement"])}</p>
          <p class="sw-q">How do you know? <small>${T("Tick the clues, and write the element that proves it.", "Coche les indices et écris à côté l'élément qui le prouve.")}</small></p>
