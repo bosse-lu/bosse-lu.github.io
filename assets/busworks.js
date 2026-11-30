@@ -44,7 +44,7 @@
     ed: {n: 7, verbs: {changed: "d", waited: "id", arrived: "d", decided: "id", asked: "t", stopped: "t"}},
     note: {n: 8, situ: ["Tu es élève à Woodbridge High School. Ce matin, le W14 était bondé et ne s'est pas arrêté : tu as attendu 20 minutes. Écris un mot à ton professeur, Mr Kalaghan.", "This morning the W14 was crowded and didn't stop: you waited 20 minutes. Write a note to your teacher, Mr Kalaghan."],
       gaps: ["Dear Mr ", ["Kalaghan", /kalaghan/], ", I'm sorry I'm late. I ", ["waited", /^waited$/], " at the bus stop for 20 minutes, but the W14 didn't stop ", ["because", /^because$/], " it was ", ["crowded", /crowded|full/], ". It isn't my ", ["fault", /^fault$/], ": the bus ", ["hasn't", /^(hasn't|hasnt|has not)$/], " come!"],
-      checks: [["because or because of", /\bbecause\b/], ["a verb in the past (-ed)", /\b\w{3,}ed\b/], ["the present perfect (the bus hasn't come, I've missed…)", /\b(has|have|hasn't|haven't|i've|it's)\s+(not\s+)?(come|missed|been|waited|arrived|stopped|gone)\b/], ["so or That's why (★★★)", /\bso\b|that'?s why/]]},
+      checks: [["because or because of", /\bbecause\b/], ["a verb in the past (-ed)", /\b\w{3,}ed\b/], ["the present perfect (I've missed…, the bus has been late…)", /\b(has|have|hasn't|haven't|i've|it's)\s+(not\s+)?(come|missed|been|waited|arrived|stopped|gone)\b/], ["so or That's why (★★★)", /\bso\b|that'?s why/]]},
     med: {n: 9, rows: ["Où ça se passe ?", "Quel est le problème ?", "Comment réagissent les élèves ?", "Qu'est-ce qui a changé depuis ?", "Que répond TfL ? Qui a raison selon nous ?"]},
     pp: true
   } : {
@@ -77,7 +77,7 @@
       sum: ["a. The students accepted the detentions, and TfL changed the bus lines again.",
         "b. The students were angry. The deputy headteacher wrote to TfL, and now the school doesn't give detentions for bus lateness. But TfL likes the new bus lines.",
         "c. Mr Clifton gave more detentions, and the students wrote a letter to TfL."], a: 1};
-  const PP = [["3", /have often been|have been/, "+"], ["4", /haven't done|have not done|haven t done/, "-"], ["4b", /hasn't come|has not come|hasn t come/, "-"], ["6", /has stopped/, "+"]];
+  const PP = [["3", /have often been|have been/, "+"], ["4", /haven't done|have not done|haven t done/, "-"], ["4b", /has changed/, "+"], ["6", /has stopped/, "+"]];
 
   /* ---------- items counted in the progress (sequence) ---------- */
   const ITEMS = ["a1", "a2", "a5"].concat(["vb", "s1"], P2.tf.map(t => "tf" + t[0]), ["s2"], ACT.link.items.map((_, i) => "lk" + i), ACT.pp ? ["pp"] : [], ["ed", "note"]);
