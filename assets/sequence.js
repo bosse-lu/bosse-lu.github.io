@@ -63,7 +63,7 @@
       Object.assign({}, S5("write"), {total: s => s.t || 89}),
       {id: "have", href: "what-have-you-done/", art: "have", title: "Oh no, I've forgotten it!",
         what: "Nouveau : « I've forgotten my exercise book », « I haven't finished my homework ». Écoute, relie, repère, trouve toi-même la règle, puis entraîne-toi.",
-        skills: ["Present perfect", "Prétérit", "Participes passés"], key: "pp4e", total: 41},
+        skills: ["Present perfect", "Prétérit", "Participes passés"], key: "pp4e", total: 58},
       Object.assign({}, S5("excuse"), {what: "Pour finir la séquence : reprends toutes les excuses et les vraies voix des dialogues. Écoute, répète en respectant l'accent et le rythme, puis joue la scène. Ajoute un constat au present perfect dans ta scène !"})
     ]
   };

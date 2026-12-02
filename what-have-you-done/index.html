@@ -235,6 +235,19 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
 .listen{border:1px solid var(--accent);background:none;color:var(--accent);border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer}
 .listen:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .starter{font-size:.88rem;color:var(--muted);margin:0}
+.ivr{display:grid;grid-template-columns:5.5em 1fr;gap:4px 10px;padding:8px 0;border-top:1px dashed var(--line)}
+.ivr:first-child{border-top:0}
+.ivr .who{font-weight:800;font-size:.85rem;padding-top:3px}
+.ivr .who.j{color:var(--cause)} .ivr .who.m{color:var(--cons)}
+.ivr .who.c{visibility:hidden}
+.ivr .gapq{font-size:1.04rem}
+.ivr .gapq i{color:var(--muted);font-style:normal;font-size:.9em}
+.ivr .gp{display:inline-block;min-width:4.5em;border-bottom:2px dotted var(--ink);text-align:center}
+.ivr.ok .gp{border-bottom-color:var(--good);color:var(--good);font-weight:800}
+.ivr .opts,.ivr .tin{grid-column:2}
+.tin{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tin input{width:9em}
+.ivr .fb{grid-column:2;margin:0}
 .bank{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-bottom:14px}
 .bank p{margin:0;background:var(--accent-soft);border-radius:12px;padding:8px 12px;font-family:var(--display);font-size:1rem}
 .bank p.used{opacity:.45}
@@ -314,11 +327,17 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     <div id="turn" class="scn"></div>
   </section>
 
+  <section class="act" aria-labelledby="h7s">
+    <div class="step-h"><span class="step-k">Step 7</span><h2 id="h7s"><em>At the bus stop</em> · past simple or present perfect?</h2></div>
+    <div class="instr"><p class="consigne" data-fr="Ce matin, une journaliste interroge Maya, élève à Woodbridge High School, à l'arrêt du W14. Complète avec le prétérit ou le present perfect.">This morning, a journalist meets Maya, a student at Woodbridge High School, at the W14 bus stop. Complete with the past simple or the present perfect.</p></div>
+    <div id="iv" class="card"></div>
+  </section>
+
   <details class="prof" lang="fr">
     <summary>Notes pour le professeur</summary>
     <ul>
       <li>Nouveau point de la version 4e : <i>have / has</i> + participe passé pour faire un <b>constat</b> (le résultat présent d'une action passée, sans date) : <i>I've forgotten my exercise book</i>, <i>I haven't finished my homework</i>, <i>The bus has broken down</i>.</li>
-      <li>Démarche : exposition par appariement question / réponse puis repérage du groupe verbal, sans nommer la règle (Step 1), conceptualisation inductive en comparant avec le prétérit (Step 2), formes (Steps 3 et 4), discrimination prétérit / present perfect (Step 5), production guidée (Step 6).</li>
+      <li>Démarche : exposition par appariement question / réponse puis repérage du groupe verbal, sans nommer la règle (Step 1), conceptualisation inductive en comparant avec le prétérit (Step 2), formes (Steps 3 et 4), discrimination prétérit / present perfect (Step 5), production guidée (Step 6), réinvestissement en contexte avec l'article <i>Blame the bus</i> : interview de Maya à l'arrêt du W14, prétérit et present perfect mêlés, questions avec <i>When…?</i>, <i>Have you ever…?</i> et <i>yet</i> (Step 7).</li>
       <li>Niveaux : ★ choix et étiquettes, consignes traduites ; ★★ étiquettes avec pièges, français sur demande ; ★★★ tout est tapé, anglais seul. Les contractions (<i>I've, hasn't</i>) et les formes pleines sont acceptées.</li>
     </ul>
   </details>
@@ -330,7 +349,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
 <script src="../assets/classes.js"></script>
 <script>
 (function () {
-  const KEY = "pp4e", TOTAL = 41;
+  const KEY = "pp4e", TOTAL = 58;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -357,7 +376,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   }
 
   /* matching: contractions and full forms are both fine */
-  const CONTR = [[/\bi've\b/g, "i have"], [/\bwe've\b/g, "we have"], [/\bthey've\b/g, "they have"], [/\byou've\b/g, "you have"], [/\bhaven't\b/g, "have not"], [/\bhasn't\b/g, "has not"], [/\bshe's\b/g, "she has"], [/\bhe's\b/g, "he has"], [/\bit's\b/g, "it has"], [/\bwhat's\b/g, "what is"], [/\bwhere's\b/g, "where is"], [/\bi'm\b/g, "i am"]];
+  const CONTR = [[/\bi've\b/g, "i have"], [/\bwe've\b/g, "we have"], [/\bthey've\b/g, "they have"], [/\byou've\b/g, "you have"], [/\bhaven't\b/g, "have not"], [/\bhasn't\b/g, "has not"], [/\bdidn't\b/g, "did not"], [/\bshe's\b/g, "she has"], [/\bhe's\b/g, "he has"], [/\bit's\b/g, "it has"], [/\bwhat's\b/g, "what is"], [/\bwhere's\b/g, "where is"], [/\bi'm\b/g, "i am"]];
   function norm(t) {
     t = String(t || "").toLowerCase().replace(/[’‘`]/g, "'");
     CONTR.forEach(([r, v]) => { t = t.replace(r, v); });
@@ -556,6 +575,64 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   });
   $("#turn").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("input")) { e.preventDefault(); e.target.closest("[data-s]").querySelector("[data-tchk]").click(); } });
 
+  /* ---------- Step 7 : the interview (past simple / present perfect) ---------- */
+  // g = the right words for each ___ ; o = the other choice ; x = an extra trap at ★★
+  const IV = [
+    {id: "v1", w: "j", s: "Hi Maya! When ___ the problems ___ (start)?", g: ["did", "start"], o: ["have", "started"], x: ["did", "started"]},
+    {id: "v2", w: "m", s: "They ___ (start) last year,", g: ["started"], o: ["have started"], x: ["have start"]},
+    {id: "v3", w: "c", s: "when TfL ___ (change) the W14 route.", g: ["changed"], o: ["has changed"], x: ["has change"]},
+    {id: "v4", w: "j", s: "___ you ever ___ (get) a detention because of the bus?", g: ["Have", "got"], o: ["Did", "got"], x: ["Have", "get"]},
+    {id: "v5", w: "m", s: "Yes! I ___ (have) three detentions this year.", g: ["have had"], o: ["had"], x: ["have have"]},
+    {id: "v6", w: "c", s: "The first one ___ (be) in October.", g: ["was"], o: ["has been"], x: ["have been"]},
+    {id: "v7", w: "j", s: "What ___ (happen) that day?", g: ["happened"], o: ["has happened"], x: ["did happened"]},
+    {id: "v8", w: "m", s: "I ___ (wait) for 40 minutes,", g: ["waited"], o: ["have waited"], x: ["has waited"]},
+    {id: "v9", w: "c", s: "but the bus ___ (not stop): it was full.", g: ["didn't stop"], o: ["hasn't stopped"], x: ["didn't stopped"]},
+    {w: "j", s: "And this morning?"},
+    {id: "v10", w: "m", s: "Look at the time! The W14 ___ (not come) yet!", g: ["hasn't come"], o: ["didn't come"], x: ["hasn't came"]},
+    {id: "v11", w: "j", s: "___ the school ___ (do) anything to help you yet?", g: ["Has", "done"], o: ["Did", "do"], x: ["Has", "did"]},
+    {id: "v12", w: "m", s: "Yes. Mr Clifton ___ (write) an open letter to TfL last month,", g: ["wrote"], o: ["has written"], x: ["has wrote"]},
+    {id: "v13", w: "c", s: "and since then, the school ___ (stop) the detentions.", g: ["has stopped"], o: ["stopped"], x: ["have stopped"]},
+    {id: "v14", w: "j", s: "___ TfL ___ (answer) yet?", g: ["Has", "answered"], o: ["Did", "answer"], x: ["Have", "answered"]},
+    {id: "v15", w: "m", s: "Yes, it ___ (answer) last week,", g: ["answered"], o: ["has answered"], x: ["have answered"]},
+    {id: "v16", w: "c", s: "but the routes ___ (not change) yet.", g: ["haven't changed"], o: ["didn't change"], x: ["hasn't changed"]},
+    {id: "v17", w: "c", s: "Oh, look! The bus ___ (arrive)! Bye!", g: ["has arrived"], o: ["arrived"], x: ["has arrive"]}
+  ];
+  const WHO = {j: "Journalist", m: "Maya", c: ""};
+  const fill = (s, arr) => { let n = 0; return s.replace(/___/g, () => `<span class="gp">${arr ? esc(arr[n++]) : "&nbsp;"}</span>`); };
+  const showS = s => esc(s).replace(/\(([^)]+)\)/, "<i>($1)</i>").replace(/___/g, "___");
+  const lab = a => a.join(" … ");
+  const ivOpts = {};
+  function renderIv() {
+    const st = stars();
+    const rows = IV.map(x => {
+      const who = `<span class="who ${x.w}">${WHO[x.w]}</span>`;
+      if (!x.id) return `<div class="ivr ok">${who}<p class="gapq">${esc(x.s)}</p></div>`;
+      const ok = S.res[x.id], body = fill(showS(x.s), ok ? x.g : null);
+      let act = "";
+      if (!ok && st >= 3) act = `<div class="tin">${x.g.map((_, k) => `<input class="typed" data-g="${k}" placeholder="${x.g.length > 1 ? (k ? "verb" : "auxiliary") : "verb"}" autocomplete="off" autocapitalize="off" spellcheck="false">`).join("")}<button type="button" class="btn" data-ivchk>Check</button></div><p class="fb"></p>`;
+      else if (!ok) { const os = ivOpts[x.id + st] || (ivOpts[x.id + st] = shuffle([x.g, x.o].concat(st >= 2 ? [x.x] : []))); act = `<div class="opts">${os.map(o => `<button type="button" class="opt" data-o="${esc(o.join("|"))}">${esc(lab(o))}</button>`).join("")}</div>`; }
+      return `<div class="ivr${ok ? " ok" : ""}" data-v="${x.id}">${who}<p class="gapq">${body}</p>${act}</div>`;
+    }).join("");
+    const all = IV.every(x => !x.id || S.res[x.id]);
+    $("#iv").innerHTML = rows + (all ? `<div class="rule"><p><b>The clues</b></p>
+      <p><span class="ps">Past simple</span>: <i>last year, in October, that day, last month, last week</i> · <i>When…?</i></p>
+      <p><span class="pp">Present perfect</span>: <i>ever, yet, since then, this year</i> · ${T("a result you can see now", "un résultat visible maintenant")} (<i>Look! The bus has arrived!</i>)</p>
+      <button type="button" class="listen" data-ivsay>▶ Listen to the interview</button></div>` : "");
+  }
+  const same = (a, b) => norm(a) === norm(b);
+  $("#iv").addEventListener("click", e => {
+    if (e.target.closest("[data-ivsay]")) { let j = 0; say(IV.map(x => x.id ? (j = 0, x.s.replace(/ \([^)]+\)/, "").replace(/___/g, () => x.g[j++])) : x.s)); return; }
+    const row = e.target.closest("[data-v]"); if (!row) return; const x = IV.find(v => v.id === row.dataset.v);
+    const o = e.target.closest(".opt");
+    if (o) { if (o.dataset.o === x.g.join("|")) { done(x.id); renderIv(); } else o.classList.add("wrong"); return; }
+    if (e.target.closest("[data-ivchk]")) {
+      const ins = $$("input", row), ok = ins.every((inp, k) => same(inp.value, x.g[k]));
+      if (ok) { done(x.id); renderIv(); }
+      else { ins.forEach((inp, k) => inp.className = "typed " + (same(inp.value, x.g[k]) ? "right" : "wrong")); fb($(".fb", row), false, "Look for the clue: a time in the past, or a link with now?", "Cherche l'indice : un moment passé, ou un lien avec maintenant ?"); }
+    }
+  });
+  $("#iv").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("input")) { e.preventDefault(); e.target.closest("[data-v]").querySelector("[data-ivchk]").click(); } });
+
   /* ---------- level box ---------- */
   function renderLevel() {
     const k = C() && C().klass ? C().klass() : null, st = stars(), imp = imposed();
@@ -574,7 +651,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   function renderAll(force) {
     renderLevel();
     const sig = String(stars()); if (!force && sig === lastSig) return; lastSig = sig;
-    renderLook(); renderThink(); renderPart(); renderMake(); renderChoose(); renderTurn(); progress();
+    renderLook(); renderThink(); renderPart(); renderMake(); renderChoose(); renderTurn(); renderIv(); progress();
   }
   if (C()) C().mountPicker($("#class-box"));
   renderAll(true);
