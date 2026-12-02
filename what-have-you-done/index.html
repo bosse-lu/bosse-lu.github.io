@@ -235,6 +235,19 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
 .listen{border:1px solid var(--accent);background:none;color:var(--accent);border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer}
 .listen:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .starter{font-size:.88rem;color:var(--muted);margin:0}
+.bank{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;margin-bottom:14px}
+.bank p{margin:0;background:var(--accent-soft);border-radius:12px;padding:8px 12px;font-family:var(--display);font-size:1rem}
+.bank p.used{opacity:.45}
+.bank b{display:inline-block;min-width:1.4em;font-weight:800}
+.letters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.letters small{color:var(--muted);font-size:.82rem;margin-right:2px}
+.letters .opt{min-width:2.4em;padding:6px 10px}
+.wd{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.wd button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:4px 8px;font:inherit;font-family:var(--display);cursor:pointer}
+.wd button.pp{border-color:var(--cons);background:var(--bad-soft,#fdecea)}
+.wd button.no{border-color:var(--bad);animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.found{font-size:.82rem;color:var(--muted);margin:0;text-align:right}
 </style>
 <script src="../assets/consigne.js"></script>
 </head>
@@ -265,8 +278,9 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   </div>
 
   <section class="act" aria-labelledby="h1s">
-    <div class="step-h"><span class="step-k">Step 1</span><h2 id="h1s"><em>Look and listen</em> · what's the problem?</h2></div>
-    <div class="instr"><p class="consigne" data-fr="Écoute chaque situation : le professeur pose une question, l'élève fait un constat. Écoute les six.">Listen to each situation: the teacher asks a question, the student says what the problem is. Listen to all six.</p></div>
+    <div class="step-h"><span class="step-k">Step 1</span><h2 id="h1s"><em>Look and listen</em> · match and find</h2></div>
+    <div class="instr"><p class="consigne" data-fr="A. Écoute la question du professeur et relie-la à la bonne réponse de l'élève (a à f). B. Dans chaque réponse, touche les mots du verbe.">A. Listen to the teacher's question and match it with the student's answer (a to f). B. In each answer, tap the words of the verb.</p></div>
+    <div id="bank" class="bank"></div>
     <div id="look" class="scn"></div>
   </section>
 
@@ -304,7 +318,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     <summary>Notes pour le professeur</summary>
     <ul>
       <li>Nouveau point de la version 4e : <i>have / has</i> + participe passé pour faire un <b>constat</b> (le résultat présent d'une action passée, sans date) : <i>I've forgotten my exercise book</i>, <i>I haven't finished my homework</i>, <i>The bus has broken down</i>.</li>
-      <li>Démarche : exposition en situation (Step 1), conceptualisation inductive en comparant avec le prétérit (Step 2), formes (Steps 3 et 4), discrimination prétérit / present perfect (Step 5), production guidée (Step 6).</li>
+      <li>Démarche : exposition par appariement question / réponse puis repérage du groupe verbal, sans nommer la règle (Step 1), conceptualisation inductive en comparant avec le prétérit (Step 2), formes (Steps 3 et 4), discrimination prétérit / present perfect (Step 5), production guidée (Step 6).</li>
       <li>Niveaux : ★ choix et étiquettes, consignes traduites ; ★★ étiquettes avec pièges, français sur demande ; ★★★ tout est tapé, anglais seul. Les contractions (<i>I've, hasn't</i>) et les formes pleines sont acceptées.</li>
     </ul>
   </details>
@@ -316,7 +330,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
 <script src="../assets/classes.js"></script>
 <script>
 (function () {
-  const KEY = "pp4e", TOTAL = 35;
+  const KEY = "pp4e", TOTAL = 41;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -359,26 +373,51 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   }
   const fb = (el, ok, en, fr) => { el.className = "fb " + (ok ? "good" : "bad"); el.innerHTML = fr ? T(en, fr) : en; };
 
-  /* ---------- Step 1 ---------- */
+  /* ---------- Step 1 : match (A) and find the verb (B) ---------- */
   const LOOK = [
-    {id: "l1", e: "📓❌", t: "Where's your exercise book?", s: "Sorry, I've forgotten it at home.", fr: "Désolé, je l'ai oublié à la maison."},
-    {id: "l2", e: "📝⏳", t: "Can I see your homework?", s: "I'm sorry, I haven't finished it.", fr: "Je suis désolée, je ne l'ai pas fini."},
-    {id: "l3", e: "✏️❓", t: "Where's your pencil case?", s: "Oh no! I've lost it!", fr: "Oh non ! Je l'ai perdue !"},
-    {id: "l4", e: "🚌💥", t: "Why are you late?", s: "The bus has broken down.", fr: "Le bus est tombé en panne."},
-    {id: "l5", e: "🤕🦵", t: "What's the matter?", s: "I've hurt my knee.", fr: "Je me suis fait mal au genou."},
-    {id: "l6", e: "🎒🧾", t: "Have you got your late slip?", s: "No, I haven't. I've left it in my bag.", fr: "Non. Je l'ai laissé dans mon sac."}
+    {id: "l1", e: "📓❌", t: "Where's your exercise book?", s: "Sorry, I've forgotten it at home.", fr: "Désolé, je l'ai oublié à la maison.", v: ["I've", "forgotten"]},
+    {id: "l2", e: "📝⏳", t: "Can I see your homework?", s: "Sorry, I haven't finished it.", fr: "Désolée, je ne l'ai pas fini.", v: ["haven't", "finished"]},
+    {id: "l3", e: "✏️❓", t: "Where's your pencil case?", s: "Oh no! I've lost it!", fr: "Oh non ! Je l'ai perdue !", v: ["I've", "lost"]},
+    {id: "l4", e: "🚌💥", t: "Why are you late?", s: "The bus has broken down.", fr: "Le bus est tombé en panne.", v: ["has", "broken"], opt: ["down"]},
+    {id: "l5", e: "🤕🦵", t: "What's the matter?", s: "I've hurt my knee.", fr: "Je me suis fait mal au genou.", v: ["I've", "hurt"]},
+    {id: "l6", e: "🎒🧾", t: "Have you got your late slip?", s: "Sorry, I've left it in my bag.", fr: "Désolé, je l'ai laissé dans mon sac.", v: ["I've", "left"]}
   ];
-  const hl = s => esc(s).replace(/\b(I've|I have|haven't|hasn't|has|have)\b( \w+)?/g, (m) => `<span class="pp">${m}</span>`);
+  const LET = "abcdef";
+  const ORDER = shuffle(LOOK.map(c => c.id));           // answer a..f = ORDER[0..5]
+  const letterOf = id => LET[ORDER.indexOf(id)];
+  const words = s => s.split(" ");
+  const clean = w => w.replace(/[.,!?]/g, "");
+  const found = {};
+  function renderBank() {
+    const st = stars();
+    $("#bank").innerHTML = ORDER.map((id, i) => { const c = LOOK.find(x => x.id === id);
+      return `<p class="${S.res[id] ? "used" : ""}"><b>${LET[i]}</b> ${st < 2 ? `<span data-fr="${esc(c.fr)}">${esc(c.s)}</span>` : esc(c.s)}</p>`; }).join("");
+  }
   function renderLook() {
-    $("#look").innerHTML = LOOK.map(c => `<div class="sc${S.res[c.id] ? " ok" : ""}" data-id="${c.id}">
-      <div class="emo" aria-hidden="true">${c.e}</div>
-      <p class="bub t">${esc(c.t)}</p>
-      <p class="bub s">${stars() < 3 ? `<span data-fr="${esc(c.fr)}">${hl(c.s)}</span>` : hl(c.s)}</p>
-      <button type="button" class="listen" data-say="${c.id}">▶ Listen</button></div>`).join("");
+    const st = stars();
+    renderBank();
+    $("#look").innerHTML = LOOK.map((c, n) => {
+      const m = S.res[c.id], r = S.res["r" + c.id.slice(1)];
+      const f = found[c.id] || (found[c.id] = new Set(r ? c.v : []));
+      const ans = m ? `<div class="wd" data-w="${c.id}">${words(c.s).map((w, k) => `<button type="button" data-k="${k}" class="${f.has(clean(w)) || (r && (c.opt || []).includes(clean(w))) ? "pp" : ""}">${esc(w)}</button>`).join("")}</div>
+          <p class="found">${r ? "✓ B" : "B · " + T("tap the words of the verb", "touche les mots du verbe")}</p>`
+        : `<div class="letters">${[...LET].map(l => `<button type="button" class="opt" data-l="${l}">${l}</button>`).join("")}</div>`;
+      return `<div class="sc${m && r ? " ok" : ""}" data-id="${c.id}">
+      <div class="emo" aria-hidden="true">${n + 1} · ${c.e}</div>
+      ${st >= 3 && !m ? `<p class="bub t">…</p>` : `<p class="bub t">${esc(c.t)}</p>`}
+      ${ans}
+      <button type="button" class="listen" data-say="${c.id}">▶ Listen</button></div>`; }).join("");
   }
   $("#look").addEventListener("click", e => {
-    const b = e.target.closest("[data-say]"); if (!b) return;
-    const c = LOOK.find(x => x.id === b.dataset.say); say([c.t, c.s]); done(c.id); b.closest(".sc").classList.add("ok");
+    const card = e.target.closest(".sc"); if (!card) return; const c = LOOK.find(x => x.id === card.dataset.id);
+    if (e.target.closest("[data-say]")) { say(S.res[c.id] ? [c.t, c.s] : [c.t]); return; }
+    const l = e.target.closest("[data-l]");
+    if (l) { if (l.dataset.l === letterOf(c.id)) { done(c.id); say([c.t, c.s]); renderLook(); } else l.classList.add("wrong"); return; }
+    const w = e.target.closest(".wd button"); if (!w || S.res["r" + c.id.slice(1)]) return;
+    const word = clean(w.textContent);
+    if (c.v.includes(word)) { found[c.id].add(word); w.className = "pp"; if (c.v.every(x => found[c.id].has(x))) { done("r" + c.id.slice(1)); renderLook(); } }
+    else if ((c.opt || []).includes(word)) w.className = "pp";
+    else { w.className = "no"; setTimeout(() => { w.className = ""; }, 600); }
   });
 
   /* ---------- Step 2 ---------- */
@@ -392,8 +431,8 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   function renderThink() {
     const box = $("#think");
     box.innerHTML = `<div class="two">
-        <div class="ex"><span class="tag2">a · 📅 yesterday</span><b>I <span class="ps">forgot</span> my exercise book yesterday.</b>${T("A finished time in the past.", "Un moment terminé du passé.")}</div>
-        <div class="ex"><span class="tag2">b · 👀 now</span><b>I<span class="pp">'ve forgotten</span> my exercise book!</b>${T("I haven't got it now: that's the problem.", "Je ne l'ai pas maintenant : c'est ça, le problème.")}</div>
+        <div class="ex"><span class="tag2">a · 📅 yesterday</span><b>I <span class="ps">forgot</span> my exercise book yesterday.</b></div>
+        <div class="ex"><span class="tag2">b · 👀 now</span><b>I<span class="pp">'ve forgotten</span> my exercise book!</b></div>
       </div>
       ${THINK.map(k => `<div class="qrow" data-k="${k.id}"><p class="gapq">${T(esc(k.q), k.fr)}</p><div class="opts">${shuffle(k.o.map((o, i) => [o, i])).map(([o, i]) => `<button type="button" class="opt${S.res[k.id] && i === k.a ? " right" : ""}" data-i="${i}">${esc(o)}</button>`).join("")}</div></div>`).join("")}
       <div class="rule" id="rule" ${THINK.every(k => S.res[k.id]) ? "" : "hidden"}>
