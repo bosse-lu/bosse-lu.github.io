@@ -389,9 +389,8 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   const clean = w => w.replace(/[.,!?]/g, "");
   const found = {};
   function renderBank() {
-    const st = stars();
     $("#bank").innerHTML = ORDER.map((id, i) => { const c = LOOK.find(x => x.id === id);
-      return `<p class="${S.res[id] ? "used" : ""}"><b>${LET[i]}</b> ${st < 2 ? `<span data-fr="${esc(c.fr)}">${esc(c.s)}</span>` : esc(c.s)}</p>`; }).join("");
+      return `<p class="${S.res[id] ? "used" : ""}"><b>${LET[i]}</b> ${esc(c.s)}</p>`; }).join("");
   }
   function renderLook() {
     const st = stars();
