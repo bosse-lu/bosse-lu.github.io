@@ -105,6 +105,12 @@
     const line = esc(r[1]).replace(/\(([^)]+)\)/, `<i class="sw-base">($1)</i>`).replace(/___/g, () => inp(`iv.${i}.${k++}`, "", "10em"));
     return `<div class="sw-ivr"><b class="sw-who ${r[0]}">${who}</b><p lang="en">${line}</p></div>`; };
 
+  // Homework without auto-correction (classes.json "nocheck": {"bus": ["acts"]} = all the activities, or ["iv"] = activity 7 only)
+  const SEQ = four ? "late-and-absent-4e" : "late-and-absent";
+  const HW = id => { const C = window.Classes; return !!(C && C.isReady && C.isReady() && C.noCheck && (C.noCheck(SEQ, "bus", "acts") || (id && C.noCheck(SEQ, "bus", id)))); };
+  const HWIDS = ["vb", "s1", "tf", "s2", "lk", "pp", "iv", "ed", "note"];
+  const hwAny = () => HWIDS.some(HW);
+
   /* ---------- items counted in the progress (sequence) ---------- */
   const ITEMS = ["a1", "a2", "a5"].concat(["vb", "s1"], P2.tf.map(t => "tf" + t[0]), ["s2"], ACT.link.items.map((_, i) => "lk" + i), ACT.pp ? ["pp", "iv"] : [], ["ed", "note"]);
   window.BUS_SHEET_TOTAL = ITEMS.length;
@@ -118,7 +124,7 @@
   const inp = (k, ph, w) => `<input class="sw-in" data-k="${k}" value="${esc(val(k))}" placeholder="${esc(ph || "")}" autocomplete="off" spellcheck="false"${w ? ` style="width:${w}"` : ""}>`;
   const opts = (k, list, multi) => `<span class="sw-opts" data-k="${k}"${multi ? " data-multi" : ""}>${list.map(o => { const on = multi ? (val(k) || []).includes(o) : val(k) === o; return `<button type="button" class="sw-o${on ? " on" : ""}" data-o="${esc(o)}">${esc(o)}</button>`; }).join("")}</span>`;
   const box = (n, en, fr, body, id) => `<div class="sw-card" data-id="${id || ""}"><h3><span class="sw-n">${n}</span>${en} <span class="sw-ok" ${id && SH.done[id] ? "" : "hidden"}>✓</span></h3>${fr ? `<p class="sw-fr">${T(fr[0], fr[1])}</p>` : ""}${body}<p class="sw-fb" aria-live="polite"></p></div>`;
-  const chk = id => `<div class="sw-act"><button type="button" class="btn primary" data-chk="${id}">Check</button></div>`;
+  const chk = id => `<div class="sw-act"><button type="button" class="btn primary" data-chk="${id}">${HW(id) ? "Save" : "Check"}</button></div>`;
 
   /* ---------- render: Before reading ---------- */
   function renderAnte() {
@@ -147,6 +153,8 @@
     const A = ACT, L = A.link;
     $("#acts").innerHTML = `
       <div class="sw-intro"><p>${T(`Read the text again (tab 2), part by part, to answer. My work: <b data-sheet-pc></b>`, `Relis le texte (onglet 2), partie par partie, pour répondre.`)}</p></div>
+      ${hwAny() ? `<div class="sw-hw" id="sw-hw"><p>${HW("acts") ? T("Homework: do the activities. Your answers are saved, not corrected: your teacher will correct them. At the end, download your answers as a PDF and hand them in on Pronote.", "Devoir à la maison : fais les activités. Tes réponses sont enregistrées, pas corrigées : ton professeur les corrigera. À la fin, télécharge tes réponses en PDF et dépose-les sur Pronote.")
+        : T("Homework: activity 7 (the interview) is not corrected on the site: your teacher will correct it. Download your answers as a PDF and hand them in on Pronote.", "Devoir à la maison : l'activité 7 (l'interview) n'est pas corrigée sur le site : ton professeur la corrigera. Télécharge tes réponses en PDF et dépose-les sur Pronote.")}</p></div>` : ""}
       <h2 class="sw-h">Part 1 · paragraphs 1 to 3</h2>
       ${box(1, four ? "The first five verbs in the past simple." : "The first five verbs in the past.", four
           ? ["Find the first five verbs in the past simple in paragraphs 2 and 3 (careful: not the present perfect!). Write each verb and its base verb.", "Trouve les cinq premiers verbes au prétérit dans les paragraphes 2 et 3 (attention : pas le present perfect !). Écris chaque verbe et sa base verbale."]
@@ -168,7 +176,7 @@
          <p class="sw-q">Why the present perfect?</p><p>${opts("pp.why", ["The action happened at a precise moment and it's finished.", "It started in the past and it's still true now."])}</p>${chk("pp")}`, "pp") : ""}
       ${A.pp ? box(7, "At the bus stop · past simple or present perfect?", ["This morning, a journalist meets Maya, a student at Woodbridge High School, at the W14 bus stop. Complete with the past simple or the present perfect.", "Ce matin, une journaliste interroge Maya, élève à Woodbridge High School, à l'arrêt du W14. Complète avec le prétérit ou le present perfect."],
         `<div class="sw-iv">${IV.map(ivRow).join("")}</div>
-         <div class="sw-model" data-ivclues ${SH.done.iv ? "" : "hidden"}><p><b>The clues</b> · past simple: <i>last year, in October, that day, last month, last week, When…?</i> · present perfect: <i>ever, yet, since then, this year</i>, ${T("a result you can see now", "un résultat visible maintenant")} (<i>Look! The bus has arrived!</i>)</p></div>${chk("iv")}`, "iv") : ""}
+         <div class="sw-model" data-ivclues ${SH.done.iv && !HW("iv") ? "" : "hidden"}><p><b>The clues</b> · past simple: <i>last year, in October, that day, last month, last week, When…?</i> · present perfect: <i>ever, yet, since then, this year</i>, ${T("a result you can see now", "un résultat visible maintenant")} (<i>Look! The bus has arrived!</i>)</p></div>${chk("iv")}`, "iv") : ""}
       ${box(A.ed.n, "The sounds of -ed.", [`Find ${Object.keys(A.ed.verbs).length} regular verbs in -ed in the text, then choose the sound of -ed. Practise in tab 4 (Lab -ed).`, `Trouve dans le texte ${Object.keys(A.ed.verbs).length} verbes réguliers en -ed, puis choisis le son de -ed. Entraîne-toi dans l'onglet 4 (Lab -ed).`],
         `<div class="sw-rows">${Object.keys(A.ed.verbs).map((_, i) => `<label><span>Verb ${i + 1}</span>${inp("ed.v" + i, "…ed", "9em")}${opts("ed.s" + i, ["/t/", "/d/", "/ɪd/"])}</label>`).join("")}</div>${chk("ed")}`, "ed")}
       <h2 class="sw-h">Your turn</h2>
@@ -180,7 +188,30 @@
       ${box(A.med.n, "Médiation collective · in class", ["A classmate was absent and didn't read the article. Together, explain it in French. Write the sentence chosen by the class.", "Un camarade absent n'a pas lu l'article. Ensemble, expliquez-le en français. Note la phrase retenue par la classe."],
         `<div class="sw-rows wide">${A.med.rows.map((r, i) => `<label><span>${r}</span>${inp("med." + i, "")}</label>`).join("")}</div>`)}
     `;
-    progress(); noteChecks();
+    progress(); noteChecks(); hwPdf();
+  }
+  function hwPdf() {
+    const box = $("#sw-hw"); if (!box || !window.ExportPDF || $(".xp-btn", box)) return;
+    box.appendChild(ExportPDF.button("📄 Mes réponses en PDF, pour Pronote", () => ({
+      title: "Late for school? Blame the bus! · Homework", file: "Blame-the-bus_devoir",
+      intro: "Tes réponses se téléchargent en PDF. Dépose-le ensuite sur Pronote.",
+      build(d) {
+        const v = k => { const x = val(k); return Array.isArray(x) ? x.join(", ") : String(x || "").trim(); }, nr = "......";
+        const q = (a, b) => d.p([[a, "R"], [b || nr, "B"]], {size: 11, gap: 2});
+        d.h("Late for school? Blame the bus! · Homework · " + (four ? "4e" : "5e"), 16);
+        if (HW("vb")) { d.h("1. The first five verbs in the past simple", 13); VERBS.forEach((_, i) => q(`Verb ${i + 1}: `, (four ? v("vb.w" + i) || nr : VERBS[i][0]) + "  ->  " + (v("vb.b" + i) || nr))); }
+        if (HW("s1")) { d.h("2. The best summary of part 1", 13); q("", v("s1")); }
+        if (HW("tf")) { d.h("3. True or false?", 13); P2.tf.forEach(([k, t]) => q(`${k}. ${t}  `, (v("tf." + k) || nr) + (v("tfp." + k) ? "  [" + v("tfp." + k) + "]" : ""))); }
+        if (HW("s2")) { d.h("4. The best summary of part 2", 13); q("", v("s2")); }
+        if (HW("lk")) { d.h(`${ACT.link.n}. ${ACT.link.title}`, 13); ACT.link.items.forEach(([a, b], i) => d.p([[`${String.fromCharCode(97 + i)}. ${a} `, "R"], [v("lk" + i) || nr, "B"], [" " + b, "R"]], {size: 11, gap: 2})); }
+        if (four && HW("pp")) { d.h("6. The present perfect", 13); PP.forEach(([p]) => q(`[${p.replace("b", "")}] `, (v("pp." + p) || nr) + "  (" + (v("ppn." + p) || nr) + ")")); q("Words before the present perfect: ", v("pp.since")); q("Why the present perfect? ", v("pp.why")); }
+        if (four && HW("iv")) { d.h("7. At the bus stop · past simple or present perfect?", 13);
+          IV.forEach((r, i) => { let k = 0; d.p([[r[0] === "j" ? "Journalist: " : r[0] === "m" ? "Maya: " : "      ", "B"], [r[1].replace(/___/g, () => "[" + (v(`iv.${i}.${k++}`) || nr) + "]"), "R"]], {size: 11, gap: 1}); }); }
+        if (HW("ed")) { d.h(`${ACT.ed.n}. The sounds of -ed`, 13); Object.keys(ACT.ed.verbs).forEach((_, i) => q(`Verb ${i + 1}: `, (v("ed.v" + i) || nr) + "  " + (v("ed.s" + i) || ""))); }
+        if (HW("note")) { d.h(`${ACT.note.n}. Write an excuse note`, 13); d.p(v("note.free") || nr, {size: 11, lead: 1.6, gap: 4}); }
+        if (HW("acts")) { d.h(`${ACT.med.n}. Médiation collective`, 13); ACT.med.rows.forEach((r, i) => q(r + "  ", v("med." + i))); }
+      }
+    })));
   }
 
   /* ---------- checking ---------- */
@@ -286,9 +317,25 @@
       noteChecks();
     }
   };
+  // Homework: save without correcting (the progress still counts what is done)
+  const filled = k => { const x = SH.v[k]; return Array.isArray(x) ? x.length > 0 : !!String(x || "").trim(); };
+  const HWKEYS = {vb: () => VERBS.map((_, i) => "vb.b" + i), s1: () => ["s1"], tf: () => P2.tf.map(t => "tf." + t[0]), s2: () => ["s2"], lk: () => ACT.link.items.map((_, i) => "lk" + i),
+    pp: () => PP.map(p => "pp." + p[0]), iv: () => IV.flatMap((r, i) => r[2].map((_, k) => `iv.${i}.${k}`)), ed: () => Object.keys(ACT.ed.verbs).map((_, i) => "ed.v" + i), note: () => ["note.free"]};
+  function hwSave(id, card) {
+    $$(".right, .wrong", card).forEach(el => el.classList.remove("right", "wrong"));
+    const keys = HWKEYS[id](), n = keys.filter(filled).length;
+    if (!n) { fb(card, false, "Answer first, then save.", "Réponds d'abord, puis enregistre."); return; }
+    if (id === "tf") P2.tf.forEach(t => { if (filled("tf." + t[0])) done("tf" + t[0]); });
+    else if (id === "lk") ACT.link.items.forEach((_, i) => { if (filled("lk" + i)) done("lk" + i); });
+    else if (n === keys.length) done(id);
+    const f = $(".sw-fb", card); f.className = "sw-fb good";
+    f.innerHTML = n < keys.length ? T(`✓ Saved (${n} / ${keys.length}). Your teacher will correct it.`, `✓ Enregistré (${n} / ${keys.length}). Ton professeur le corrigera.`) : T("✓ Saved. Your teacher will correct it.", "✓ Enregistré. Ton professeur le corrigera.");
+    const o = $(".sw-ok", card); if (o) o.hidden = false;
+  }
   function noteChecks() {
     const ul = $("#sw-checks"); if (!ul) return;
     const t = String(val("note.free")).toLowerCase().replace(/[’‘]/g, "'");
+    if (HW("note")) { ul.innerHTML = ACT.note.checks.map(([en]) => `<li>○ ${esc(en)}</li>`).join("") + `<li>○ ${four ? "4 or 5 lines" : "3 or 4 lines"}</li>`; return; }
     ul.innerHTML = ACT.note.checks.map(([en, re]) => `<li class="${re.test(t) ? "ok" : ""}">${re.test(t) ? "✓" : "○"} ${esc(en)}</li>`).join("") + `<li class="${norm(t).split(" ").length >= 15 ? "ok" : ""}">${norm(t).split(" ").length >= 15 ? "✓" : "○"} ${four ? "4 or 5 lines" : "3 or 4 lines"} (${t.trim() ? norm(t).split(" ").length : 0} words)</li>`;
   }
 
@@ -301,7 +348,7 @@
       else { SH.v[k] = o.dataset.o; $$(".sw-o", g).forEach(b => b.classList.toggle("on", b === o)); }
       g.classList.remove("right", "wrong"); store(); return;
     }
-    const c = e.target.closest("[data-chk]"); if (c) { CHECK[c.dataset.chk](c.closest(".sw-card")); return; }
+    const c = e.target.closest("[data-chk]"); if (c) { const id = c.dataset.chk, card = c.closest(".sw-card"); if (HW(id)) hwSave(id, card); else CHECK[id](card); return; }
     const s = e.target.closest(".sw-say"); if (s) { say(s.dataset.say); return; }
     const gt = e.target.closest("[data-goto]"); if (gt && typeof showTab === "function") { showTab(gt.dataset.goto); window.scrollTo({top: $(".tabs").offsetTop - 10, behavior: "smooth"}); }
   });
@@ -336,6 +383,8 @@
 .sw-base{color:var(--muted);font-style:normal;font-size:.9em}
 .sw-ivr .sw-in{margin:0 2px}
 @media (max-width:520px){.sw-ivr{grid-template-columns:1fr}.sw-who:empty{display:none}}
+.sw-hw{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:10px 14px;margin:0 0 12px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.sw-hw p{margin:0;font-weight:700}
 .sw-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px}
 .sw-card h3{margin:0 0 6px;font-family:var(--display);font-size:1.08rem;display:flex;align-items:center;gap:8px}
 .sw-n{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:.9rem}
@@ -371,5 +420,8 @@
   document.head.appendChild(css);
 
   renderAnte(); renderActs();
+  // the class settings arrive after the first render: homework mode (no auto-correction) depends on them
+  document.addEventListener("classes:ready", renderActs);
+  document.addEventListener("classes:change", renderActs);
   if (window.Consigne && Consigne.refresh) Consigne.refresh();
 })();
