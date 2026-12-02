@@ -58,7 +58,7 @@
       Object.assign({}, S5("so"), {total: 23, what: "Lesson 2: warm up and assemble the notes, explain why, recreate the situations, find the rule (because / so, and the new tools because of + noun and That's why), the linking words, then play DÒKÒ. Homework at the end."}),
       {id: "bus", href: "late-bus-4e/", art: "bus", title: "Late for school? Blame the bus!",
         what: "Le vrai article de presse britannique. Lis-le, écoute-le et repère les verbes au prétérit : c'est là que tu découvres le prétérit, puis tu l'étends à tous les verbes de la séquence. Ensuite, l'étape suivante t'entraîne à prononcer les verbes en -ed.",
-        skills: ["Lecture", "Prétérit", "Royaume-Uni"], key: "latebus4e", total: 38, count: s => Object.keys(s.res || {}).length + Object.keys((s.sheet || {}).done || {}).filter(k => /^(a[125]|vb|s[12]|tf[a-g]|lk\d|pp|ed|note)$/.test(k)).length},
+        skills: ["Lecture", "Prétérit", "Royaume-Uni"], key: "latebus4e", total: 39, count: s => Object.keys(s.res || {}).length + Object.keys((s.sheet || {}).done || {}).filter(k => /^(a[125]|vb|s[12]|tf[a-g]|lk\d|pp|iv|ed|note)$/.test(k)).length},
       S5("ed"),
       Object.assign({}, S5("write"), {total: s => s.t || 89}),
       {id: "have", href: "what-have-you-done/", art: "have", title: "Oh no, I've forgotten it!",

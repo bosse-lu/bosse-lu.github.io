@@ -41,11 +41,11 @@
     link: {n: 5, title: "Because, because of, so or That's why?", fr: "Complète. Attention : because + une phrase, because of + un nom.", opts: ["because", "because of", "so", "That's why"], items: [
       ["The students were late", "the buses.", "because of"], ["The buses are crowded.", "they don't stop.", ["That's why", "so"]], ["The students got a detention", "they arrived late.", "because"],
       ["It wasn't the students' fault,", "the school stopped the detentions.", "so"], ["The school stopped the detentions", "the bus problem.", "because of"], ["Mr Clifton wanted to help the students.", "he wrote to TfL.", ["That's why", "so"]]]},
-    ed: {n: 7, verbs: {changed: "d", waited: "id", arrived: "d", decided: "id", asked: "t", stopped: "t"}},
-    note: {n: 8, situ: ["Tu es élève à Woodbridge High School. Ce matin, le W14 était bondé et ne s'est pas arrêté : tu as attendu 20 minutes. Écris un mot à ton professeur, Mr Kalaghan.", "This morning the W14 was crowded and didn't stop: you waited 20 minutes. Write a note to your teacher, Mr Kalaghan."],
+    ed: {n: 8, verbs: {changed: "d", waited: "id", arrived: "d", decided: "id", asked: "t", stopped: "t"}},
+    note: {n: 9, situ: ["Tu es élève à Woodbridge High School. Ce matin, le W14 était bondé et ne s'est pas arrêté : tu as attendu 20 minutes. Écris un mot à ton professeur, Mr Kalaghan.", "This morning the W14 was crowded and didn't stop: you waited 20 minutes. Write a note to your teacher, Mr Kalaghan."],
       gaps: ["Dear Mr ", ["Kalaghan", /kalaghan/], ", I'm sorry I'm late. I ", ["waited", /^waited$/], " at the bus stop for 20 minutes, but the W14 didn't stop ", ["because", /^because$/], " it was ", ["crowded", /crowded|full/], ". It isn't my ", ["fault", /^fault$/], ": the bus ", ["hasn't", /^(hasn't|hasnt|has not)$/], " come!"],
       checks: [["because or because of", /\bbecause\b/], ["a verb in the past (-ed)", /\b\w{3,}ed\b/], ["the present perfect (I've missed…, the bus has been late…)", /\b(has|have|hasn't|haven't|i've|it's)\s+(not\s+)?(come|missed|been|waited|arrived|stopped|gone)\b/], ["so or That's why (★★★)", /\bso\b|that'?s why/]]},
-    med: {n: 9, rows: ["Où ça se passe ?", "Quel est le problème ?", "Comment réagissent les élèves ?", "Qu'est-ce qui a changé depuis ?", "Que répond TfL ? Qui a raison selon nous ?"]},
+    med: {n: 10, rows: ["Où ça se passe ?", "Quel est le problème ?", "Comment réagissent les élèves ?", "Qu'est-ce qui a changé depuis ?", "Que répond TfL ? Qui a raison selon nous ?"]},
     pp: true
   } : {
     id: [["school", "Name of the school", /woodbridge/], ["where", "Where is it?", /london|woodford/], ["many", "How many students?", /2 ?000|two thousand/], ["problem", "What's the problem?", /bus|late|full/], ["who", "Who wrote a letter?", /clifton|deputy/], ["whom", "To whom? (à qui ?)", /tfl|transport/]],
@@ -79,8 +79,34 @@
         "c. Mr Clifton gave more detentions, and the students wrote a letter to TfL."], a: 1};
   const PP = [["3", /have often been|have been/, "+"], ["4", /haven't done|have not done|haven t done/, "-"], ["4b", /has changed/, "+"], ["6", /has stopped/, "+"]];
 
+  // 4e, activity 7: an interview at the bus stop (past simple or present perfect). g = the words for each ___
+  const IV = [
+    ["j", "Hi Maya! When ___ the problems ___ (start)?", ["did", "start"]],
+    ["m", "They ___ (start) last year,", ["started"]],
+    ["", "when TfL ___ (change) the W14 route.", ["changed"]],
+    ["j", "___ you ever ___ (get) a detention because of the bus?", ["have", "got"]],
+    ["m", "Yes! I ___ (have) three detentions this year.", ["have had"]],
+    ["", "The first one ___ (be) in October.", ["was"]],
+    ["j", "What ___ (happen) that day?", ["happened"]],
+    ["m", "I ___ (wait) for 40 minutes,", ["waited"]],
+    ["", "but the bus ___ (not stop): it was full.", ["did not stop"]],
+    ["j", "And this morning?", []],
+    ["m", "Look at the time! The W14 ___ (not come) yet!", ["has not come"]],
+    ["j", "___ the school ___ (do) anything to help you yet?", ["has", "done"]],
+    ["m", "Yes. Mr Clifton ___ (write) an open letter to TfL last month,", ["wrote"]],
+    ["", "and since then, the school ___ (stop) the detentions.", ["has stopped"]],
+    ["j", "___ TfL ___ (answer) yet?", ["has", "answered"]],
+    ["m", "Yes, it ___ (answer) last week,", ["answered"]],
+    ["", "but the routes ___ (not change) yet.", ["have not changed"]],
+    ["", "Oh, look! The bus ___ (arrive)! Bye!", ["has arrived"]]
+  ];
+  const canon = s => String(s || "").toLowerCase().replace(/[’‘`]/g, "'").replace(/\b(have|has|did|do|does|is|was|were|are)n't\b/g, "$1 not").replace(/\bi've\b/g, "i have").replace(/[^a-z' ]+/g, " ").replace(/\s+/g, " ").trim();
+  const ivRow = (r, i) => { let k = 0; const who = {j: "Journalist", m: "Maya", "": ""}[r[0]];
+    const line = esc(r[1]).replace(/\(([^)]+)\)/, `<i class="sw-base">($1)</i>`).replace(/___/g, () => inp(`iv.${i}.${k++}`, "", "10em"));
+    return `<div class="sw-ivr"><b class="sw-who ${r[0]}">${who}</b><p lang="en">${line}</p></div>`; };
+
   /* ---------- items counted in the progress (sequence) ---------- */
-  const ITEMS = ["a1", "a2", "a5"].concat(["vb", "s1"], P2.tf.map(t => "tf" + t[0]), ["s2"], ACT.link.items.map((_, i) => "lk" + i), ACT.pp ? ["pp"] : [], ["ed", "note"]);
+  const ITEMS = ["a1", "a2", "a5"].concat(["vb", "s1"], P2.tf.map(t => "tf" + t[0]), ["s2"], ACT.link.items.map((_, i) => "lk" + i), ACT.pp ? ["pp", "iv"] : [], ["ed", "note"]);
   window.BUS_SHEET_TOTAL = ITEMS.length;
   function progress() {
     const n = ITEMS.filter(i => SH.done[i]).length;
@@ -140,6 +166,9 @@
         `<div class="sw-rows">${PP.map(([p]) => `<label><span>[${p.replace("b", "")}]</span>${inp("pp." + p, "have / has …")}${opts("ppn." + p, ["positive", "negative"])}</label>`).join("")}</div>
          <p class="sw-q">Which words come before the present perfect in paragraphs [3] and [6]? ${inp("pp.since", "", "10em")}</p>
          <p class="sw-q">Why the present perfect?</p><p>${opts("pp.why", ["The action happened at a precise moment and it's finished.", "It started in the past and it's still true now."])}</p>${chk("pp")}`, "pp") : ""}
+      ${A.pp ? box(7, "At the bus stop · past simple or present perfect?", ["This morning, a journalist meets Maya, a student at Woodbridge High School, at the W14 bus stop. Complete with the past simple or the present perfect.", "Ce matin, une journaliste interroge Maya, élève à Woodbridge High School, à l'arrêt du W14. Complète avec le prétérit ou le present perfect."],
+        `<div class="sw-iv">${IV.map(ivRow).join("")}</div>
+         <div class="sw-model" data-ivclues ${SH.done.iv ? "" : "hidden"}><p><b>The clues</b> · past simple: <i>last year, in October, that day, last month, last week, When…?</i> · present perfect: <i>ever, yet, since then, this year</i>, ${T("a result you can see now", "un résultat visible maintenant")} (<i>Look! The bus has arrived!</i>)</p></div>${chk("iv")}`, "iv") : ""}
       ${box(A.ed.n, "The sounds of -ed.", [`Find ${Object.keys(A.ed.verbs).length} regular verbs in -ed in the text, then choose the sound of -ed. Practise in tab 4 (Lab -ed).`, `Trouve dans le texte ${Object.keys(A.ed.verbs).length} verbes réguliers en -ed, puis choisis le son de -ed. Entraîne-toi dans l'onglet 4 (Lab -ed).`],
         `<div class="sw-rows">${Object.keys(A.ed.verbs).map((_, i) => `<label><span>Verb ${i + 1}</span>${inp("ed.v" + i, "…ed", "9em")}${opts("ed.s" + i, ["/t/", "/d/", "/ɪd/"])}</label>`).join("")}</div>${chk("ed")}`, "ed")}
       <h2 class="sw-h">Your turn</h2>
@@ -231,6 +260,12 @@
       if (all && oks && okw) { done("pp"); fb(card, true, "Since then + present perfect: it started in the past and it's still true now.", "Since then + present perfect : ça a commencé dans le passé et c'est encore vrai."); }
       else fb(card, false, "Look for have / has + a past participle in paragraphs 3, 4 and 6.", "Cherche have / has + participe passé dans les paragraphes 3, 4 et 6.");
     },
+    iv(card) {
+      let all = true, bad = 0;
+      IV.forEach((r, i) => r[2].forEach((g, k) => { const el = $(`[data-k="iv.${i}.${k}"]`, card), ok = canon(val(`iv.${i}.${k}`)) === g; mark(el, ok); if (!ok) { all = false; bad++; } }));
+      if (all) { done("iv"); $("[data-ivclues]", card).hidden = false; fb(card, true, "Well done! Look at the clues: a time in the past → past simple; a link with now → present perfect.", "Bravo ! Regarde les indices : un moment passé → prétérit ; un lien avec maintenant → present perfect."); }
+      else fb(card, false, `${bad} answer${bad > 1 ? "s" : ""} to correct (in red). Look for the clue: a time in the past, or a link with now?`, `${bad} réponse${bad > 1 ? "s" : ""} à corriger (en rouge). Cherche l'indice : un moment passé, ou un lien avec maintenant ?`);
+    },
     ed(card) {
       const V = ACT.ed.verbs, seen = new Set(); let all = true;
       Object.keys(V).forEach((_, i) => {
@@ -294,6 +329,13 @@
 @media (max-width:520px){.sw-clue{grid-template-columns:1fr}}
 .sw-model{margin-top:10px;border-left:4px solid var(--good);background:var(--good-soft);border-radius:10px;padding:8px 12px}.sw-model p{margin:0}
 .sw-orig{margin:8px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-weight:700}.sw-orig .sw-k{display:block}
+.sw-iv{display:flex;flex-direction:column}
+.sw-ivr{display:grid;grid-template-columns:6.5em 1fr;gap:8px;padding:6px 0;border-top:1px dashed var(--line);align-items:baseline}
+.sw-ivr:first-child{border-top:0}.sw-ivr p{margin:0;line-height:2.2}
+.sw-who{font-size:.85rem}.sw-who.j{color:var(--cause,#0f766e)}.sw-who.m{color:var(--cons,#c0392b)}
+.sw-base{color:var(--muted);font-style:normal;font-size:.9em}
+.sw-ivr .sw-in{margin:0 2px}
+@media (max-width:520px){.sw-ivr{grid-template-columns:1fr}.sw-who:empty{display:none}}
 .sw-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px}
 .sw-card h3{margin:0 0 6px;font-family:var(--display);font-size:1.08rem;display:flex;align-items:center;gap:8px}
 .sw-n{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:.9rem}
