@@ -80,30 +80,33 @@
   const PP = [["3", /have often been|have been/, "+"], ["4", /haven't done|have not done|haven t done/, "-"], ["4b", /has changed/, "+"], ["6", /has stopped/, "+"]];
 
   // 4e, activity 7: an interview at the bus stop (past simple or present perfect). g = the words for each ___
+  // [who, sentence, right answer, other choice, trap] ; the learner picks one of the three (order fixed per row)
   const IV = [
-    ["j", "Hi Maya! When ___ the problems ___ (start)?", ["did", "start"]],
-    ["m", "They ___ (start) last year,", ["started"]],
-    ["", "when TfL ___ (change) the W14 route.", ["changed"]],
-    ["j", "___ you ever ___ (get) a detention because of the bus?", ["have", "got"]],
-    ["m", "Yes! I ___ (have) three detentions this year.", ["have had"]],
-    ["", "The first one ___ (be) in October.", ["was"]],
-    ["j", "What ___ (happen) that day?", ["happened"]],
-    ["m", "I ___ (wait) for 40 minutes,", ["waited"]],
-    ["", "but the bus ___ (not stop): it was full.", ["did not stop"]],
-    ["j", "And this morning?", []],
-    ["m", "Look at the time! The W14 ___ (not come) yet!", ["has not come"]],
-    ["j", "___ the school ___ (do) anything to help you yet?", ["has", "done"]],
-    ["m", "Yes. Mr Clifton ___ (write) an open letter to TfL last month,", ["wrote"]],
-    ["", "and since then, the school ___ (stop) the detentions.", ["has stopped"]],
-    ["j", "___ TfL ___ (answer) yet?", ["has", "answered"]],
-    ["m", "Yes, it ___ (answer) last week,", ["answered"]],
-    ["", "but the routes ___ (not change) yet.", ["have not changed"]],
-    ["", "Oh, look! The bus ___ (arrive)! Bye!", ["has arrived"]]
+    ["j", "Hi Maya! When ___ the problems ___ (start)?", ["did", "start"], ["have", "started"], ["did", "started"]],
+    ["m", "They ___ (start) last year,", ["started"], ["have started"], ["have start"]],
+    ["", "when TfL ___ (change) the W14 route.", ["changed"], ["has changed"], ["has change"]],
+    ["j", "___ you ever ___ (get) a detention because of the bus?", ["Have", "got"], ["Did", "got"], ["Have", "get"]],
+    ["m", "Yes! I ___ (have) three detentions this year.", ["have had"], ["had"], ["have have"]],
+    ["", "The first one ___ (be) in October.", ["was"], ["has been"], ["have been"]],
+    ["j", "What ___ (happen) that day?", ["happened"], ["has happened"], ["did happened"]],
+    ["m", "I ___ (wait) for 40 minutes,", ["waited"], ["have waited"], ["has waited"]],
+    ["", "but the bus ___ (not stop): it was full.", ["didn't stop"], ["hasn't stopped"], ["didn't stopped"]],
+    ["j", "And this morning?"],
+    ["m", "Look at the time! The W14 ___ (not come) yet!", ["hasn't come"], ["didn't come"], ["hasn't came"]],
+    ["j", "___ the school ___ (do) anything to help you yet?", ["Has", "done"], ["Did", "do"], ["Has", "did"]],
+    ["m", "Yes. Mr Clifton ___ (write) an open letter to TfL last month,", ["wrote"], ["has written"], ["has wrote"]],
+    ["", "and since then, the school ___ (stop) the detentions.", ["has stopped"], ["stopped"], ["have stopped"]],
+    ["j", "___ TfL ___ (answer) yet?", ["Has", "answered"], ["Did", "answer"], ["Have", "answered"]],
+    ["m", "Yes, it ___ (answer) last week,", ["answered"], ["has answered"], ["have answered"]],
+    ["", "but the routes ___ (not change) yet.", ["haven't changed"], ["didn't change"], ["hasn't changed"]],
+    ["", "Oh, look! The bus ___ (arrive)! Bye!", ["has arrived"], ["arrived"], ["has arrive"]]
   ];
-  const canon = s => String(s || "").toLowerCase().replace(/[’‘`]/g, "'").replace(/\b(have|has|did|do|does|is|was|were|are)n't\b/g, "$1 not").replace(/\bi've\b/g, "i have").replace(/[^a-z' ]+/g, " ").replace(/\s+/g, " ").trim();
-  const ivRow = (r, i) => { let k = 0; const who = {j: "Journalist", m: "Maya", "": ""}[r[0]];
-    const line = esc(r[1]).replace(/\(([^)]+)\)/, `<i class="sw-base">($1)</i>`).replace(/___/g, () => inp(`iv.${i}.${k++}`, "", "10em"));
-    return `<div class="sw-ivr"><b class="sw-who ${r[0]}">${who}</b><p lang="en">${line}</p></div>`; };
+  const ivLab = a => a.join(" … ");
+  const ivChoices = (r, i) => { const c = [r[2], r[3], r[4]].map(ivLab), n = i % 3; return c.slice(n).concat(c.slice(0, n)); };
+  const ivRow = (r, i) => { const who = {j: "Journalist", m: "Maya", "": ""}[r[0]];
+    const ch = r[2] && val(`iv.${i}`), parts = ch ? String(ch).split(" … ") : null; let k = 0;
+    const line = esc(r[1]).replace(/\(([^)]+)\)/, `<i class="sw-base">($1)</i>`).replace(/___/g, () => `<span class="sw-gap">${parts && parts[k] ? esc(parts[k++]) : "&nbsp;"}</span>`);
+    return `<div class="sw-ivr"><b class="sw-who ${r[0]}">${who}</b><div><p lang="en">${line}</p>${r[2] ? opts(`iv.${i}`, ivChoices(r, i)) : ""}</div></div>`; };
 
   // Homework without auto-correction (classes.json "nocheck": {"bus": ["acts"]} = all the activities, or ["iv"] = activity 7 only)
   const SEQ = four ? "late-and-absent-4e" : "late-and-absent";
@@ -206,7 +209,7 @@
         if (HW("lk")) { d.h(`${ACT.link.n}. ${ACT.link.title}`, 13); ACT.link.items.forEach(([a, b], i) => d.p([[`${String.fromCharCode(97 + i)}. ${a} `, "R"], [v("lk" + i) || nr, "B"], [" " + b, "R"]], {size: 11, gap: 2})); }
         if (four && HW("pp")) { d.h("6. The present perfect", 13); PP.forEach(([p]) => q(`[${p.replace("b", "")}] `, (v("pp." + p) || nr) + "  (" + (v("ppn." + p) || nr) + ")")); q("Words before the present perfect: ", v("pp.since")); q("Why the present perfect? ", v("pp.why")); }
         if (four && HW("iv")) { d.h("7. At the bus stop · past simple or present perfect?", 13);
-          IV.forEach((r, i) => { let k = 0; d.p([[r[0] === "j" ? "Journalist: " : r[0] === "m" ? "Maya: " : "      ", "B"], [r[1].replace(/___/g, () => "[" + (v(`iv.${i}.${k++}`) || nr) + "]"), "R"]], {size: 11, gap: 1}); }); }
+          IV.forEach((r, i) => { let k = 0; const pt = r[2] && v(`iv.${i}`) ? v(`iv.${i}`).split(" … ") : []; d.p([[r[0] === "j" ? "Journalist: " : r[0] === "m" ? "Maya: " : "      ", "B"], [r[1].replace(/___/g, () => "[" + (pt[k++] || nr) + "]"), "R"]], {size: 11, gap: 1}); }); }
         if (HW("ed")) { d.h(`${ACT.ed.n}. The sounds of -ed`, 13); Object.keys(ACT.ed.verbs).forEach((_, i) => q(`Verb ${i + 1}: `, (v("ed.v" + i) || nr) + "  " + (v("ed.s" + i) || ""))); }
         if (HW("note")) { d.h(`${ACT.note.n}. Write an excuse note`, 13); d.p(v("note.free") || nr, {size: 11, lead: 1.6, gap: 4}); }
         if (HW("acts")) { d.h(`${ACT.med.n}. Médiation collective`, 13); ACT.med.rows.forEach((r, i) => q(r + "  ", v("med." + i))); }
@@ -293,7 +296,7 @@
     },
     iv(card) {
       let all = true, bad = 0;
-      IV.forEach((r, i) => r[2].forEach((g, k) => { const el = $(`[data-k="iv.${i}.${k}"]`, card), ok = canon(val(`iv.${i}.${k}`)) === g; mark(el, ok); if (!ok) { all = false; bad++; } }));
+      IV.forEach((r, i) => { if (!r[2]) return; const got = val(`iv.${i}`), ok = got === ivLab(r[2]); mark($(`.sw-opts[data-k="iv.${i}"]`, card), ok); if (!ok) { all = false; bad++; } });
       if (all) { done("iv"); $("[data-ivclues]", card).hidden = false; fb(card, true, "Well done! Look at the clues: a time in the past → past simple; a link with now → present perfect.", "Bravo ! Regarde les indices : un moment passé → prétérit ; un lien avec maintenant → present perfect."); }
       else fb(card, false, `${bad} answer${bad > 1 ? "s" : ""} to correct (in red). Look for the clue: a time in the past, or a link with now?`, `${bad} réponse${bad > 1 ? "s" : ""} à corriger (en rouge). Cherche l'indice : un moment passé, ou un lien avec maintenant ?`);
     },
@@ -320,7 +323,7 @@
   // Homework: save without correcting (the progress still counts what is done)
   const filled = k => { const x = SH.v[k]; return Array.isArray(x) ? x.length > 0 : !!String(x || "").trim(); };
   const HWKEYS = {vb: () => VERBS.map((_, i) => "vb.b" + i), s1: () => ["s1"], tf: () => P2.tf.map(t => "tf." + t[0]), s2: () => ["s2"], lk: () => ACT.link.items.map((_, i) => "lk" + i),
-    pp: () => PP.map(p => "pp." + p[0]), iv: () => IV.flatMap((r, i) => r[2].map((_, k) => `iv.${i}.${k}`)), ed: () => Object.keys(ACT.ed.verbs).map((_, i) => "ed.v" + i), note: () => ["note.free"]};
+    pp: () => PP.map(p => "pp." + p[0]), iv: () => IV.flatMap((r, i) => r[2] ? [`iv.${i}`] : []), ed: () => Object.keys(ACT.ed.verbs).map((_, i) => "ed.v" + i), note: () => ["note.free"]};
   function hwSave(id, card) {
     $$(".right, .wrong", card).forEach(el => el.classList.remove("right", "wrong"));
     const keys = HWKEYS[id](), n = keys.filter(filled).length;
@@ -346,7 +349,9 @@
       const g = o.closest(".sw-opts"), k = g.dataset.k;
       if (g.hasAttribute("data-multi")) { const a = new Set(SH.v[k] || []); a.has(o.dataset.o) ? a.delete(o.dataset.o) : a.add(o.dataset.o); SH.v[k] = [...a]; o.classList.toggle("on"); }
       else { SH.v[k] = o.dataset.o; $$(".sw-o", g).forEach(b => b.classList.toggle("on", b === o)); }
-      g.classList.remove("right", "wrong"); store(); return;
+      g.classList.remove("right", "wrong"); store();
+      if (/^iv\.\d+$/.test(k)) { const pt = o.dataset.o.split(" … "); $$(".sw-gap", g.closest(".sw-ivr")).forEach((sp, n) => { sp.textContent = pt[n] || ""; }); }
+      return;
     }
     const c = e.target.closest("[data-chk]"); if (c) { const id = c.dataset.chk, card = c.closest(".sw-card"); if (HW(id)) hwSave(id, card); else CHECK[id](card); return; }
     const s = e.target.closest(".sw-say"); if (s) { say(s.dataset.say); return; }
@@ -382,6 +387,8 @@
 .sw-who{font-size:.85rem}.sw-who.j{color:var(--cause,#0f766e)}.sw-who.m{color:var(--cons,#c0392b)}
 .sw-base{color:var(--muted);font-style:normal;font-size:.9em}
 .sw-ivr .sw-in{margin:0 2px}
+.sw-ivr .sw-opts{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}
+.sw-gap{display:inline-block;min-width:4.5em;border-bottom:2px dotted var(--ink);text-align:center;font-weight:700;line-height:1.4}
 @media (max-width:520px){.sw-ivr{grid-template-columns:1fr}.sw-who:empty{display:none}}
 .sw-hw{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:10px 14px;margin:0 0 12px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .sw-hw p{margin:0;font-weight:700}
