@@ -1,98 +1,5 @@
 [
   {
-    "id": "2026-11-24-man-city-napoli-draw",
-    "date": "2026-11-24",
-    "level": "4e",
-    "topic": "Champions League",
-    "country": "England",
-    "flag": "england",
-    "emoji": "⭐",
-    "title": "Late goal saves Man City against Napoli",
-    "lead": "Manchester City were losing twice against Napoli in the Champions League, but Rayan Cherki scored a late goal to make it 2-2.",
-    "body": [
-      "On Tuesday 24 November 2026, Manchester City played Napoli at the Etihad Stadium in the Champions League. It was a special night because Kevin De Bruyne played for Napoli. He was a City star for many years, so the home fans sang his name and welcomed him back.",
-      "There were no goals in the first half. Then, after 55 minutes, Rasmus Højlund scored for Napoli with a low shot. City reacted quickly, and young midfielder Ayyoub Bouaddi equalised in the 67th minute.",
-      "But 9 minutes later, Noa Lang scored a fantastic volley on the counter-attack: 2-1 to Napoli! City attacked again and again. Finally, in the 86th minute, Rayan Cherki scored with a low shot, and it was 2-2.",
-      "After 5 matches, City are sixth in the table, so they are in the top 8 for now. But they have played 10 games without a clean sheet, so their coach, Enzo Maresca, has work to do in defence."
-    ],
-    "keywords": [
-      [
-        "welcomed him back",
-        "l'ont accueilli à nouveau"
-      ],
-      [
-        "low shot",
-        "tir à ras de terre"
-      ],
-      [
-        "reacted",
-        "ont réagi"
-      ],
-      [
-        "equalised",
-        "a égalisé"
-      ],
-      [
-        "volley",
-        "une reprise de volée"
-      ],
-      [
-        "counter-attack",
-        "contre-attaque"
-      ],
-      [
-        "league phase",
-        "phase de ligue"
-      ],
-      [
-        "clean sheet",
-        "match sans encaisser de but"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Which famous former City player played for Napoli?",
-        "options": [
-          "Kevin De Bruyne",
-          "Rayan Cherki",
-          "Ayyoub Bouaddi"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "How did Noa Lang score?",
-        "options": [
-          "With a header",
-          "With a penalty",
-          "With a volley"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "When did Rayan Cherki score?",
-        "options": [
-          "In the 55th minute",
-          "In the 86th minute",
-          "In the 67th minute"
-        ],
-        "answer": 1
-      }
-    ],
-    "turn": "Your turn! You are a City fan. Send a message to a friend after the match in 3 sentences: \"What a night! First, Napoli … Then … I was happy when …\"",
-    "sources": [
-      {
-        "name": "Sky Sports (UK)",
-        "date": "24 November 2026",
-        "url": "https://www.skysports.com/football/manchester-city-vs-napoli/577674"
-      },
-      {
-        "name": "ESPN (USA)",
-        "date": "24 November 2026",
-        "url": "https://www.espn.com/soccer/report/_/gameId/401915379"
-      }
-    ]
-  },
-  {
     "id": "2026-11-26-liverpool-win-in-bruges",
     "date": "2026-11-26",
     "level": "4e",
@@ -378,6 +285,109 @@
         "name": "Irish Examiner (Ireland)",
         "date": "1 December 2026",
         "url": "https://www.irishexaminer.com/sport/soccer/arid-41945118.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-cavan-sullivan-guinness-records",
+    "date": "2026-12-03",
+    "level": "4e",
+    "topic": "MLS",
+    "country": "USA",
+    "flag": "usa",
+    "emoji": "🏆",
+    "title": "Cavan Sullivan, 17, gets 3 Guinness World Records",
+    "lead": "Philadelphia Union teenager Cavan Sullivan has received 3 Guinness World Records after an amazing season in Major League Soccer (MLS).",
+    "body": [
+      "Cavan Sullivan is only 17, but he is already a star in the USA. Guinness World Records has given him 3 certificates, so his name is now in the famous record book.",
+      "His first record is from 17 July 2024. That day, he played his first MLS match for the Philadelphia Union when he was only 14 years and 293 days old. Nobody has ever played in MLS at a younger age.",
+      "In 2026, he scored 9 goals and made 14 assists: that's 23 goal involvements! No teenager has done better in one MLS season. He was also the youngest Player of the Month, in September, when he was 17 years and 2 days old. And he has scored for the USA men's team against Mexico.",
+      "But on Wednesday 2 December 2026, his season ended. Sullivan made an assist for Danley Jean Jacques, but the New England Revolution won 2-1 with a late free kick, so the Union are out of the playoffs."
+    ],
+    "keywords": [
+      [
+        "certificates",
+        "certificats"
+      ],
+      [
+        "record book",
+        "livre des records"
+      ],
+      [
+        "at a younger age",
+        "à un âge plus jeune"
+      ],
+      [
+        "assists",
+        "passes décisives"
+      ],
+      [
+        "goal involvements",
+        "participations à un but (buts + passes décisives)"
+      ],
+      [
+        "teenager",
+        "adolescent"
+      ],
+      [
+        "free kick",
+        "coup franc"
+      ],
+      [
+        "playoffs",
+        "phase finale"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "How old was Cavan when he played his first MLS match?",
+        "options": [
+          "17 years and 2 days",
+          "14 years and 293 days",
+          "16 years and 56 days"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many goals did he score in 2026?",
+        "options": [
+          "14",
+          "23",
+          "9"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How did New England score their winning goal?",
+        "options": [
+          "With a free kick",
+          "With a penalty",
+          "With a header"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "Your turn! Imagine your name is in the Guinness World Records book one day. What is your record? Write 2 or 3 sentences: \"My record is … I did it when … I am proud because …\"",
+    "sources": [
+      {
+        "name": "Guinness World Records (UK)",
+        "date": "2 December 2026",
+        "url": "https://www.guinnessworldrecords.com/news/2026/12/us-soccer-phenom-cavan-sullivan-adds-three-gwr-titles-to-his-award-collection"
+      },
+      {
+        "name": "FOX 29 Philadelphia (USA)",
+        "date": "1 December 2026",
+        "url": "https://www.fox29.com/news/philadelphia-union-teen-cavan-sullivan-earns-3-guinness-world-records-after-historic-season"
+      },
+      {
+        "name": "Philadelphia Union (USA)",
+        "date": "2 December 2026",
+        "url": "https://www.philadelphiaunion.com/news/recap-union-season-comes-to-a-close-in-new-england"
+      },
+      {
+        "name": "ESPN / AP (USA)",
+        "date": "2 December 2026",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401933719"
       }
     ]
   }
