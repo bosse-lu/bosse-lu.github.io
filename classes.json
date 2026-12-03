@@ -32,7 +32,8 @@
           "evals": [
             "doko-training",
             "ed-final",
-            "doko-recreate"
+            "doko-recreate",
+            "act-out"
           ],
           "tries": {
             "doko-recreate": 3
@@ -111,8 +112,7 @@
           "evals": [
             "doko-training",
             "doko-recreate",
-            "ed-final",
-            "act-out"
+            "ed-final"
           ],
           "tries": {
             "doko-recreate": 3
