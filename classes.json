@@ -286,11 +286,7 @@
               "training",
               "think",
               "links"
-            ],
-            "bus": [
-              "acts"
-            ],
-            "have": true
+            ]
           },
           "tries": {
             "doko-recreate": 3
