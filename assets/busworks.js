@@ -108,9 +108,11 @@
     const line = esc(r[1]).replace(/\(([^)]+)\)/, `<i class="sw-base">($1)</i>`).replace(/___/g, () => `<span class="sw-gap">${parts && parts[k] ? esc(parts[k++]) : "&nbsp;"}</span>`);
     return `<div class="sw-ivr"><b class="sw-who ${r[0]}">${who}</b><div><p lang="en">${line}</p>${r[2] ? opts(`iv.${i}`, ivChoices(r, i)) : ""}</div></div>`; };
 
-  // Homework without auto-correction (classes.json "nocheck": {"bus": ["acts"]} = all the activities, or ["iv"] = activity 7 only)
+  // Homework without auto-correction (classes.json "nocheck": {"bus": ["acts"]} = all the activities, ["iv"] = activity 7 only,
+  // ["acts", "-iv"] = all the activities except activity 7, which keeps its auto-correction)
   const SEQ = four ? "late-and-absent-4e" : "late-and-absent";
-  const HW = id => { const C = window.Classes; return !!(C && C.isReady && C.isReady() && C.noCheck && (C.noCheck(SEQ, "bus", "acts") || (id && C.noCheck(SEQ, "bus", id)))); };
+  const HW = id => { const C = window.Classes; if (!(C && C.isReady && C.isReady() && C.noCheck)) return false; const on = k => C.noCheck(SEQ, "bus", k);
+    return !!((on("acts") && !(id && id !== "acts" && on("-" + id))) || (id && on(id))); };
   const HWIDS = ["vb", "s1", "tf", "s2", "lk", "pp", "iv", "ed", "note"];
   const hwAny = () => HWIDS.some(HW);
 
