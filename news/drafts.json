@@ -1,111 +1,5 @@
 [
   {
-    "id": "2026-11-26-macys-parade-postponed",
-    "date": "2026-11-26",
-    "level": "5e · 4e",
-    "topic": "Culture",
-    "country": "USA",
-    "flag": "usa",
-    "emoji": "🎈",
-    "title": "A storm stops the 100th Thanksgiving parade",
-    "lead": "For the first time ever, New York's famous Thanksgiving parade has moved to a different day because of the weather.",
-    "body": [
-      "Thanksgiving Day is a big holiday in the USA. Every year, on that day, millions of people watch the Macy's Thanksgiving Day Parade in New York City. Giant balloons, floats and marching bands go down the streets for about 4 kilometres. This year is special: it is the 100th parade! The first one was in 1924.",
-      "But weather experts said that a big storm was coming to New York on Thursday 26 November 2026, with heavy rain and very strong winds, up to nearly 100 kilometres per hour. Giant balloons can't fly in strong winds because it is dangerous. So the organisers postponed the parade.",
-      "So the parade took place 2 days later, on Saturday 28 November, in the morning. It had a record number of balloons and other inflatables: 100! Some of them were new, for example Bluey, the dog from the cartoon.",
-      "In more than 100 years, the parade had never changed its day before. It only stopped for 3 years, from 1942 to 1944, during World War II."
-    ],
-    "keywords": [
-      [
-        "holiday",
-        "jour férié, fête"
-      ],
-      [
-        "Giant",
-        "géants"
-      ],
-      [
-        "floats",
-        "chars (de défilé)"
-      ],
-      [
-        "marching bands",
-        "fanfares"
-      ],
-      [
-        "storm",
-        "tempête"
-      ],
-      [
-        "heavy rain",
-        "fortes pluies"
-      ],
-      [
-        "winds",
-        "vents"
-      ],
-      [
-        "dangerous",
-        "dangereux"
-      ],
-      [
-        "postponed",
-        "ont reporté"
-      ],
-      [
-        "inflatables",
-        "structures gonflables"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Why is this year's parade special?",
-        "options": [
-          "It is the first parade",
-          "It is the 100th parade",
-          "It is in a new city"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Why did the organisers postpone the parade?",
-        "options": [
-          "Because of a big storm",
-          "Because the balloons were not ready",
-          "Because it was too cold"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "When did the parade finally take place?",
-        "options": [
-          "Friday 27 November",
-          "Sunday 29 November",
-          "Saturday 28 November"
-        ],
-        "answer": 2
-      }
-    ],
-    "turn": "Imagine you are at the parade in New York on Saturday. Describe what you see and hear: I can see a giant balloon of… There are… I can hear… My favourite part is… because…",
-    "sources": [
-      {
-        "name": "Yahoo Entertainment (USA)",
-        "date": "26 November 2026",
-        "url": "https://www.yahoo.com/entertainment/tv/article/when-to-watch-the-2026-macys-thanksgiving-day-parade-new-start-time-best-way-to-stream-the-parade-for-free-and-more-212002751.html"
-      },
-      {
-        "name": "Secret NYC (USA)",
-        "date": "25 November 2026",
-        "url": "https://secretnyc.co/100th-macys-thanksgiving-day-parade-2026-guide-postponed-balloons/"
-      },
-      {
-        "name": "ABC7 / Associated Press (USA)",
-        "date": "28 November 2026",
-        "url": "https://abc7news.com/post/postponed-new-york-city-macys-100th-thanksgiving-day-parade-gets-do-saturday-100-balloons-1000-clowns/20094633/"
-      }
-    ]
-  },
-  {
     "id": "2026-11-29-longleat-baby-hippo",
     "date": "2026-11-29",
     "level": "5e",
@@ -398,6 +292,99 @@
         "name": "BBC Sky at Night Magazine (UK)",
         "date": "3 December 2026",
         "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-ankylosaurus-skull",
+    "date": "2026-12-06",
+    "level": "5e",
+    "topic": "Science",
+    "country": "USA",
+    "flag": "usa",
+    "emoji": "🦕",
+    "title": "A rare dinosaur skull for a big museum",
+    "lead": "A museum in Washington, D.C. now has one of the best Ankylosaurus skulls in the world, and visitors can see it soon!",
+    "body": [
+      "Ankylosaurus was a big dinosaur. It lived in North America about 67 million years ago, at the same time as T. rex. It only ate plants. It had hard armour plates on its body and a big club at the end of its tail. An adult was more than 6 metres long!",
+      "In 2024, a fossil hunter called Clayton Phipps and his team found an Ankylosaurus skull in Montana, in the USA. It was upside down in a wall of rock. Near the skull, they also found some bones, some armour plates and a T. rex tooth.",
+      "This skull is very special. There are only 4 Ankylosaurus skulls in the world, and this one is maybe the most complete. Now it belongs to the Smithsonian, a famous museum of natural history.",
+      "Visitors can see the skull from 18 December 2026 to 3 January 2027. And it's free!"
+    ],
+    "keywords": [
+      [
+        "plants",
+        "plantes"
+      ],
+      [
+        "armour plates",
+        "plaques de protection (armure)"
+      ],
+      [
+        "tail",
+        "queue"
+      ],
+      [
+        "fossil hunter",
+        "chasseur de fossiles"
+      ],
+      [
+        "skull",
+        "crâne"
+      ],
+      [
+        "upside down",
+        "à l'envers"
+      ],
+      [
+        "tooth",
+        "dent"
+      ],
+      [
+        "belongs to",
+        "appartient à"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When did Ankylosaurus live?",
+        "options": [
+          "About 67 million years ago",
+          "About 6,700 years ago",
+          "In 2024"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where did Clayton Phipps and his team find the skull?",
+        "options": [
+          "In Washington, D.C.",
+          "In Montana",
+          "In Canada"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many Ankylosaurus skulls are there in the world?",
+        "options": [
+          "40",
+          "14",
+          "4"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Invent a dinosaur for the museum and present it to the class: My dinosaur is called… It lived… It was … metres long. It ate… It had… I like it because…",
+    "sources": [
+      {
+        "name": "Popular Science (USA)",
+        "date": "2 December 2026",
+        "url": "https://www.popsci.com/science/ankylosaurus-skull-smithsonian/"
+      },
+      {
+        "name": "FOX 10 Phoenix (USA)",
+        "date": "4 December 2026",
+        "url": "https://www.fox10phoenix.com/news/smithsonian-rare-ankylosaurus-skull-montana-display"
       }
     ]
   }
