@@ -365,7 +365,9 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   let S = {}; try { S = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) {}
   S.res = S.res || {}; S.hw = S.hw || {};
   // Homework without auto-correction (classes.json "nocheck": {"have": true}): answers are saved, not corrected
-  const HW = () => !!(window.Classes && Classes.isReady && Classes.isReady() && Classes.noCheck && Classes.noCheck("late-and-absent-4e", "have", "all"));
+  // "have": true = every step ; "have": ["s1", …, "s6"] = only those steps
+  const HW = p => !!(window.Classes && Classes.isReady && Classes.isReady() && Classes.noCheck && Classes.noCheck("late-and-absent-4e", "have", p || "all"));
+  const HWSTEPS = ["s1", "s2", "s3", "s4", "s5", "s6", "s7"], hwAny = () => HWSTEPS.some(HW), hwAll = () => HWSTEPS.every(HW);
   const hset = (k, v) => { S.hw[k] = v; save(); };
   const SAVED = () => T("✓ Saved. Your teacher will correct it.", "✓ Enregistré. Ton professeur le corrigera.");
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
@@ -421,12 +423,12 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   const found = {};
   function renderBank() {
     $("#bank").innerHTML = ORDER.map((id, i) => { const c = LOOK.find(x => x.id === id);
-      return `<p class="${S.res[id] && !HW() ? "used" : ""}"><b>${LET[i]}</b> ${esc(c.s)}</p>`; }).join("");
+      return `<p class="${S.res[id] && !HW("s1") ? "used" : ""}"><b>${LET[i]}</b> ${esc(c.s)}</p>`; }).join("");
   }
   function renderLook() {
     const st = stars();
     renderBank();
-    if (HW()) { $("#look").innerHTML = LOOK.map((c, n) => {
+    if (HW("s1")) { $("#look").innerHTML = LOOK.map((c, n) => {
         const l = S.hw[c.id], rid = "r" + c.id.slice(1), sel = S.hw[rid] || [], s = l ? LOOK.find(x => x.id === ORDER[LET.indexOf(l)]).s : null;
         return `<div class="sc" data-id="${c.id}"><div class="emo" aria-hidden="true">${n + 1} · ${c.e}</div>
         ${st >= 3 ? `<p class="bub t">…</p>` : `<p class="bub t">${esc(c.t)}</p>`}
@@ -447,7 +449,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   }
   $("#look").addEventListener("click", e => {
     const card = e.target.closest(".sc"); if (!card) return; const c = LOOK.find(x => x.id === card.dataset.id);
-    if (HW()) {
+    if (HW("s1")) {
       if (e.target.closest("[data-say]")) { say([c.t]); return; }
       const rid = "r" + c.id.slice(1), l = e.target.closest("[data-l]");
       if (l) { if (S.hw[c.id] !== l.dataset.l) { hset(c.id, l.dataset.l); hset(rid, []); } done(c.id); renderLook(); return; }
@@ -478,9 +480,9 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
         <div class="ex"><span class="tag2">a · 📅 yesterday</span><b>I <span class="ps">forgot</span> my exercise book yesterday.</b></div>
         <div class="ex"><span class="tag2">b · 👀 now</span><b>I<span class="pp">'ve forgotten</span> my exercise book!</b></div>
       </div>
-      ${THINK.map(k => `<div class="qrow" data-k="${k.id}"><p class="gapq">${T(esc(k.q), k.fr)}</p><div class="opts">${shuffle(k.o.map((o, i) => [o, i])).map(([o, i]) => `<button type="button" class="opt${HW() ? (S.hw[k.id] === i ? " on" : "") : S.res[k.id] && i === k.a ? " right" : ""}" data-i="${i}">${esc(o)}</button>`).join("")}</div></div>`).join("")}
-      ${HW() ? `<p class="saved" id="thsaved" ${THINK.every(k => S.hw[k.id] != null) ? "" : "hidden"}>${T("✓ Your answers are saved. Now write the rule on your worksheet: your teacher will correct it.", "✓ Tes réponses sont enregistrées. Écris maintenant la règle sur ta fiche : ton professeur la corrigera.")}</p>` : ""}
-      <div class="rule" id="rule" ${!HW() && THINK.every(k => S.res[k.id]) ? "" : "hidden"}>
+      ${THINK.map(k => `<div class="qrow" data-k="${k.id}"><p class="gapq">${T(esc(k.q), k.fr)}</p><div class="opts">${shuffle(k.o.map((o, i) => [o, i])).map(([o, i]) => `<button type="button" class="opt${HW("s2") ? (S.hw[k.id] === i ? " on" : "") : S.res[k.id] && i === k.a ? " right" : ""}" data-i="${i}">${esc(o)}</button>`).join("")}</div></div>`).join("")}
+      ${HW("s2") ? `<p class="saved" id="thsaved" ${THINK.every(k => S.hw[k.id] != null) ? "" : "hidden"}>${T("✓ Your answers are saved. Now write the rule on your worksheet: your teacher will correct it.", "✓ Tes réponses sont enregistrées. Écris maintenant la règle sur ta fiche : ton professeur la corrigera.")}</p>` : ""}
+      <div class="rule" id="rule" ${!HW("s2") && THINK.every(k => S.res[k.id]) ? "" : "hidden"}>
         <p><b>My rule</b></p>
         <p>${T("To say what I see <b>now</b> (the result), I use <span class=\"pp\">have / has + past participle</span>: <i>I've forgotten, she has lost, I haven't finished</i>.", "Pour faire un constat (le résultat maintenant), j'utilise have / has + participe passé.")}</p>
         <p>${T("With a time in the past (<i>yesterday, last week, on Monday</i>), I use the <span class=\"ps\">past simple</span>: <i>I forgot it yesterday</i>.", "Avec un moment passé précis, j'utilise le prétérit.")}</p>
@@ -489,7 +491,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   $("#think").addEventListener("click", e => {
     const b = e.target.closest(".opt"); if (!b) return;
     const row = b.closest("[data-k]"), k = THINK.find(x => x.id === row.dataset.k);
-    if (HW()) { hset(k.id, +b.dataset.i); done(k.id); $$(".opt", row).forEach(x => x.classList.toggle("on", x === b)); const sv = $("#thsaved"); if (sv) sv.hidden = !THINK.every(x => S.hw[x.id] != null); return; }
+    if (HW("s2")) { hset(k.id, +b.dataset.i); done(k.id); $$(".opt", row).forEach(x => x.classList.toggle("on", x === b)); const sv = $("#thsaved"); if (sv) sv.hidden = !THINK.every(x => S.hw[x.id] != null); return; }
     if (+b.dataset.i === k.a) { $$(".opt", row).forEach(x => x.classList.remove("wrong")); b.classList.add("right"); done(k.id); if (THINK.every(x => S.res[x.id])) $("#rule").hidden = false; }
     else b.classList.add("wrong");
   });
@@ -509,8 +511,8 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   function renderPart() {
     const st = stars();
     $("#part").innerHTML = VERBS.map(x => {
-      const ok = S.res[x.id] && !HW(), hv = S.hw[x.id];
-      if (HW()) return `<div class="vrow" data-id="${x.id}"><b lang="en">to ${x.v}</b>${st < 3 ? `<small>${x.fr}</small>` : ""}${st >= 3
+      const ok = S.res[x.id] && !HW("s3"), hv = S.hw[x.id];
+      if (HW("s3")) return `<div class="vrow" data-id="${x.id}"><b lang="en">to ${x.v}</b>${st < 3 ? `<small>${x.fr}</small>` : ""}${st >= 3
           ? `<input class="typed" data-v="${x.id}" placeholder="past participle" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(hv || "")}"><button type="button" class="btn" data-chk="${x.id}">Save</button>`
           : `<div class="opts">${shuffle([...new Set([x.p, st >= 2 && x.ps !== x.p ? x.ps : x.v, WRONG[x.v]])]).map(o => `<button type="button" class="opt${hv === o ? " on" : ""}" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`}<p class="fb"></p></div>`;
       const body = st >= 3
@@ -523,7 +525,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     const row = e.target.closest(".vrow"); if (!row) return; const x = VERBS.find(v => v.id === row.dataset.id), f = $(".fb", row);
     const o = e.target.closest(".opt"), c = e.target.closest("[data-chk]");
     let got = null; if (o) got = o.dataset.o; else if (c) got = $("input", row).value.trim().toLowerCase(); else return;
-    if (HW()) { if (!got) return; hset(x.id, got); done(x.id); if (o) $$(".opt", row).forEach(b => b.classList.toggle("on", b === o)); else fb(f, true, SAVED()); return; }
+    if (HW("s3")) { if (!got) return; hset(x.id, got); done(x.id); if (o) $$(".opt", row).forEach(b => b.classList.toggle("on", b === o)); else fb(f, true, SAVED()); return; }
     if (got === x.p) { if (o) o.classList.add("right"); else $("input", row).className = "typed right"; row.classList.add("ok"); done(x.id); fb(f, true, `I have ${x.p} ✓`); }
     else { if (o) o.classList.add("wrong"); else $("input", row).className = "typed wrong"; fb(f, false, got === x.ps && x.ps !== x.p ? `${got} is the past simple. The past participle?` : "Try again.", got === x.ps && x.ps !== x.p ? `${got}, c'est le prétérit. Et le participe passé ?` : "Essaie encore."); }
   });
@@ -545,9 +547,9 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
       ? `<p class="consigne" id="mk-cons" data-fr="Regarde l'image et écris la phrase avec have ou has.">Look at the picture and write the sentence. Use have or has.</p>`
       : `<p class="consigne" id="mk-cons" data-fr="Regarde l'image et touche les mots dans l'ordre. Attention : have ou has ?">Look at the picture and tap the words in order. Be careful: have or has?</p>`;
     $("#make").innerHTML = MAKE.map(m => {
-      const ok = S.res[m.id] && !HW(), want = m.w.join(" ") + ".", hv = S.hw[m.id], sv = HW() && hv ? `<p class="saved">${T("Saved:", "Enregistré :")} <i>${esc(hv)}</i></p>` : "", B = HW() ? "Save" : "Check";
+      const ok = S.res[m.id] && !HW("s4"), want = m.w.join(" ") + ".", hv = S.hw[m.id], sv = HW("s4") && hv ? `<p class="saved">${T("Saved:", "Enregistré :")} <i>${esc(hv)}</i></p>` : "", B = HW("s4") ? "Save" : "Check";
       if (ok) return `<div class="card ok"><div class="card-h"><span class="emo" aria-hidden="true" style="font-size:1.8rem">${m.e}</span><h3>${esc(want)}</h3><span class="done-tag">✓</span></div></div>`;
-      if (st >= 3) return `<div class="card" data-m="${m.id}"><div class="card-h"><span class="emo" aria-hidden="true" style="font-size:1.8rem">${m.e}</span><h3>${esc(m.w[0])} …</h3></div><input class="typed" placeholder="Write the sentence" autocomplete="off" spellcheck="false" value="${HW() ? esc(hv || "") : ""}"><div class="actions"><button type="button" class="btn" data-mchk>${B}</button></div><p class="fb"></p></div>`;
+      if (st >= 3) return `<div class="card" data-m="${m.id}"><div class="card-h"><span class="emo" aria-hidden="true" style="font-size:1.8rem">${m.e}</span><h3>${esc(m.w[0])} …</h3></div><input class="typed" placeholder="Write the sentence" autocomplete="off" spellcheck="false" value="${HW("s4") ? esc(hv || "") : ""}"><div class="actions"><button type="button" class="btn" data-mchk>${B}</button></div><p class="fb"></p></div>`;
       const tiles = shuffle(m.w.concat(st >= 2 ? m.trap : []));
       built[m.id] = [];
       return `<div class="card" data-m="${m.id}"><div class="card-h"><span class="emo" aria-hidden="true" style="font-size:1.8rem">${m.e}</span></div><div class="answer"></div><div class="tiles">${tiles.map((t, i) => `<button type="button" class="tile" data-t="${i}">${esc(t)}</button>`).join("")}</div><div class="actions"><button type="button" class="btn" data-mchk>${B}</button><button type="button" class="btn lite" data-mclr>Clear</button></div>${sv}<p class="fb"></p></div>`;
@@ -562,7 +564,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     if (e.target.closest("[data-mclr]")) { $$(".answer .tile", card).forEach(t => t.remove()); $$(".tiles .tile", card).forEach(t => t.classList.remove("used")); return; }
     if (e.target.closest("[data-mchk]")) {
       const inp = $("input", card), got = inp ? inp.value : $$(".answer .tile", card).map(t => t.textContent).join(" ");
-      if (HW()) { if (!got.trim()) { fb(f, false, "Write or build your sentence first.", "Écris ou construis d'abord ta phrase."); return; } hset(m.id, got.trim()); done(m.id); fb(f, true, SAVED()); const s0 = $(".saved", card); if (s0) s0.remove(); return; }
+      if (HW("s4")) { if (!got.trim()) { fb(f, false, "Write or build your sentence first.", "Écris ou construis d'abord ta phrase."); return; } hset(m.id, got.trim()); done(m.id); fb(f, true, SAVED()); const s0 = $(".saved", card); if (s0) s0.remove(); return; }
       if (near(got, want)) { done(m.id); say([want + "."]); renderMake(); }
       else { fb(f, false, inp ? "Not yet: check have / has and the past participle." : "Not yet: check the order, have / has and the past participle.", "Pas encore : vérifie have / has et le participe passé."); if (inp) inp.className = "typed wrong"; else $(".answer", card).className = "answer wrong"; }
     }
@@ -578,12 +580,12 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     {id: "p6", s: "Sorry, I ___ my homework. Can I give it to you tomorrow?", o: ["didn't finish", "haven't finished"], a: 1}
   ];
   function renderChoose() {
-    if (HW()) { $("#choose").innerHTML = CHOOSE.map(c => { const h = S.hw[c.id]; return `<div class="qrow" data-c="${c.id}"><p class="gapq">${esc(c.s).replace("___", h != null ? `<b>${esc(c.o[h])}</b>` : "______")}</p><div class="opts">${c.o.map((o, i) => `<button type="button" class="opt${h === i ? " on" : ""}" data-i="${i}">${esc(o)}</button>`).join("")}</div></div>`; }).join(""); return; }
+    if (HW("s5")) { $("#choose").innerHTML = CHOOSE.map(c => { const h = S.hw[c.id]; return `<div class="qrow" data-c="${c.id}"><p class="gapq">${esc(c.s).replace("___", h != null ? `<b>${esc(c.o[h])}</b>` : "______")}</p><div class="opts">${c.o.map((o, i) => `<button type="button" class="opt${h === i ? " on" : ""}" data-i="${i}">${esc(o)}</button>`).join("")}</div></div>`; }).join(""); return; }
     $("#choose").innerHTML = CHOOSE.map(c => `<div class="qrow" data-c="${c.id}"><p class="gapq">${esc(c.s).replace("___", S.res[c.id] ? `<b class="${c.a ? "pp" : "ps"}">${esc(c.o[c.a])}</b>` : "______")}</p><div class="opts">${c.o.map((o, i) => `<button type="button" class="opt${S.res[c.id] && i === c.a ? " right" : ""}" data-i="${i}">${esc(o)}</button>`).join("")}</div></div>`).join("");
   }
   $("#choose").addEventListener("click", e => {
     const b = e.target.closest(".opt"); if (!b) return; const row = b.closest("[data-c]"), c = CHOOSE.find(x => x.id === row.dataset.c);
-    if (HW()) { hset(c.id, +b.dataset.i); done(c.id); renderChoose(); return; }
+    if (HW("s5")) { hset(c.id, +b.dataset.i); done(c.id); renderChoose(); return; }
     if (+b.dataset.i === c.a) { done(c.id); renderChoose(); } else b.classList.add("wrong");
   });
 
@@ -596,7 +598,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   ];
   function renderTurn() {
     const st = stars();
-    const hw = HW();
+    const hw = HW("s6");
     $("#turn").innerHTML = TURN.map(x => `<div class="sc${S.res[x.id] && !hw ? " ok" : ""}" data-s="${x.id}"><div class="emo" aria-hidden="true">${x.e}</div><p class="bub t">${esc(x.t)}</p>
       ${st < 3 ? `<p class="starter">${esc(x.start)}</p>` : ""}
       <input class="typed${S.res[x.id] && !hw ? " right" : ""}" placeholder="Your answer" autocomplete="off" spellcheck="false" value="${hw ? esc(S.hw[x.id] || "") : ""}">
@@ -606,7 +608,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     const card = e.target.closest("[data-s]"); if (!card) return; const x = TURN.find(v => v.id === card.dataset.s), f = $(".fb", card), inp = $("input", card);
     if (e.target.closest("[data-tmod]")) { say([x.t, x.model]); return; }
     if (!e.target.closest("[data-tchk]")) return;
-    if (HW()) { if (!inp.value.trim()) return; hset(x.id, inp.value.trim()); done(x.id); fb(f, true, SAVED()); return; }
+    if (HW("s6")) { if (!inp.value.trim()) return; hset(x.id, inp.value.trim()); done(x.id); fb(f, true, SAVED()); return; }
     if (x.ok.some(w => near(inp.value, w))) { inp.className = "typed right"; card.classList.add("ok"); done(x.id); fb(f, true, "Well done! Now listen to the model and say it."); }
     else { inp.className = "typed wrong"; fb(f, false, "Use have / has + past participle (I've forgotten…, I haven't finished…).", "Utilise have / has + participe passé."); }
   });
@@ -644,7 +646,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     const rows = IV.map(x => {
       const who = `<span class="who ${x.w}">${WHO[x.w]}</span>`;
       if (!x.id) return `<div class="ivr ok">${who}<p class="gapq">${esc(x.s)}</p></div>`;
-      if (HW()) { const h = S.hw[x.id];
+      if (HW("s7")) { const h = S.hw[x.id];
         const act = st >= 3 ? `<div class="tin">${x.g.map((_, k) => `<input class="typed" data-g="${k}" placeholder="${x.g.length > 1 ? (k ? "verb" : "auxiliary") : "verb"}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc((h || [])[k] || "")}">`).join("")}<button type="button" class="btn" data-ivchk>Save</button></div><p class="fb"></p>`
           : `<div class="opts">${(ivOpts[x.id + st] || (ivOpts[x.id + st] = shuffle([x.g, x.o].concat(st >= 2 ? [x.x] : [])))).map(o => `<button type="button" class="opt${h && h.join("|") === o.join("|") ? " on" : ""}" data-o="${esc(o.join("|"))}">${esc(lab(o))}</button>`).join("")}</div>`;
         return `<div class="ivr" data-v="${x.id}">${who}<p class="gapq">${fill(showS(x.s), h && st < 3 ? h : null)}</p>${act}</div>`; }
@@ -654,7 +656,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
       else if (!ok) { const os = ivOpts[x.id + st] || (ivOpts[x.id + st] = shuffle([x.g, x.o].concat(st >= 2 ? [x.x] : []))); act = `<div class="opts">${os.map(o => `<button type="button" class="opt" data-o="${esc(o.join("|"))}">${esc(lab(o))}</button>`).join("")}</div>`; }
       return `<div class="ivr${ok ? " ok" : ""}" data-v="${x.id}">${who}<p class="gapq">${body}</p>${act}</div>`;
     }).join("");
-    const all = !HW() && IV.every(x => !x.id || S.res[x.id]);
+    const all = !HW("s7") && IV.every(x => !x.id || S.res[x.id]);
     $("#iv").innerHTML = rows + (all ? `<div class="rule"><p><b>The clues</b></p>
       <p><span class="ps">Past simple</span>: <i>last year, in October, that day, last month, last week</i> · <i>When…?</i></p>
       <p><span class="pp">Present perfect</span>: <i>ever, yet, since then, this year</i> · ${T("a result you can see now", "un résultat visible maintenant")} (<i>Look! The bus has arrived!</i>)</p>
@@ -665,7 +667,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
     if (e.target.closest("[data-ivsay]")) { let j = 0; say(IV.map(x => x.id ? (j = 0, x.s.replace(/ \([^)]+\)/, "").replace(/___/g, () => x.g[j++])) : x.s)); return; }
     const row = e.target.closest("[data-v]"); if (!row) return; const x = IV.find(v => v.id === row.dataset.v);
     const o = e.target.closest(".opt");
-    if (HW()) {
+    if (HW("s7")) {
       if (o) { hset(x.id, o.dataset.o.split("|")); done(x.id); renderIv(); return; }
       if (e.target.closest("[data-ivchk]")) { const v = $$("input", row).map(i => i.value.trim()); if (v.some(t => !t)) { fb($(".fb", row), false, "Fill in every gap first.", "Complète d'abord tous les trous."); return; } hset(x.id, v); done(x.id); fb($(".fb", row), true, SAVED()); }
       return;
@@ -681,33 +683,48 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
 
   /* ---------- homework box: answers in PDF for Pronote ---------- */
   function renderHw() {
-    const box = $("#hw-box"); if (!HW()) { box.hidden = true; box.innerHTML = ""; return; }
+    const box = $("#hw-box"); if (!hwAny()) { box.hidden = true; box.innerHTML = ""; return; }
     box.hidden = false;
-    box.innerHTML = `<p class="consigne" style="font-weight:700" data-fr="Devoir à la maison : fais les 7 étapes. Tes réponses sont enregistrées, pas corrigées : ton professeur les corrigera. À la fin, télécharge tes réponses en PDF et dépose-les sur Pronote.">Homework: do the 7 steps. Your answers are saved, not corrected: your teacher will correct them. At the end, download your answers as a PDF and hand them in on Pronote.</p>`;
+    box.innerHTML = hwAll() ? `<p class="consigne" style="font-weight:700" data-fr="Devoir à la maison : fais les 7 étapes. Tes réponses sont enregistrées, pas corrigées : ton professeur les corrigera. À la fin, télécharge tes réponses en PDF et dépose-les sur Pronote.">Homework: do the 7 steps. Your answers are saved, not corrected: your teacher will correct them. At the end, download your answers as a PDF and hand them in on Pronote.</p>`
+      : `<p class="consigne" style="font-weight:700" data-fr="Devoir à la maison : les étapes avec un bouton Save (Enregistrer) ne sont pas corrigées sur le site : ton professeur les corrigera. Les autres se corrigent avec Check. À la fin, télécharge tes réponses en PDF et dépose-les sur Pronote.">Homework: the steps with a Save button are not corrected on the site: your teacher will correct them. The other steps have a Check button. At the end, download your answers as a PDF and hand them in on Pronote.</p>`;
     if (window.ExportPDF) box.appendChild(ExportPDF.button("📄 Mes réponses en PDF, pour Pronote", () => ({
       title: "Oh no, I've forgotten it! · Homework", file: "Ive-forgotten-it_devoir",
       intro: "Tes réponses des 7 étapes se téléchargent en PDF. Dépose-le ensuite sur Pronote.",
       build(d) {
         const H = S.hw, nr = "(no answer)";
         d.h("Oh no, I've forgotten it! · Homework · 4e", 16);
+        if (HW("s1")) {
         d.h("Step 1 · Look and listen · match and find", 13);
         LOOK.forEach((c, n) => { const l = H[c.id], s = l ? LOOK.find(x => x.id === ORDER[LET.indexOf(l)]).s : null, sel = H["r" + c.id.slice(1)] || [];
           d.p([[(n + 1) + ". " + c.t + "  ->  ", "R"], [s ? l + ". " + s : nr, "B"]], {size: 11, gap: 0});
           d.p([["The words of the verb: " + (s && sel.length ? sel.map(k => words(s)[k]).join(" ") : nr), "I"]], {size: 10, indent: 16, gap: 4}); });
+        }
+        if (HW("s2")) {
         d.h("Step 2 · Think", 13);
         d.p([["a. I forgot my exercise book yesterday.   b. I've forgotten my exercise book!", "I"]], {size: 10.5, gap: 4});
         THINK.forEach((k, i) => d.p([[(i + 1) + ". " + k.q + "  ->  ", "R"], [H[k.id] != null ? k.o[H[k.id]] : nr, "B"]], {size: 11, gap: 2}));
+        }
+        if (HW("s3")) {
         d.h("Step 3 · The past participle", 13);
         d.p(VERBS.map(x => [["to " + x.v + " -> " + (H[x.id] || "......") + "     ", "R"]]).flat(), {size: 11, lead: 1.7, gap: 4});
+        }
+        if (HW("s4")) {
         d.h("Step 4 · Make the sentence", 13);
         MAKE.forEach((m, i) => d.p([[(i + 1) + ". ", "R"], [H[m.id] || nr, "B"]], {size: 11, gap: 2}));
+        }
+        if (HW("s5")) {
         d.h("Step 5 · Yesterday or now?", 13);
         CHOOSE.forEach((c, i) => d.p([[String.fromCharCode(97 + i) + ". " + c.s.replace("___", "[" + (H[c.id] != null ? c.o[H[c.id]] : "......") + "]"), "R"]], {size: 11, gap: 2}));
+        }
+        if (HW("s6")) {
         d.h("Step 6 · Your turn", 13);
         TURN.forEach((x, i) => d.p([[(i + 1) + ". " + x.t + "  ->  ", "R"], [H[x.id] || nr, "B"]], {size: 11, gap: 2}));
+        }
+        if (HW("s7")) {
         d.h("Step 7 · At the bus stop · past simple or present perfect?", 13);
         IV.forEach(x => { const who = x.w === "j" ? "Journalist: " : x.w === "m" ? "Maya: " : "      ";
           let k = 0; const h = x.id ? H[x.id] : null; d.p([[who, "B"], [x.id ? x.s.replace(/___/g, () => "[" + ((h || [])[k++] || "......") + "]") : x.s, "R"]], {size: 11, gap: 1}); });
+        }
       }
     })));
   }
@@ -729,7 +746,7 @@ details.prof ul{margin:10px 0 0;padding-left:20px;display:flex;flex-direction:co
   let lastSig = null;
   function renderAll(force) {
     renderLevel();
-    const sig = stars() + "|" + HW(); if (!force && sig === lastSig) return; lastSig = sig;
+    const sig = stars() + "|" + HWSTEPS.map(HW).join(""); if (!force && sig === lastSig) return; lastSig = sig;
     renderHw(); renderLook(); renderThink(); renderPart(); renderMake(); renderChoose(); renderTurn(); renderIv(); progress();
   }
   if (C()) C().mountPicker($("#class-box"));
