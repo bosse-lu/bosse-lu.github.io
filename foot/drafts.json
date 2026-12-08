@@ -1,103 +1,5 @@
 [
   {
-    "id": "2026-11-29-arsenal-city-draw",
-    "date": "2026-11-29",
-    "level": "4e",
-    "topic": "Premier League",
-    "country": "England",
-    "flag": "england",
-    "emoji": "⚖️",
-    "title": "Arsenal and Man City share the points in a big match",
-    "lead": "The top 2 teams in the Premier League drew 2-2 at the Emirates Stadium, and Arsenal are still 6 points clear at the top.",
-    "body": [
-      "On Sunday 29 November 2026, Arsenal played Manchester City at the Emirates Stadium, in London. There were 60,243 fans in the stadium for the match between the first and the second teams in the table.",
-      "City scored first. In the 34th minute, Joško Gvardiol passed the ball back to Erling Haaland, and he scored his 10th league goal of the season. 6 minutes later, Kai Havertz equalised for Arsenal with a header.",
-      "Just after half-time, Ayyoub Bouaddi made a great run and passed to Enzo Fernández, who scored: 2-1 to City! But in the 83rd minute, the City goalkeeper, Gianluigi Donnarumma, missed the ball from a corner, and it went into the net off Jurriën Timber.",
-      "In stoppage time, the ball hit the arm of an Arsenal player in the penalty area. City wanted a penalty, but after a VAR check, the referee said no, so the City players were angry. Arsenal have 29 points and City have 23."
-    ],
-    "keywords": [
-      [
-        "share",
-        "partagent"
-      ],
-      [
-        "clear",
-        "d'avance"
-      ],
-      [
-        "passed the ball back",
-        "a remis le ballon en retrait"
-      ],
-      [
-        "equalised",
-        "a égalisé"
-      ],
-      [
-        "header",
-        "une tête"
-      ],
-      [
-        "missed",
-        "a manqué"
-      ],
-      [
-        "stoppage time",
-        "temps additionnel"
-      ],
-      [
-        "penalty area",
-        "surface de réparation"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Who scored City's first goal?",
-        "options": [
-          "Enzo Fernández",
-          "Erling Haaland",
-          "Joško Gvardiol"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "How did Kai Havertz score?",
-        "options": [
-          "With a header",
-          "With a penalty",
-          "With a free kick"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "How many points have Arsenal got now?",
-        "options": [
-          "23 points",
-          "26 points",
-          "29 points"
-        ],
-        "answer": 2
-      }
-    ],
-    "turn": "Your turn! You are the referee. Was it a penalty or not? Explain your decision in 2 or 3 sentences: \"I think it was / wasn't a penalty because … The player's arm was …\"",
-    "sources": [
-      {
-        "name": "Sky Sports (UK)",
-        "date": "29 November 2026",
-        "url": "https://www.skysports.com/football/arsenal-vs-man-city/report/559554"
-      },
-      {
-        "name": "ESPN (UK)",
-        "date": "29 November 2026",
-        "url": "https://www.espn.co.uk/football/story/_/id/50633479/arsenal-man-city-premier-league-result-score-recap"
-      },
-      {
-        "name": "ESPN / AP (USA)",
-        "date": "29 November 2026",
-        "url": "https://www.espn.com/soccer/report/_/gameId/401878753"
-      }
-    ]
-  },
-  {
     "id": "2026-12-01-lionesses-beat-ukraine",
     "date": "2026-12-01",
     "level": "4e",
@@ -388,6 +290,104 @@
         "name": "ESPN (Australia)",
         "date": "5 December 2026",
         "url": "https://www.espn.com.au/football/report/_/gameId/401879215"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-ireland-england-brazil",
+    "date": "2026-12-08",
+    "level": "4e",
+    "topic": "Women's football",
+    "country": "Ireland",
+    "flag": "ireland",
+    "emoji": "☘️",
+    "title": "Ireland and England are going to Brazil!",
+    "lead": "The Republic of Ireland and England have qualified for the 2027 Women's World Cup after big wins on Saturday.",
+    "body": [
+      "On Saturday 5 December 2026, Ireland played Poland at the Aviva Stadium, in Dublin. It was the second leg of their World Cup play-off final, and Ireland were already 1-0 up after the first leg. There were 50,549 fans in the stadium: a record for a women's sports event in Ireland!",
+      "Just before half-time, Caitlin Hayes headed the ball against the crossbar, and Anna Patten scored from the rebound. In the 68th minute, the captain, Katie McCabe, crossed the ball and Emily Murphy tapped the ball in. 2-0!",
+      "At the end, McCabe said she \"couldn't believe it\". It's the second World Cup in a row for Ireland, because they also played in the 2023 tournament.",
+      "On the same day, the Lionesses beat Ukraine 3-0 at Wembley, with goals from Alessia Russo, Beth Mead and Georgia Stanway, so England won 7-0 in total. The World Cup starts on 24 June 2027, in Brazil."
+    ],
+    "keywords": [
+      [
+        "second leg",
+        "match retour"
+      ],
+      [
+        "already",
+        "déjà"
+      ],
+      [
+        "record",
+        "record"
+      ],
+      [
+        "crossbar",
+        "barre transversale"
+      ],
+      [
+        "rebound",
+        "ballon renvoyé"
+      ],
+      [
+        "tapped the ball in",
+        "a poussé le ballon au fond"
+      ],
+      [
+        "in a row",
+        "d'affilée"
+      ],
+      [
+        "in total",
+        "au total (sur les deux matchs)"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where did Ireland play Poland?",
+        "options": [
+          "In Gdansk",
+          "In Dublin",
+          "At Wembley"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who scored Ireland's first goal?",
+        "options": [
+          "Anna Patten",
+          "Katie McCabe",
+          "Caitlin Hayes"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What was England's total score against Ukraine?",
+        "options": [
+          "3-0",
+          "4-0",
+          "7-0"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Your turn! Your national team is going to the World Cup. Write a message to the players in 2 or 3 sentences: \"Congratulations! I was so happy when … In Brazil, I hope …\"",
+    "sources": [
+      {
+        "name": "The Irish News / Reuters (UK)",
+        "date": "6 December 2026",
+        "url": "https://www.irishnews.com/sport/soccer/republic-of-ireland-seal-womens-world-cup-qualification-with-win-over-poland-in-front-of-record-crowd-PFOTM52DGREHJHFG4DJVML4VLM/"
+      },
+      {
+        "name": "Irish Examiner (Ireland)",
+        "date": "6 December 2026",
+        "url": "https://www.irishexaminer.com/sport/soccer/arid-41946861.html"
+      },
+      {
+        "name": "Al Jazeera (Qatar)",
+        "date": "6 December 2026",
+        "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut"
       }
     ]
   }
