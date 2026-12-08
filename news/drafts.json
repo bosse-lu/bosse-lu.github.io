@@ -1,102 +1,5 @@
 [
   {
-    "id": "2026-11-29-longleat-baby-hippo",
-    "date": "2026-11-29",
-    "level": "5e",
-    "topic": "Animals",
-    "country": "England",
-    "flag": "england",
-    "emoji": "🦛",
-    "title": "A baby hippo at Longleat!",
-    "lead": "For the first time in more than 40 years, a baby hippo was born at Longleat Safari Park, in England.",
-    "body": [
-      "Longleat is a safari park in Wiltshire, in the south-west of England. Visitors drive their cars through the park and see wild animals. In November 2026, the keepers were very happy: a baby hippo was born! It is the first one at Longleat in more than 40 years.",
-      "The mother is called Matylda. She came from the Czech Republic in summer 2025 with her sister, Manon. Then two more hippos arrived from Whipsnade Zoo: Lola and her son, Hodor.",
-      "The birth took a few hours. The baby has no name, and the keepers don't know if it is a boy or a girl! Now it stays with its mum in the hippo house.",
-      "An adult hippo can weigh 4.5 tonnes and eat 40 kilograms of grass every day! But hippos are in danger in the wild, so every baby is important. For the keepers, it is a 'special Christmas gift'."
-    ],
-    "keywords": [
-      [
-        "keepers",
-        "soigneurs"
-      ],
-      [
-        "born",
-        "né"
-      ],
-      [
-        "came from",
-        "venait de"
-      ],
-      [
-        "arrived",
-        "sont arrivés"
-      ],
-      [
-        "birth",
-        "naissance"
-      ],
-      [
-        "weigh",
-        "peser"
-      ],
-      [
-        "grass",
-        "herbe"
-      ],
-      [
-        "in danger",
-        "en danger"
-      ],
-      [
-        "gift",
-        "cadeau"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "When was the last hippo born at Longleat before this baby?",
-        "options": [
-          "More than 40 years ago",
-          "4 years ago",
-          "Last summer"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "Where did Matylda come from?",
-        "options": [
-          "Whipsnade Zoo",
-          "The Czech Republic",
-          "Africa"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Is the baby hippo a boy or a girl?",
-        "options": [
-          "A boy",
-          "A girl",
-          "Nobody knows yet"
-        ],
-        "answer": 2
-      }
-    ],
-    "turn": "Choose a name for the baby hippo and present it to the class: I think the baby hippo's name should be… because… It is a good name for a hippo because…",
-    "sources": [
-      {
-        "name": "The Independent, via AOL (UK)",
-        "date": "26 November 2026",
-        "url": "https://www.aol.com/articles/uk-safari-park-welcomes-first-160053000.html"
-      },
-      {
-        "name": "Warminster Journal (England)",
-        "date": "26 November 2026",
-        "url": "https://warminsterjournal.co.uk/longleat-hippo-calf-born/"
-      }
-    ]
-  },
-  {
     "id": "2026-12-01-masai-russell-hurdles",
     "date": "2026-12-01",
     "level": "4e",
@@ -385,6 +288,112 @@
         "name": "FOX 10 Phoenix (USA)",
         "date": "4 December 2026",
         "url": "https://www.fox10phoenix.com/news/smithsonian-rare-ankylosaurus-skull-montana-display"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-helios-giant-sun",
+    "date": "2026-12-08",
+    "level": "4e",
+    "topic": "Art & Science",
+    "country": "England",
+    "flag": "england",
+    "emoji": "☀️",
+    "title": "A giant Sun in London!",
+    "lead": "A British artist has made a huge sculpture of the Sun for a university in London.",
+    "body": [
+      "On 2 December 2026, a giant Sun appeared in London! It is called Helios, and it is a sculpture by the British artist Luke Jerram. It is 9 metres wide and almost 30 metres around, so it is the biggest scientific sculpture of the Sun in the world.",
+      "To make it, the artist has used more than 400,000 photos of the Sun's surface, from 2018 to 2024. On it, you can see sunspots and solar flares. Some of them are as big as a small house!",
+      "Luke Jerram worked with Professor Lucie Green, a scientist who studies the Sun. The sculpture is in a building of University College London (UCL), near the Olympic Park. It is a present for the university's 200th birthday, because UCL opened in 1826. Visitors can also hear music with real sounds from NASA.",
+      "Every six months, Helios will change places with Gaia, a giant sculpture of the Earth by the same artist. Professor Green hopes the Sun will inspire young people to become scientists."
+    ],
+    "keywords": [
+      [
+        "sculpture",
+        "sculpture"
+      ],
+      [
+        "wide",
+        "large"
+      ],
+      [
+        "around",
+        "de tour (circonférence)"
+      ],
+      [
+        "has used",
+        "a utilisé"
+      ],
+      [
+        "surface",
+        "surface"
+      ],
+      [
+        "sunspots",
+        "taches solaires"
+      ],
+      [
+        "solar flares",
+        "éruptions solaires"
+      ],
+      [
+        "studies",
+        "étudie"
+      ],
+      [
+        "change places",
+        "échanger leurs places"
+      ],
+      [
+        "inspire",
+        "inspirer, donner envie"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "How many photos of the Sun has the artist used?",
+        "options": [
+          "About 4,000",
+          "About 40,000",
+          "More than 400,000"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why is the sculpture at UCL now?",
+        "options": [
+          "For a football match",
+          "For the university's 200th birthday",
+          "For a new school year"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What will happen every six months?",
+        "options": [
+          "Helios will change places with Gaia",
+          "Helios will go to Paris",
+          "Helios will get new photos"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "You are a guide at UCL. Present Helios to a group of visitors: Welcome! This is… It is … metres wide. The artist has used… I think it is amazing because…",
+    "sources": [
+      {
+        "name": "Africanews",
+        "date": "3 December 2026",
+        "url": "https://www.africanews.com/2026/12/03/giant-nine-metre-sun-lights-up-university-college-london/"
+      },
+      {
+        "name": "Time Out London (UK)",
+        "date": "24 November 2026",
+        "url": "https://www.timeout.com/london/news/sun-sculpture-helios-luke-jerram-ucl-east-112426"
+      },
+      {
+        "name": "Secret London (UK)",
+        "date": "4 December 2026",
+        "url": "https://secretldn.com/worlds-largest-sculpture-of-the-sun-luke-jerram-helios/"
       }
     ]
   }
