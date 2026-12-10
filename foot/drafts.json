@@ -1,103 +1,5 @@
 [
   {
-    "id": "2026-12-01-lionesses-beat-ukraine",
-    "date": "2026-12-01",
-    "level": "4e",
-    "topic": "Women's football",
-    "country": "England",
-    "flag": "england",
-    "emoji": "🦁",
-    "title": "The Lionesses win 4-0 and get closer to the World Cup",
-    "lead": "England's women beat Ukraine 4-0 in the first leg of their play-off, so they are very close to the 2027 World Cup in Brazil.",
-    "body": [
-      "On Tuesday 1 December 2026, England played Ukraine in a World Cup play-off. It was the first leg, and it was Ukraine's home match, but it was at the Pinatar Arena, in Spain.",
-      "The Lionesses had a lot of chances, but Ukraine defended well. Then, on the last kick of the first half, Maya Le Tisser took a corner and the ball went in off a Ukraine player: an own goal!",
-      "In the 63rd minute, Ella Toone found Alessia Russo, who scored. Near the end, Georgia Stanway scored twice in 3 minutes, the second time with a tap-in after a pass from Keira Walsh. England had 32 shots!",
-      "The second leg is on Saturday 5 December at Wembley. Coach Sarina Wiegman said: \"It's nice now to go to Wembley.\" Ireland have also won their first leg, 1-0 in Poland, but Scotland and Wales have lost theirs."
-    ],
-    "keywords": [
-      [
-        "play-off",
-        "match de barrage"
-      ],
-      [
-        "first leg",
-        "match aller"
-      ],
-      [
-        "chances",
-        "occasions"
-      ],
-      [
-        "defended",
-        "a défendu"
-      ],
-      [
-        "own goal",
-        "but contre son camp"
-      ],
-      [
-        "tap-in",
-        "but poussé de près"
-      ],
-      [
-        "shots",
-        "tirs"
-      ],
-      [
-        "second leg",
-        "match retour"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Where was the match?",
-        "options": [
-          "In Ukraine",
-          "In Spain",
-          "At Wembley"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "How many goals did Georgia Stanway score?",
-        "options": [
-          "2",
-          "1",
-          "3"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "Which other team won its first leg?",
-        "options": [
-          "Scotland",
-          "Wales",
-          "Ireland"
-        ],
-        "answer": 2
-      }
-    ],
-    "turn": "Your turn! You are a Lionesses fan. Write a message to the team before the match at Wembley in 2 or 3 sentences: \"Well done for … On Saturday, I hope … Come on England!\"",
-    "sources": [
-      {
-        "name": "The Analyst – Opta (UK)",
-        "date": "1 December 2026",
-        "url": "https://theanalyst.com/articles/ukraine-0-4-england-womens-world-cup-2027-play-off-first-leg"
-      },
-      {
-        "name": "The 42 / AFP (Ireland)",
-        "date": "1 December 2026",
-        "url": "https://www.the42.ie/england-close-in-on-world-cup-qualification-7244715-Dec2026/"
-      },
-      {
-        "name": "Irish Examiner (Ireland)",
-        "date": "1 December 2026",
-        "url": "https://www.irishexaminer.com/sport/soccer/arid-41945118.html"
-      }
-    ]
-  },
-  {
     "id": "2026-12-03-cavan-sullivan-guinness-records",
     "date": "2026-12-03",
     "level": "4e",
@@ -388,6 +290,99 @@
         "name": "Al Jazeera (Qatar)",
         "date": "6 December 2026",
         "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-mbappe-arsenal-real-madrid",
+    "date": "2026-12-10",
+    "level": "4e",
+    "topic": "Champions League",
+    "country": "England",
+    "flag": "england",
+    "emoji": "⚡",
+    "title": "Mbappé scores twice as Real Madrid beat Arsenal 4-2",
+    "lead": "Real Madrid scored 4 goals in the first half at the Emirates Stadium, and French star Kylian Mbappé was the hero of the night.",
+    "body": [
+      "On Wednesday 9 December 2026, Arsenal played Real Madrid at the Emirates Stadium, in London. It was a big Champions League match, and Kylian Mbappé, the captain of France, was the hero of the night.",
+      "The Spanish team started very fast. After only 2 minutes, Mbappé scored, and 2 minutes later Yan Diomande made it 0-2. Martin Ødegaard scored for Arsenal, but in the 19th minute Mbappé ran past a defender, cut inside and scored again with his left foot. What a goal!",
+      "Then Viktor Gyökeres headed in a corner from Declan Rice: 2-3. But just before half-time, Jude Bellingham scored from close range after another corner. Nobody scored in the second half, so it finished 2-4.",
+      "Real Madrid, coached by José Mourinho, have won all their 6 matches, so they are already in the last 16. But Arsenal haven't won for 6 games and they are ninth. They need to finish in the top 8 after their last 2 matches, in January."
+    ],
+    "keywords": [
+      [
+        "hero",
+        "héros"
+      ],
+      [
+        "made it 0-2",
+        "a porté le score à 0-2"
+      ],
+      [
+        "ran past",
+        "a dépassé (en courant)"
+      ],
+      [
+        "cut inside",
+        "a repiqué vers l'intérieur"
+      ],
+      [
+        "headed in",
+        "a marqué de la tête"
+      ],
+      [
+        "from close range",
+        "de près"
+      ],
+      [
+        "last 16",
+        "huitièmes de finale"
+      ],
+      [
+        "haven't won",
+        "n'ont pas gagné"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored twice for Real Madrid?",
+        "options": [
+          "Jude Bellingham",
+          "Kylian Mbappé",
+          "Yan Diomande"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What was the score at half-time?",
+        "options": [
+          "Arsenal 2-4 Real Madrid",
+          "Arsenal 2-2 Real Madrid",
+          "Arsenal 0-4 Real Madrid"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where are Arsenal in the table?",
+        "options": [
+          "First",
+          "Eighth",
+          "Ninth"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Your turn! You are a journalist. Ask Kylian Mbappé 2 or 3 questions about the match, then imagine his answers: \"How did you feel when …? Which goal …? What about Arsenal …?\"",
+    "sources": [
+      {
+        "name": "Sky Sports (UK)",
+        "date": "9 December 2026",
+        "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"
+      },
+      {
+        "name": "ESPN (USA)",
+        "date": "9 December 2026",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401915367"
       }
     ]
   }
