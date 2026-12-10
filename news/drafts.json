@@ -1,107 +1,5 @@
 [
   {
-    "id": "2026-12-01-masai-russell-hurdles",
-    "date": "2026-12-01",
-    "level": "4e",
-    "topic": "Sport",
-    "country": "USA",
-    "flag": "usa",
-    "emoji": "🏃‍♀️",
-    "title": "Masai Russell: the fastest hurdler in the world",
-    "lead": "American athlete Masai Russell has won the prize for the best female athlete of 2026.",
-    "body": [
-      "On 29 November 2026, World Athletics gave its awards to the best athletes of the year at a ceremony in Monaco. The winner in the women's category was Masai Russell, from the USA. She is 26 years old and her event is the 100m hurdles: athletes run 100 metres and jump over 10 small barriers.",
-      "Russell has had an incredible year because she has never lost a 100m hurdles race in 2026! On 27 August, in Zurich, Switzerland, she broke the world record. She ran in 12.09 seconds, so she was 0.03 seconds faster than the old record from 2022.",
-      "She has also become champion at the first World Athletics Ultimate Championship, in Budapest. And she already has an Olympic gold medal: she won it in Paris in 2024.",
-      "For Russell, the prize is \"a dream come true\". But she wants more: she thinks she can be the first woman to run the race in less than 12 seconds!"
-    ],
-    "keywords": [
-      [
-        "awards",
-        "récompenses, prix"
-      ],
-      [
-        "ceremony",
-        "cérémonie"
-      ],
-      [
-        "hurdles",
-        "haies (course de haies)"
-      ],
-      [
-        "jump over",
-        "sauter par-dessus"
-      ],
-      [
-        "barriers",
-        "barrières, obstacles"
-      ],
-      [
-        "has never lost",
-        "n'a jamais perdu"
-      ],
-      [
-        "broke",
-        "a battu (un record)"
-      ],
-      [
-        "faster",
-        "plus rapide"
-      ],
-      [
-        "a dream come true",
-        "un rêve devenu réalité"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Where did the awards ceremony take place?",
-        "options": [
-          "In Zurich",
-          "In Monaco",
-          "In Budapest"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "What was Russell's time in Zurich?",
-        "options": [
-          "12.12 seconds",
-          "12.33 seconds",
-          "12.09 seconds"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "What does Russell want to do next?",
-        "options": [
-          "Win her first Olympic medal",
-          "Run the race in less than 12 seconds",
-          "Become a football player"
-        ],
-        "answer": 1
-      }
-    ],
-    "turn": "Present a sportsman or sportswoman you admire to the class: My favourite athlete is… He / She has won… I admire him / her because… One day, I want to…",
-    "sources": [
-      {
-        "name": "NBC Sports (USA)",
-        "date": "29 November 2026",
-        "url": "https://nbcsports.com/olympics/news/masai-russell-alison-dos-santos-world-athletics-athlete-of-the-year-2026"
-      },
-      {
-        "name": "Al Jazeera",
-        "date": "30 November 2026",
-        "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year"
-      },
-      {
-        "name": "World Athletics",
-        "date": "27 August 2026",
-        "url": "https://worldathletics.org/news/report/zurich-weltklasse-dos-santos-world-400m-hurdles-record"
-      }
-    ]
-  },
-  {
     "id": "2026-12-03-europa-clipper-earth-flyby",
     "date": "2026-12-03",
     "level": "5e · 4e",
@@ -394,6 +292,108 @@
         "name": "Secret London (UK)",
         "date": "4 December 2026",
         "url": "https://secretldn.com/worlds-largest-sculpture-of-the-sun-luke-jerram-helios/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-leatherback-turtles",
+    "date": "2026-12-10",
+    "level": "5e · 4e",
+    "topic": "Animals",
+    "country": "New Zealand",
+    "flag": "newzealand",
+    "emoji": "🐢",
+    "title": "Giant sea turtles are coming back!",
+    "lead": "Leatherback turtles are in danger, but on some beaches of the Pacific Ocean, there are more and more of them.",
+    "body": [
+      "Leatherbacks are the biggest turtles in the world. They can be 2 metres long and weigh 1,000 kilos! They eat jellyfish, and they can dive more than 1 kilometre under the sea. Some of them swim about 12,000 kilometres to the waters of New Zealand.",
+      "There are only about 1,000 of these turtles in the western Pacific, so they are critically endangered. In the past, people in the Solomon Islands, north of New Zealand, ate the turtles and their eggs.",
+      "But things are changing. On Isabel Island, local people asked an American organisation for help. Now rangers protect the beaches. When the sea is too high, they move the eggs to a safer place. Since 2013, the number of nests on one beach has grown by about 10% every year!",
+      "But fishing lines and plastic in the sea are still dangerous for the turtles. The scientist Richard Hamilton says we must protect them on the beaches and in the sea, \"because they're the same turtles\"."
+    ],
+    "keywords": [
+      [
+        "weigh",
+        "peser"
+      ],
+      [
+        "jellyfish",
+        "méduses"
+      ],
+      [
+        "dive",
+        "plonger"
+      ],
+      [
+        "endangered",
+        "menacé(e)s (d'extinction)"
+      ],
+      [
+        "eggs",
+        "œufs"
+      ],
+      [
+        "rangers",
+        "gardes (de la nature)"
+      ],
+      [
+        "safer",
+        "plus sûr"
+      ],
+      [
+        "nests",
+        "nids"
+      ],
+      [
+        "fishing lines",
+        "lignes de pêche"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What do leatherback turtles eat?",
+        "options": [
+          "Fish",
+          "Jellyfish",
+          "Plants"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many leatherbacks are there in the western Pacific?",
+        "options": [
+          "About 100",
+          "About 12,000",
+          "About 1,000"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What do the rangers do when the sea is too high?",
+        "options": [
+          "They move the eggs",
+          "They go fishing",
+          "They swim with the turtles"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "Leatherback turtles also lay their eggs on beaches in French Guiana! Make a poster to protect them: Leatherback turtles are… They eat… To protect them, we must… We mustn't…",
+    "sources": [
+      {
+        "name": "RNZ, via SunLive (New Zealand)",
+        "date": "30 November 2026",
+        "url": "https://www.sunlive.co.nz/news/387598-the-giant-turtles-travelling-12-000km-to-nz.html"
+      },
+      {
+        "name": "Kiwi Kids News (New Zealand)",
+        "date": "3 December 2026",
+        "url": "https://www.kiwikidsnews.co.nz/giant-turtles-making-a-comeback-in-the-pacific/"
+      },
+      {
+        "name": "Solomon Times (Solomon Islands)",
+        "date": "22 October 2026",
+        "url": "https://www.solomontimes.com/news/leatherback-nests-at-isabels-haevo-beach-up-10-per-cent-a-year-since-harvest-stopped/13325"
       }
     ]
   }
