@@ -1,108 +1,5 @@
 [
   {
-    "id": "2026-12-03-cavan-sullivan-guinness-records",
-    "date": "2026-12-03",
-    "level": "4e",
-    "topic": "MLS",
-    "country": "USA",
-    "flag": "usa",
-    "emoji": "🏆",
-    "title": "Cavan Sullivan, 17, gets 3 Guinness World Records",
-    "lead": "Philadelphia Union teenager Cavan Sullivan has received 3 Guinness World Records after an amazing season in Major League Soccer (MLS).",
-    "body": [
-      "Cavan Sullivan is only 17, but he is already a star in the USA. Guinness World Records has given him 3 certificates, so his name is now in the famous record book.",
-      "His first record is from 17 July 2024. That day, he played his first MLS match for the Philadelphia Union when he was only 14 years and 293 days old. Nobody has ever played in MLS at a younger age.",
-      "In 2026, he scored 9 goals and made 14 assists: that's 23 goal involvements! No teenager has done better in one MLS season. He was also the youngest Player of the Month, in September, when he was 17 years and 2 days old. And he has scored for the USA men's team against Mexico.",
-      "But on Wednesday 2 December 2026, his season ended. Sullivan made an assist for Danley Jean Jacques, but the New England Revolution won 2-1 with a late free kick, so the Union are out of the playoffs."
-    ],
-    "keywords": [
-      [
-        "certificates",
-        "certificats"
-      ],
-      [
-        "record book",
-        "livre des records"
-      ],
-      [
-        "at a younger age",
-        "à un âge plus jeune"
-      ],
-      [
-        "assists",
-        "passes décisives"
-      ],
-      [
-        "goal involvements",
-        "participations à un but (buts + passes décisives)"
-      ],
-      [
-        "teenager",
-        "adolescent"
-      ],
-      [
-        "free kick",
-        "coup franc"
-      ],
-      [
-        "playoffs",
-        "phase finale"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "How old was Cavan when he played his first MLS match?",
-        "options": [
-          "17 years and 2 days",
-          "14 years and 293 days",
-          "16 years and 56 days"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "How many goals did he score in 2026?",
-        "options": [
-          "14",
-          "23",
-          "9"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "How did New England score their winning goal?",
-        "options": [
-          "With a free kick",
-          "With a penalty",
-          "With a header"
-        ],
-        "answer": 0
-      }
-    ],
-    "turn": "Your turn! Imagine your name is in the Guinness World Records book one day. What is your record? Write 2 or 3 sentences: \"My record is … I did it when … I am proud because …\"",
-    "sources": [
-      {
-        "name": "Guinness World Records (UK)",
-        "date": "2 December 2026",
-        "url": "https://www.guinnessworldrecords.com/news/2026/12/us-soccer-phenom-cavan-sullivan-adds-three-gwr-titles-to-his-award-collection"
-      },
-      {
-        "name": "FOX 29 Philadelphia (USA)",
-        "date": "1 December 2026",
-        "url": "https://www.fox29.com/news/philadelphia-union-teen-cavan-sullivan-earns-3-guinness-world-records-after-historic-season"
-      },
-      {
-        "name": "Philadelphia Union (USA)",
-        "date": "2 December 2026",
-        "url": "https://www.philadelphiaunion.com/news/recap-union-season-comes-to-a-close-in-new-england"
-      },
-      {
-        "name": "ESPN / AP (USA)",
-        "date": "2 December 2026",
-        "url": "https://www.espn.com/soccer/report/_/gameId/401933719"
-      }
-    ]
-  },
-  {
     "id": "2026-12-06-villa-comeback-palace",
     "date": "2026-12-06",
     "level": "4e",
@@ -383,6 +280,109 @@
         "name": "ESPN (USA)",
         "date": "9 December 2026",
         "url": "https://www.espn.com/soccer/report/_/gameId/401915367"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-chelsea-london-city-wsl",
+    "date": "2026-12-13",
+    "level": "4e",
+    "topic": "Women's football",
+    "country": "England",
+    "flag": "england",
+    "emoji": "💙",
+    "title": "Chelsea score 5 goals in a big London derby",
+    "lead": "The WSL leaders, Chelsea, beat London City Lionesses 5-1 at Stamford Bridge, and they are now 4 points clear at the top.",
+    "body": [
+      "On Saturday 12 December 2026, Chelsea played London City Lionesses at Stamford Bridge, in London. It was a derby between the first and the third teams in the Women's Super League (WSL).",
+      "Chelsea started very fast. After 5 minutes, the American winger Alyssa Thompson scored from a tight angle. Then Wieke Kaptein's shot hit the post and went in off the goalkeeper: an own goal! In the 19th minute, Kaptein headed in a cross from Lucy Bronze. 3-0!",
+      "In the second half, Ellie Carpenter made it 4-0. The Spanish star Alexia Putellas, who has won the Ballon d'Or twice, scored a header for London City, but a substitute, Aggie Beever-Jones, scored Chelsea's fifth goal 6 minutes from the end.",
+      "Chelsea haven't lost a WSL match this season. On Sunday, Manchester City drew 2-2 at Crystal Palace, so Chelsea are now 4 points ahead of City at the top of the table."
+    ],
+    "keywords": [
+      [
+        "derby",
+        "derby (match entre deux équipes de la même ville)"
+      ],
+      [
+        "winger",
+        "ailière"
+      ],
+      [
+        "tight angle",
+        "angle fermé"
+      ],
+      [
+        "hit the post",
+        "a touché le poteau"
+      ],
+      [
+        "own goal",
+        "but contre son camp"
+      ],
+      [
+        "headed in",
+        "a marqué de la tête"
+      ],
+      [
+        "substitute",
+        "remplaçante"
+      ],
+      [
+        "haven't lost",
+        "n'ont pas perdu"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored Chelsea's first goal?",
+        "options": [
+          "Alyssa Thompson",
+          "Wieke Kaptein",
+          "Ellie Carpenter"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Who scored for London City?",
+        "options": [
+          "Lucy Bronze",
+          "Alexia Putellas",
+          "Aggie Beever-Jones"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many points ahead of Manchester City are Chelsea now?",
+        "options": [
+          "5",
+          "2",
+          "4"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Your turn! You are Aggie Beever-Jones. You came on and scored the fifth goal. Tell your family about the match in 2 or 3 sentences: \"When I came on, … When I scored, I felt … Now we are …\"",
+    "sources": [
+      {
+        "name": "Sky Sports (UK)",
+        "date": "12 December 2026",
+        "url": "https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834"
+      },
+      {
+        "name": "TSN (Canada)",
+        "date": "12 December 2026",
+        "url": "https://www.tsn.ca/soccer/article/chelsea-rout-london-city-lionesses-to-power-five-points-clear-in-wsl-n1-50745800/"
+      },
+      {
+        "name": "West London Sport (UK)",
+        "date": "12 December 2026",
+        "url": "https://www.westlondonsport.com/chelsea/chelsea-thrash-lionesses-to-go-five-clear-at-top-of-wsl"
+      },
+      {
+        "name": "Manchester City (UK)",
+        "date": "13 December 2026",
+        "url": "https://www.mancity.com/news/womens/crystal-palace-man-city-wsl-match-report-202627-63932753"
       }
     ]
   }
