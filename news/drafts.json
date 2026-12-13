@@ -1,102 +1,5 @@
 [
   {
-    "id": "2026-12-03-europa-clipper-earth-flyby",
-    "date": "2026-12-03",
-    "level": "5e · 4e",
-    "topic": "Space",
-    "country": "USA",
-    "flag": "usa",
-    "emoji": "🛰️",
-    "title": "A space probe says hello to Earth on its way to Jupiter",
-    "lead": "On 3 December 2026, NASA's Europa Clipper flew very close to Earth. Our planet helped it to go faster to Jupiter!",
-    "body": [
-      "Europa Clipper is a space probe from NASA, in the USA. It is the biggest probe NASA has ever sent to another planet: with its solar panels, it is 30 metres wide! It left Earth in October 2024. Its goal is Europa, an icy moon of Jupiter.",
-      "On Thursday 3 December 2026, the probe came back near Earth. It flew over the Atlantic Ocean, west of Africa, less than 3,500 kilometres from our planet. Why? Earth's gravity pulled the probe and gave it more speed, without using fuel. This trick is called a 'gravity assist'.",
-      "It was also a good test. The scientists switched on the 9 instruments of the probe and observed Earth. It was practice for Europa!",
-      "Europa Clipper will arrive at Jupiter in April 2030. Then it will fly near Europa about 50 times. Scientists think there is a big ocean of water under Europa's ice. Can life exist in this ocean? The probe will help us to find out."
-    ],
-    "keywords": [
-      [
-        "probe",
-        "sonde (spatiale)"
-      ],
-      [
-        "solar panels",
-        "panneaux solaires"
-      ],
-      [
-        "wide",
-        "large"
-      ],
-      [
-        "icy",
-        "glacé(e), couvert(e) de glace"
-      ],
-      [
-        "flew",
-        "est passée (en volant)"
-      ],
-      [
-        "gravity",
-        "gravité, attraction"
-      ],
-      [
-        "speed",
-        "vitesse"
-      ],
-      [
-        "fuel",
-        "carburant"
-      ],
-      [
-        "practice",
-        "entraînement"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "When did Europa Clipper leave Earth?",
-        "options": [
-          "In April 2030",
-          "In October 2024",
-          "In December 2026"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Why did the probe come back near Earth?",
-        "options": [
-          "To take more fuel",
-          "To bring the scientists back",
-          "To get more speed from Earth's gravity"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "What do scientists think is under Europa's ice?",
-        "options": [
-          "A big ocean of water",
-          "A big desert",
-          "A city"
-        ],
-        "answer": 0
-      }
-    ],
-    "turn": "You are an astronaut on a trip to Europa. Write a short message to your family: Hello from space! Today I can see… The trip is… because… When I arrive, I want to…",
-    "sources": [
-      {
-        "name": "NASA, via ScienceDaily (USA)",
-        "date": "2 December 2026",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
-      },
-      {
-        "name": "BBC Sky at Night Magazine (UK)",
-        "date": "3 December 2026",
-        "url": "https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026"
-      }
-    ]
-  },
-  {
     "id": "2026-12-06-ankylosaurus-skull",
     "date": "2026-12-06",
     "level": "5e",
@@ -394,6 +297,99 @@
         "name": "Solomon Times (Solomon Islands)",
         "date": "22 October 2026",
         "url": "https://www.solomontimes.com/news/leatherback-nests-at-isabels-haevo-beach-up-10-per-cent-a-year-since-harvest-stopped/13325"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-brisbane-koalas",
+    "date": "2026-12-13",
+    "level": "5e",
+    "topic": "Nature",
+    "country": "Australia",
+    "flag": "australia",
+    "emoji": "🐨",
+    "title": "The koalas are back in Brisbane!",
+    "lead": "Scientists in Australia moved some koalas to a forest with no koalas. Now the koalas have babies!",
+    "body": [
+      "Koalas live in the forests of eastern Australia. They only eat eucalyptus leaves, and they sleep a lot! But in many places, there are fewer and fewer koalas.",
+      "Pooh Corner is a nature reserve in Brisbane, a big city in Australia. For more than 20 years, there were no koalas there. So in 2022, scientists from the University of Queensland had a simple idea. They took some healthy koalas from a crowded forest and moved them to Pooh Corner.",
+      "The scientists followed the koalas with special collars. They watched 4 females carefully, and all 4 had babies! Baby koalas are called joeys.",
+      "Today, there are more than 25 koalas in Pooh Corner. Now the scientists are doing the same thing in other parks in Brisbane. Their leader, Dr Sean FitzGibbon, says it is \"a good news story\" for koalas."
+    ],
+    "keywords": [
+      [
+        "leaves",
+        "feuilles"
+      ],
+      [
+        "fewer and fewer",
+        "de moins en moins"
+      ],
+      [
+        "nature reserve",
+        "réserve naturelle"
+      ],
+      [
+        "healthy",
+        "en bonne santé"
+      ],
+      [
+        "crowded",
+        "surpeuplé(e), où il y a trop d'animaux"
+      ],
+      [
+        "moved",
+        "ont déplacé"
+      ],
+      [
+        "collars",
+        "colliers"
+      ],
+      [
+        "joeys",
+        "bébés koalas (ou kangourous)"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "How long were there no koalas in Pooh Corner?",
+        "options": [
+          "For 2 years",
+          "For more than 20 years",
+          "For 25 days"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Where did the koalas of Pooh Corner come from?",
+        "options": [
+          "From a crowded forest",
+          "From a zoo",
+          "From New Zealand"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How many koalas are there in Pooh Corner today?",
+        "options": [
+          "4",
+          "Only 2",
+          "More than 25"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Choose an animal from Australia (a koala, a kangaroo, a platypus…) and present it to the class: My animal is… It lives in… It eats… It can… I like it because…",
+    "sources": [
+      {
+        "name": "ABC News (Australia)",
+        "date": "7 December 2026",
+        "url": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098"
+      },
+      {
+        "name": "Lord Mayor of Brisbane (Australia)",
+        "date": "18 June 2024",
+        "url": "https://www.adrianschrinner.com.au/media-announcements/milestone-reached-in-key-koala-conservation-project/"
       }
     ]
   }
