@@ -205,6 +205,16 @@
       <path d="M100 18h44a10 10 0 0 1 10 10v18a10 10 0 0 1-10 10h-20l-12 11 2-11h-14a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="${C.yellow}" stroke="${C.navy}" stroke-width="2"/>
       <text x="122" y="43" text-anchor="middle" font-family="'Bricolage Grotesque','Trebuchet MS',sans-serif" font-weight="800" font-size="14" fill="${C.navy}">30 w.</text>`,
 
+    // A Christmas tree with lights, half in the snow, half in the sun (Christmas · Snow or sun?)
+    xmas: () => `${bg}
+      <circle cx="122" cy="40" r="14" fill="${C.yellow}"/>
+      ${[0, 1, 2, 3, 4, 5, 6, 7].map(i => { const a = i * Math.PI / 4; return `<path d="M${(122 + 18 * Math.cos(a)).toFixed(1)} ${(40 + 18 * Math.sin(a)).toFixed(1)}L${(122 + 25 * Math.cos(a)).toFixed(1)} ${(40 + 25 * Math.sin(a)).toFixed(1)}" stroke="${C.yellow}" stroke-width="3" stroke-linecap="round"/>`; }).join("")}
+      ${[[34, 36], [48, 52], [28, 66], [44, 24]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="${C.white}" stroke="${C.sky}" stroke-width="1.5"/>`).join("")}
+      <rect x="72" y="124" width="16" height="16" rx="2" fill="#7a4a1d"/>
+      <polygon points="80,22 50,62 64,62 42,96 58,96 34,126 126,126 102,96 118,96 96,62 110,62" fill="${C.green}" stroke="${C.navy}" stroke-width="2.5" stroke-linejoin="round"/>
+      ${[[80, 44, C.red], [66, 76, C.yellow], [94, 78, C.red], [56, 110, C.yellow], [80, 102, C.red], [104, 112, C.yellow]].map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="4.5" fill="${c}"/>`).join("")}
+      <polygon points="${poly(80, 20, 9, 5)}" fill="${C.yellow}" stroke="${C.navy}" stroke-width="2"/>`,
+
     // A sleeping hare and a tortoise on the way to the finish (The Tortoise and the Hare)
     hare: () => `${bg}
       <path d="M22 132h116" stroke="${C.green}" stroke-width="4" stroke-linecap="round" opacity=".5"/>
