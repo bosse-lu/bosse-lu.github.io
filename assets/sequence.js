@@ -43,8 +43,8 @@
         what: "Pour finir la séquence : reprends toutes les excuses et les vraies voix des dialogues. Écoute, répète en respectant l'accent des mots et le rythme des phrases, puis joue la scène.",
         skills: ["Récapitulatif", "Accent et rythme", "Jouer la scène"], key: "excuselab4e", total: 27,
         count: s => Object.keys(s.res || {}).filter(k => !k.startsWith("play")).length},
-      // End of the year: Christmas in the English-speaking world (shared page, 5e and 4e; preview = teacher only until published)
-      {id: "xmas", href: "christmas/", art: "xmas", title: "Christmas · Snow or sun?", preview: true,
+      // End of the year: Christmas in the English-speaking world (shared page, 5e and 4e; each class sees it once "xmas" is in its open list)
+      {id: "xmas", href: "christmas/", art: "xmas", title: "Christmas · Snow or sun?",
         what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël d'Aldi avec Kevin the Carrot, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres.",
         skills: ["Culture", "Compréhension", "Prétérit", "Écrit"], key: "xmas", total: s => s.t || 30, count: s => s.n || 0}
     ]
