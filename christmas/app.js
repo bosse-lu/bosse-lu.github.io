@@ -106,9 +106,12 @@
     {e: "🎁", t: "On Christmas morning, the children get a key to the “Gran Cave”."}
   ];
   let SORDER = null;
+  // The advert, embedded (privacy-enhanced YouTube player); the link is a fallback if the player is blocked
+  const VID = "En1dtpHBXqo";
   function renderVideo() {
-    $("#video").innerHTML = `<div class="video"><span class="play" aria-hidden="true">▶</span><div><b>John Lewis · “Gloria and Pickles” (Christmas 2026)</b><small>${T("The 20th John Lewis Christmas advert · about 3 minutes · watch it twice: without sound, then with sound", "La 20e pub de Noël John Lewis · environ 3 minutes · à regarder deux fois : sans le son, puis avec")}</small></div>
-      <a class="btn" href="https://www.youtube.com/results?search_query=John+Lewis+Christmas+advert+2026+Gloria+and+Pickles" target="_blank" rel="noopener">Watch on YouTube</a></div>`;
+    $("#video").innerHTML = `<div class="video"><div class="vt"><b>John Lewis · “Gloria and Pickles” (Christmas 2026)</b><small>${T("The 20th John Lewis Christmas advert · watch it twice: first without sound, then with sound", "La 20e pub de Noël John Lewis · à regarder deux fois : d'abord sans le son, puis avec")}</small></div>
+      <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/${VID}?rel=0&modestbranding=1&playsinline=1" title="John Lewis Christmas advert 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <a class="vlink" href="https://www.youtube.com/watch?v=${VID}" target="_blank" rel="noopener">${T("The video doesn't play? Open it on YouTube", "La vidéo ne se lance pas ? Ouvre-la sur YouTube")}</a></div>`;
   }
   function renderOrder() {
     IDS.push("o1");

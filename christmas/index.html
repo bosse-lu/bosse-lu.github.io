@@ -312,11 +312,12 @@ details.ex2 p{font-family:var(--display);font-size:1.05rem;margin:8px 0}
 .article{font-family:var(--slide);font-size:1.15rem;line-height:1.7;margin:0;padding:14px 18px;border-radius:12px;background:var(--paper);border-left:5px solid var(--xg)}
 .article p{margin:0 0 8px}
 .article b.gl{border-bottom:2px dotted var(--xg);cursor:help}
-.video{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px}
-.video .play{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--xr);color:#fff;font-size:1.7rem;flex:none}
+.video{display:flex;flex-direction:column;gap:10px;background:var(--navy);color:#fff;border-radius:16px;padding:14px 16px}
 .video b{font-family:var(--display);font-size:1.2rem;display:block}
-.video a.btn{background:#fff;color:var(--navy);border-color:#fff;text-decoration:none;margin-left:auto}
 .video small{opacity:.8}
+.vframe{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vlink{color:#fff;opacity:.85;font-size:.88rem;align-self:flex-end}
 .scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .scn2{position:relative;display:flex;gap:10px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer;font-family:var(--display);font-size:1rem}
 .scn2 .e{font-size:1.8rem;flex:none}
@@ -378,7 +379,7 @@ details.ex2 p{font-family:var(--display);font-size:1.05rem;margin:8px 0}
 
   <section class="act" aria-labelledby="h2s">
     <div class="step-h"><span class="step-k">Step 2</span><h2 id="h2s"><em>Watch</em> · Gloria and Pickles</h2></div>
-    <div class="instr"><p class="consigne" data-fr="Regarde la publicité de Noël du grand magasin britannique John Lewis (3 minutes). Remets les scènes dans l'ordre, puis raconte l'histoire.">Watch the Christmas advert of the British department store John Lewis (3 minutes). Put the scenes in order, then tell the story.</p></div>
+    <div class="instr"><p class="consigne" data-fr="Regarde la publicité de Noël du grand magasin britannique John Lewis. Remets les scènes dans l'ordre, puis raconte l'histoire.">Watch the Christmas advert of the British department store John Lewis. Put the scenes in order, then tell the story.</p></div>
     <div id="video"></div>
     <div id="order" class="card"></div>
     <div id="tell" class="card"></div>
@@ -409,7 +410,7 @@ details.ex2 p{font-family:var(--display);font-size:1.05rem;margin:8px 0}
     <summary>Notes pour le professeur</summary>
     <ul>
       <li>Séance de fin d'année (55 min), 5e et 4e : la version suit le code de la classe ; en mode professeur, choisissez la version 5e ou 4e et le niveau à prévisualiser.</li>
-      <li>Supports authentiques : la page « Christmas at Trafalgar Square » de la Greater London Authority et la page de la ville de Westminster (le sapin 2026, « Jolly Cheery ») ; la publicité John Lewis 2026 « Gloria and Pickles » (3 min, à projeter depuis la chaîne YouTube de John Lewis) ; l'article de SBS (télévision publique australienne) « What's Christmas like in Australia? » d'Audrey Bourget, adapté pour la classe avec la source citée ; Save the Children pour le Christmas Jumper Day (10 décembre 2026).</li>
+      <li>Supports authentiques : la page « Christmas at Trafalgar Square » de la Greater London Authority et la page de la ville de Westminster (le sapin 2026, « Jolly Cheery ») ; la publicité John Lewis 2026 « Gloria and Pickles », intégrée dans la page (lecteur YouTube sans cookies, lien de secours vers YouTube) ; l'article de SBS (télévision publique australienne) « What's Christmas like in Australia? » d'Audrey Bourget, adapté pour la classe avec la source citée ; Save the Children pour le Christmas Jumper Day (10 décembre 2026).</li>
       <li>Déroulement : warm-up sur le sapin de Trafalgar Square (5 min) ; la pub en 2 visionnages, d'abord sans le son, puis avec : ordre des scènes, récit au prétérit (4e : avec un constat au present perfect) et mini-débat <i>cash or present?</i> (15 min) ; lecture et comparaison Londres / Australie / Guyane (15 min) ; traditions britanniques (5 min) ; carte de vœux (15 min, à finir à la maison, PDF pour Pronote).</li>
       <li>Langue : prétérit (récit de la pub, <i>Last Christmas, I…</i>), présent simple des habitudes (<i>At Christmas, we…</i>), comparaison <i>but</i> / <i>like</i> ; en 4e, le present perfect (<i>Gloria has made a Gran Cave</i>, <i>I've never seen snow</i>).</li>
       <li>Niveaux : ★ choix, consignes traduites, trame de carte ; ★★ choix avec pièges, banque de mots ; ★★★ réponses tapées, sans aide.</li>
@@ -422,7 +423,7 @@ details.ex2 p{font-family:var(--display);font-size:1.05rem;margin:8px 0}
 <script src="../assets/reset.js"></script>
 <script src="../assets/classes.js"></script>
 <script src="../assets/export-pdf.js"></script>
-<script src="app.js?v=20261214a"></script>
+<script src="app.js?v=20261215a"></script>
 <script src="../assets/sequence.js" data-step="xmas"></script>
 </body>
 </html>
