@@ -45,7 +45,7 @@
         count: s => Object.keys(s.res || {}).filter(k => !k.startsWith("play")).length},
       // End of the year: Christmas in the English-speaking world (shared page, 5e and 4e; preview = teacher only until published)
       {id: "xmas", href: "christmas/", art: "xmas", title: "Christmas · Snow or sun?", preview: true,
-        what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël d'Aldi avec Kevin the Carrot, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres.",
+        what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël John Lewis, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres.",
         skills: ["Culture", "Compréhension", "Prétérit", "Écrit"], key: "xmas", total: s => s.t || 30, count: s => s.n || 0}
     ]
   };
@@ -69,7 +69,7 @@
         what: "Nouveau : « I've forgotten my exercise book », « I haven't finished my homework ». Écoute, relie, repère, trouve toi-même la règle, puis entraîne-toi.",
         skills: ["Present perfect", "Prétérit", "Participes passés"], key: "pp4e", total: 58},
       Object.assign({}, S5("excuse"), {what: "Pour finir la séquence : reprends toutes les excuses et les vraies voix des dialogues. Écoute, répète en respectant l'accent et le rythme, puis joue la scène. Ajoute un constat au present perfect dans ta scène !"}),
-      Object.assign({}, S5("xmas"), {what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël d'Aldi avec Kevin the Carrot, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres, avec le present perfect.", total: s => s.t || 36})
+      Object.assign({}, S5("xmas"), {what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël John Lewis, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres, avec le present perfect.", total: s => s.t || 36})
     ]
   };
   const SEQS = [SEQ5, SEQ4];
