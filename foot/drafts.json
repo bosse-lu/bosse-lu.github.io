@@ -1,1 +1,95 @@
-[]
+[
+  {
+    "id": "2026-12-15-hull-beat-spurs-top-six",
+    "date": "2026-12-15",
+    "level": "4e",
+    "topic": "Premier League",
+    "country": "England",
+    "flag": "england",
+    "emoji": "🐯",
+    "title": "Hull City beat Spurs and climb into the top six",
+    "lead": "Hull City, who were in the Championship last season, beat Tottenham 2-0 on Monday night.",
+    "body": [
+      "On Monday 14 December, Hull City played Tottenham Hotspur at the MKM Stadium, their home ground. Hull won 2-0, and they have now moved up to sixth place in the Premier League table.",
+      "Hull scored first after 10 minutes. The Tottenham goalkeeper, Antonin Kinsky, made a bad pass, and then he pushed a cross into his own net. It was an own goal! 11 minutes later, a Spurs player touched the ball with his hand, so the referee gave a penalty. Oli McBurnie scored it.",
+      "In the second half, Tottenham had a lot of shots, but Hull's goalkeeper made some great saves, and a Spurs header hit the crossbar.",
+      "This result is a big surprise because Hull were in the Championship last season. They won promotion in May when McBurnie scored a winner in the 95th minute of the play-off final at Wembley. Now the Tigers have won 4 of their last 5 league games. On Saturday, they play Manchester City."
+    ],
+    "keywords": [
+      [
+        "home ground",
+        "stade (à domicile)"
+      ],
+      [
+        "table",
+        "classement"
+      ],
+      [
+        "pushed",
+        "a poussé"
+      ],
+      [
+        "own goal",
+        "but contre son camp"
+      ],
+      [
+        "saves",
+        "arrêts (du gardien)"
+      ],
+      [
+        "crossbar",
+        "barre transversale"
+      ],
+      [
+        "won promotion",
+        "sont montés (en division supérieure)"
+      ],
+      [
+        "play-off final",
+        "finale des barrages"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored Hull's second goal?",
+        "options": [
+          "Antonin Kinsky",
+          "Oli McBurnie",
+          "The Hull goalkeeper"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What position are Hull in now in the Premier League?",
+        "options": [
+          "First",
+          "Sixth",
+          "Twelfth"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Where did Hull win the play-off final in May?",
+        "options": [
+          "At Wembley",
+          "At the MKM Stadium",
+          "At Old Trafford"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "Hull were in the Championship last season, and now they are sixth in the Premier League! Which small club would you like to see in a big league? Say why. Start like this: “I would like to see … in the Premier League because …”",
+    "sources": [
+      {
+        "name": "101 Great Goals (England)",
+        "date": "14 December 2026",
+        "url": "https://www.101greatgoals.com/football/premier-league/hull-tottenham-report-result-goals-mcburnie-goal/"
+      },
+      {
+        "name": "Premier League (England)",
+        "date": "23 May 2026",
+        "url": "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league"
+      }
+    ]
+  }
+]
