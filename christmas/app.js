@@ -1,5 +1,5 @@
 /* Christmas · Snow or sun? — end-of-year lesson, 5e and 4e, authentic sources.
-   Step 1 the Trafalgar Square tree (Greater London Authority / Westminster), 2 the John Lewis 2026 advert,
+   Step 1 the Trafalgar Square tree (Greater London Authority / Westminster), 2 the Aldi 2026 advert (Kevin the Carrot),
    3 Christmas in Australia (SBS, adapted), 4 British traditions, 5 write a Christmas card.
    Version 5e or 4e from the class code (the teacher previews both); level ★ / ★★ / ★★★ as on the other pages.
    Progress is saved on the device (localStorage "xmas": res = items done, n / t = done / total for the current version). */
@@ -96,21 +96,21 @@
       ${qs.join("")}`;
   }
 
-  /* ---------- Step 2 · the John Lewis advert ---------- */
+  /* ---------- Step 2 · the Aldi advert (Kevin the Carrot) ---------- */
   const SCENES = [
-    {e: "🏠", t: "On Christmas Eve, Gloria's family arrives at her house."},
-    {e: "😩", t: "The children are bored and they make a mess."},
-    {e: "🐶", t: "Gloria finds her old toy dog, Pickles, in the attic."},
-    {e: "🗣️", t: "Pickles comes to life: “You can do better than cash!”"},
-    {e: "🛺", t: "Gloria and Pickles go to John Lewis by tuk-tuk."},
-    {e: "🎁", t: "On Christmas morning, the children get a key to the “Gran Cave”."}
+    {e: "😢", t: "Cauli Dog is missing! Chantenay makes a wish."},
+    {e: "📄", t: "Kevin and Chantenay put up “LOST” posters."},
+    {e: "🐾", t: "They follow little paw prints in the snow."},
+    {e: "🧑‍🌾", t: "A scarecrow sends them the wrong way."},
+    {e: "🐻", t: "They meet a big bear… but it's only a squirrel!"},
+    {e: "🎉", t: "At home, they hear snoring in a Christmas cracker: it's Cauli Dog!"}
   ];
   let SORDER = null;
   // The advert, embedded (privacy-enhanced YouTube player); the link is a fallback if the player is blocked
-  const VID = "En1dtpHBXqo";
+  const VID = "rqXD0E6H2OY";
   function renderVideo() {
-    $("#video").innerHTML = `<div class="video"><div class="vt"><b>John Lewis · “Gloria and Pickles” (Christmas 2026)</b><small>${T("The 20th John Lewis Christmas advert · watch it twice: first without sound, then with sound", "La 20e pub de Noël John Lewis · à regarder deux fois : d'abord sans le son, puis avec")}</small></div>
-      <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/${VID}?rel=0&modestbranding=1&playsinline=1" title="John Lewis Christmas advert 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    $("#video").innerHTML = `<div class="video"><div class="vt"><b>Aldi · Kevin the Carrot (Christmas 2026)</b><small>${T("Kevin the Carrot has been the star of Aldi's Christmas adverts since 2016 · watch it twice: first without sound, then with sound", "Kevin la carotte est la star des pubs de Noël d'Aldi depuis 2016 · à regarder deux fois : d'abord sans le son, puis avec")}</small></div>
+      <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/${VID}?rel=0&modestbranding=1&playsinline=1" title="Aldi Christmas advert 2026, Kevin the Carrot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       <a class="vlink" href="https://www.youtube.com/watch?v=${VID}" target="_blank" rel="noopener">${T("The video doesn't play? Open it on YouTube", "La vidéo ne se lance pas ? Ouvre-la sur YouTube")}</a></div>`;
   }
   function renderOrder() {
@@ -124,14 +124,14 @@
   }
   // tell the story: past simple (5e) + present perfect constat (4e)
   const TELL = [
-    {id: "s1", p: "On Christmas Eve, Gloria's family ___ to her house.", v: "come", a: "came", o: ["comed", "come"], trap: "has come"},
-    {id: "s2", p: "The children ___ bored, so they ___ a mess.", v: "be / make", a: "were … made", o: ["was … maked", "are … make"], trap: "were … maked"},
-    {id: "s3", p: "Gloria ___ her old toy dog, Pickles, in the attic.", v: "find", a: "found", o: ["finded", "find"], trap: "founded"},
-    {id: "s4", p: "Pickles ___: “You can do better than cash!”", v: "say", a: "said", o: ["sayed", "says"], trap: "sayd"},
-    {id: "s5", p: "They ___ to John Lewis by tuk-tuk.", v: "go", a: "went", o: ["goed", "go"], trap: "wented"},
-    {id: "s6", p: "On Christmas morning, Gloria ___ the children a key.", v: "give", a: "gave", o: ["gived", "give"], trap: "has gave"},
-    {id: "s7_4", p: "Look! Gloria ___ a “Gran Cave” for the children!", v: "make", a: "has made", o: ["made", "has make"], trap: "have made"},
-    {id: "s8_4", p: "Oh no! The children ___ a mess in Gloria's study!", v: "make", a: "have made", o: ["made", "has made"], trap: "have make"}
+    {id: "s1", p: "Before Christmas, Cauli Dog ___.", v: "disappear", a: "disappeared", o: ["disappear", "disappeard"], trap: "has disappeared"},
+    {id: "s2", p: "Chantenay was sad, so she ___ a wish.", v: "make", a: "made", o: ["maked", "make"], trap: "makes"},
+    {id: "s3", p: "Kevin and Chantenay ___ up “LOST” posters.", v: "put", a: "put", o: ["putted", "puts"], trap: "puted"},
+    {id: "s4", p: "They ___ little paw prints in the snow.", v: "follow", a: "followed", o: ["follow", "folowed"], trap: "has followed"},
+    {id: "s5", p: "A scarecrow ___ them the wrong way.", v: "send", a: "sent", o: ["sended", "send"], trap: "sented"},
+    {id: "s6", p: "At last, they ___ Cauli Dog in a Christmas cracker!", v: "find", a: "found", o: ["finded", "find"], trap: "founded"},
+    {id: "s7_4", p: "Look! Kevin ___ in the snow!", v: "fall", a: "has fallen", o: ["fell", "has fell"], trap: "have fallen"},
+    {id: "s8_4", p: "Hooray! Chantenay's wish ___ true: Cauli Dog is home!", v: "come", a: "has come", o: ["came", "has came"], trap: "have come"}
   ];
   function renderTell() {
     const four = is4(), list = TELL.filter(x => four || !x.id.endsWith("_4"));
@@ -143,10 +143,10 @@
   function renderCash() {
     IDS.push("c1");
     const ok = !!S.res.c1, st = stars();
-    $("#cash").innerHTML = `<div class="card-h"><h3>${T("And you? Cash or a present?", "Et toi ? De l'argent ou un cadeau ?")}</h3>${ok ? `<span class="done-tag">✓</span>` : ""}</div>
-      <p class="after">${T("The message of the advert: “Don't give up on giving.” John Lewis asked grandparents: 52% give cash because they don't know what their grandchildren want.", "Le message de la pub : « N'abandonnez pas l'idée d'offrir. » D'après une étude de John Lewis, 52 % des grands-parents donnent de l'argent car ils ne savent pas quoi offrir.")}</p>
-      ${st < 3 ? `<p class="hint-w" lang="en">I prefer cash / a present because… · I think… · It's more fun / more useful / more personal</p>` : ""}
-      <input class="typed" id="cashtxt" lang="en" placeholder="I prefer… because…" autocomplete="off" spellcheck="false" value="${esc(S.txt.cash || "")}">
+    $("#cash").innerHTML = `<div class="card-h"><h3>${T("And you? What's your Christmas wish?", "Et toi ? Quel est ton vœu pour Noël ?")}</h3>${ok ? `<span class="done-tag">✓</span>` : ""}</div>
+      <p class="after">${T("Chantenay's wish: “I want Cauli Dog to come home.” Her wish comes true!", "Le vœu de Chantenay : que Cauli Dog rentre à la maison. Et il se réalise !")}</p>
+      ${st < 3 ? `<p class="hint-w" lang="en">My Christmas wish: I'd like… / I want… / I hope… because…</p>` : ""}
+      <input class="typed" id="cashtxt" lang="en" placeholder="My Christmas wish: I'd like… because…" autocomplete="off" spellcheck="false" value="${esc(S.txt.cash || "")}">
       <div class="actions"><button type="button" class="btn" data-cash>OK</button></div><p class="fb" id="cashfb"></p>`;
   }
 
