@@ -91,5 +91,103 @@
         "url": "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league"
       }
     ]
+  },
+  {
+    "id": "2026-12-17-man-city-bradford-cup",
+    "date": "2026-12-17",
+    "level": "4e",
+    "topic": "Carabao Cup",
+    "country": "England",
+    "flag": "england",
+    "emoji": "🏆",
+    "title": "Young stars shine as Man City beat 10-man Bradford",
+    "lead": "Manchester City beat Bradford City 5-0 on Tuesday night, and they are now in the semi-finals of the Carabao Cup.",
+    "body": [
+      "On Tuesday 15 December, Manchester City played Bradford City in the quarter-finals of the Carabao Cup at the Etihad Stadium. City are the holders, and they won easily, 5-0.",
+      "It was a hard night for Bradford, who play in League One, the third division. After only 3 minutes, Nico O'Reilly scored from a corner. 4 minutes later, the Bradford defender Matthew Pennington fouled Antoine Semenyo when he was running towards goal, so the referee sent him off. Bradford played with 10 men for 83 minutes.",
+      "Rico Lewis made it 2-0 before half-time. In the second half, City scored 3 more goals in only 6 minutes: Rayan Aït-Nouri scored his first goal for the club, Rayan Cherki shot into the top corner, and a shot from Semenyo went in off a defender. Cherki was the star of the match: he scored once and made 3 assists.",
+      "O'Reilly and Lewis both grew up in the club's academy, and an 18-year-old midfielder, Dexter Oliver, made his debut for the first team. City have now reached the semi-finals for the 15th time. On Saturday, they play Hull City in the Premier League."
+    ],
+    "keywords": [
+      [
+        "quarter-finals",
+        "quarts de finale"
+      ],
+      [
+        "holders",
+        "tenants du titre"
+      ],
+      [
+        "fouled",
+        "a fait une faute sur"
+      ],
+      [
+        "sent him off",
+        "l'a expulsé"
+      ],
+      [
+        "assists",
+        "passes décisives"
+      ],
+      [
+        "academy",
+        "centre de formation"
+      ],
+      [
+        "made his debut",
+        "a joué son premier match"
+      ],
+      [
+        "semi-finals",
+        "demi-finales"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Which Bradford player did the referee send off?",
+        "options": [
+          "Nico O'Reilly",
+          "Matthew Pennington",
+          "Rayan Cherki"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many assists did Rayan Cherki make?",
+        "options": [
+          "1",
+          "5",
+          "3"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How old is Dexter Oliver?",
+        "options": [
+          "18",
+          "15",
+          "21"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "Your turn! You are Dexter Oliver. You have just played your first match for Manchester City. Tell a friend about your night in 2 or 3 sentences. Start like this: “Last night, I played against … I felt … because …”",
+    "sources": [
+      {
+        "name": "Manchester City (England)",
+        "date": "15 December 2026",
+        "url": "https://mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953"
+      },
+      {
+        "name": "theScore (Canada)",
+        "date": "15 December 2026",
+        "url": "https://www.thescore.com/epl/news/3685077/man-city-thrash-bradford-to-reach-league-cup-semifinals"
+      },
+      {
+        "name": "101 Great Goals (England)",
+        "date": "15 December 2026",
+        "url": "https://www.101greatgoals.com/match-reports/manchester-city-5-0-bradford-report-result-goals/"
+      }
+    ]
   }
 ]
