@@ -233,11 +233,56 @@
         <p class="tip">Erreurs fréquentes : mettre <i>waited</i> ou <i>decided</i> dans /t/ ou /d/ (ils sont en /ɪd/ : on entend une syllabe en plus) ; mettre <i>changed</i> dans /t/ (le son /dʒ/ est sonore → /d/) ; mettre <i>asked</i> ou <i>phoned</i> dans /ɪd/ (pas de /t/ ni de /d/ avant -ed).</p></div>`;
   }
 
+  /* ---------- 5 · Final task · Act out the scene (groups 1 and 2: a model correction; group 3: the cards only) ---------- */
+  const UP = '<span class="arrow up">↗&#xFE0E;</span>', DN = '<span class="arrow down">↘&#xFE0E;</span>';
+  const ACT = {
+    "5e": {
+      g1: [
+        ["Scene 1 · Late", [["Teacher", `Good morning, Tom. You're late! What's your <b>excuse</b> today? ${DN}`], ["Tom", "Sorry, I'm late. I <b>missed</b> the bus because I <b>overslept</b>."], ["Teacher", `Again? Where's your <b>late slip</b>? ${DN}`], ["Tom", `Here it is. Can I sit down, please? ${UP}`], ["Teacher", "OK. Sit down, please."]]],
+        ["Scene 2 · Absent", [["Teacher", `Good to see you back, Lisa. Where <b>were</b> you yesterday? ${DN}`], ["Lisa", "I was ill. I <b>had</b> the flu, so I <b>stayed</b> at home."], ["Teacher", `Are you feeling better now? ${UP}`], ["Lisa", "Yes, thank you."], ["Teacher", `Have you got your <b>absence note</b>? ${UP}`], ["Lisa", "Here it is."]]],
+        ["Scene 3 · Permission", [["Teacher", `What's wrong, Sam? ${DN}`], ["Sam", `I feel <b>sick</b>. I <b>had</b> a very big breakfast this morning. Can I go to the <b>nurse</b>, please? ${UP}`], ["Teacher", "OK, off you go."], ["Sam", "Thanks, miss."]]]],
+      g2: [
+        ["Situation A · Retard", "la cause et la conséquence", [["Teacher", `Good morning, Ethan. You're late! Why are you late? ${DN}`], ["Ethan", "I'm sorry. My alarm clock <b>didn't ring</b>, <b>so</b> I <b>missed</b> the bus."], ["Teacher", `Have you got a <b>late slip</b>? ${UP}`], ["Ethan", "Yes, here it is."], ["Teacher", "OK. Sit down, please."]]],
+        ["Situation B · Absence", "la cause", [["Teacher", `Hello, Inès. Where <b>were</b> you yesterday? ${DN}`], ["Inès", "I was absent <b>because</b> I <b>had</b> a toothache. I <b>went</b> to the dentist."], ["Teacher", `Are you feeling better now? ${UP}`], ["Inès", "Yes, thank you."], ["Teacher", `Have you got your <b>absence note</b>? ${UP}`], ["Inès", "Yes, here it is."]]],
+        ["Situation C · Retard", "la conséquence", [["Teacher", `You're late again! It's the second time this week! Why are you late? ${DN}`], ["Noah", "I'm sorry. I <b>had</b> a headache, <b>so</b> I <b>went</b> to the nurse."], ["Teacher", `Where's your <b>late slip</b>? ${DN}`], ["Noah", "Sorry, I <b>forgot</b> it."], ["Teacher", "Next time, don't forget it! Sit down, please."]]],
+        ["Situation D · Permission", "la cause", [["Teacher", `What's wrong, Lucie? ${DN}`], ["Lucie", `I feel sick <b>because</b> I <b>ate</b> too much at lunch. Can I go to the <b>nurse</b>, please? ${UP}`], ["Teacher", "OK, off you go. Here's a <b>permission note</b>."], ["Lucie", "Thank you, sir."]]]],
+      grid: [["Contenu : l'excuse, le bon billet, <i>because</i> ou <i>so</i>", 3], ["Le prétérit : les bons verbes (<i>I missed, I had, I went</i>)", 2], ["Prononciation : terminaisons -ed, accent des mots, intonation des questions", 2], ["Aisance : je ne lis pas, je joue la scène, je regarde mon partenaire", 2], ["Interaction : le professeur pose des questions, l'élève répond", 1]]
+    },
+    "4e": {
+      g1: [
+        ["Scene 1 · Late", [["Teacher", `Where <b>were</b> you, Martin? ${DN}`], ["Martin", "Sorry I'm late. I <b>was</b> with the <b>head teacher</b>. Here's my <b>late slip</b>."], ["Teacher", `Oh, are you in <b>trouble</b>? ${UP}`], ["Martin", "Not really. But I've <b>forgotten</b> my exercise book…"], ["Teacher", "Again? You can share with Paul."]]],
+        ["Scene 2 · Absent", [["Teacher", `Oh, Lisa, you're back. You were away yesterday, <b>weren't</b> you? ${DN}`], ["Lisa", "Yes, miss. I had a sore throat, so I <b>didn't come</b> to school. Here's my <b>absence note</b>."], ["Teacher", `Thank you. Are you feeling better now? ${UP}`], ["Lisa", "Yes, thanks. But I haven't <b>finished</b> my homework."], ["Teacher", "Never mind. Give it to me tomorrow."]]],
+        ["Scene 3 · Permission", [["Teacher", `Mary, what's the <b>matter</b>? ${DN}`], ["Mary", `I don't feel well. I've <b>got</b> a headache. Can I go to the <b>nurse</b>, please? ${UP}`], ["Teacher", `Did you have breakfast this morning? ${UP}`], ["Mary", "No, I didn't. <b>That's why</b> I feel sick!"], ["Teacher", "All right. Off you go."]]]],
+      g2: [
+        ["Situation A · Retard", "la cause et la conséquence", [["Teacher", `You're late, <b>aren't you</b>? ${DN} What happened?`], ["Jules", "I'm sorry. There was a <b>traffic jam</b> and my dad's car <b>broke down</b>. <b>That's why</b> I'm late."], ["Teacher", `You haven't got a late slip, <b>have you</b>? ${UP}`], ["Jules", "No. Sorry, I've <b>forgotten</b> it. I <b>didn't have</b> time to go to the office."], ["Teacher", "OK, but go and get one after the lesson."]]],
+        ["Situation B · Absence", "la cause", [["Teacher", `You were away last Thursday afternoon, <b>weren't you</b>? ${DN} Where were you?`], ["Maëlys", "I <b>went</b> to the hospital <b>because</b> I <b>hurt</b> my knee. Here's my <b>absence note</b>."], ["Teacher", `Thank you. Is your knee better now? ${UP}`], ["Maëlys", "Yes, thanks. But I <b>haven't finished</b> my homework."], ["Teacher", "Never mind. Give it to me on Monday."]]],
+        ["Situation C · Retard", "la conséquence", [["Teacher", `You're late, Adam. Where were you? ${DN}`], ["Adam", "I was with the <b>head teacher</b> at the class reps' meeting. <b>That's why</b> I'm late. Here's my <b>late slip</b>."], ["Teacher", `Oh! You're not in trouble, <b>are you</b>? ${UP}`], ["Adam", "No, I'm not! I <b>didn't do</b> anything wrong. We've <b>talked</b> about the school trip."], ["Teacher", "Great! Sit down, please."]]],
+        ["Situation D · Permission", "la cause et la conséquence", [["Teacher", `What's the <b>matter</b>, Chloé? ${DN}`], ["Chloé", `I feel sick. I <b>didn't have</b> breakfast this morning. <b>That's why</b> I don't feel well. Can I go to the <b>nurse</b>, please? ${UP}`], ["Teacher", `You <b>haven't eaten</b> anything since last night, <b>have you</b>? ${UP}`], ["Chloé", "No, I haven't."], ["Teacher", "All right. Off you go, and have something to eat!"]]]],
+      grid: [["Contenu : l'excuse, le bon billet, <i>because</i> ou <i>so</i>, <i>because of</i> ou <i>That's why</i>", 3], ["Le prétérit : les bons verbes (<i>I missed, I had, I went</i>), la négation (<i>I didn't…</i>)", 2], ["Un constat avec <i>have</i> + participe passé : <i>I've forgotten my…</i>", 1], ["Prononciation : terminaisons -ed, accent des mots, intonation des questions", 2], ["Aisance : je ne lis pas, je joue la scène", 1], ["Interaction : le professeur pose des questions, l'élève répond", 1]]
+    }
+  };
+  const dlg = lines => `<div class="reading" style="line-height:1.9;font-size:1.08rem" lang="en">${lines.map(([w, t]) => `<b>${esc(w)}:</b> ${t}`).join("<br>")}</div>
+    <button type="button" class="listen" data-say="${esc(lines.map(([, t]) => t.replace(/<[^>]+>/g, "").replace(/&#x?[0-9a-f]+;/gi, "").replace(/[↗↘]/g, "").trim()).join(" "))}">▶ Écouter</button>`;
+  function renderAct() {
+    const A = ACT[L()];
+    const cards = (window.EVAL_DATA && EVAL_DATA[L()] && EVAL_DATA[L()].final) ? EVAL_DATA[L()].final.groups[2].acts.filter(a => a.card) : [];
+    $("#p-act").innerHTML = `<div class="step-h"><span class="step-k">Tâche finale</span><h2 id="h5s"><em>Act out the scene</em> · correction</h2></div>
+      <div class="card"><p>Voici des modèles de scènes pour les <b>groupes 1 et 2</b>. Ce ne sont pas les seules bonnes réponses : compare avec ce que tu as dit. Les flèches montrent l'intonation : ${UP} la voix monte, ${DN} la voix descend.</p>
+      <div class="rule"><p><b>Grille d'évaluation (sur 10)</b></p>${A.grid.map(([c, n]) => `<p>${c} : <b>${n}</b></p>`).join("")}</div></div>
+      <p class="lvlband">★ Groupe 1 · Scène à trous</p>
+      ${A.g1.map(([t, lines]) => `<div class="card"><div class="card-h"><h3>${esc(t)}</h3></div>${dlg(lines)}</div>`).join("")}
+      <p class="lvlband">★★ Groupe 2 · Situation à préparer</p>
+      ${A.g2.map(([t, what, lines]) => `<div class="card"><div class="card-h"><h3>${esc(t)}</h3></div><p class="tip">À exprimer : ${esc(what)}</p>${dlg(lines)}</div>`).join("")}
+      <p class="lvlband">★★★ Groupe 3 · Cartes du jour</p>
+      <div class="card"><p class="tip">Les cartes tirées au sort. Pas de modèle : c'était à toi d'inventer ta scène.</p>
+      ${cards.map(c => `<div class="sit"><b>${esc(c.t)}</b><div lang="en">${c.html}</div></div>`).join("")}</div>`;
+  }
+
   /* ---------- tabs, version, events ---------- */
   function setTab(t) {
     S.tab = t; S.seen = S.seen || {}; S.seen[t] = 1; save();
     $$("[data-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === t));
-    ["oral", "doko", "lect", "ecrit"].forEach(x => { $("#p-" + x).hidden = x !== t; });
+    ["oral", "doko", "lect", "ecrit", "act"].forEach(x => { $("#p-" + x).hidden = x !== t; });
   }
   document.addEventListener("click", e => {
     const tb = e.target.closest("[data-tab]"); if (tb) { setTab(tb.dataset.tab); return; }
@@ -251,7 +296,7 @@
     $("#ver-box").hidden = !admin();
     $$("[data-ver]").forEach(b => b.setAttribute("aria-pressed", b.dataset.ver === L()));
     $("#lvname").textContent = L();
-    renderOral(); renderDoko(); renderLect(); renderEcrit();
+    renderOral(); renderDoko(); renderLect(); renderEcrit(); renderAct();
     $('[data-tab="ecrit"]').hidden = false;
     setTab(S.tab || "ecrit");
     if (window.Consigne && Consigne.refresh) Consigne.refresh();
