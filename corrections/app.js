@@ -170,7 +170,51 @@
   ];
   const SOUNDS = {t: ["asked", "missed", "stopped", "walked"], d: ["changed", "arrived", "stayed", "phoned"], id: ["waited", "decided", "needed", "twisted"]};
   const SYL = [["waited", 2], ["asked", 1], ["decided", 3], ["arrived", 2], ["changed", 1], ["needed", 2]];
+  // 4e written test = the homework sheet "the past simple and the present perfect"
+  const STORY4 = [
+    ["Last Monday, Sam ___ up late because he ___ his alarm clock.", [["woke", "wake → woke (irrégulier)"], ["didn't hear", "négatif : didn't + base verbale (hear)"]]],
+    ["He ___ to the bus stop, but he ___ the bus!", [["ran", "run → ran (irrégulier)"], ["missed", "miss + ed"]]],
+    ["He ___ for twenty minutes in the rain.", [["waited", "wait + ed"]]],
+    ["When he ___ at school, the teacher ___ him a detention because he ___ a late slip.", [["arrived", "arrive + d"], ["gave", "give → gave (irrégulier)"], ["didn't have", "négatif : didn't + base verbale (have)"]]],
+    ["And that's not all: he ___ his sports bag at home, so he ___ angry all day!", [["forgot", "forget → forgot (irrégulier)"], ["was", "be → was"]]]
+  ];
+  const IV4 = [
+    ["Journalist", "Mr Clifton, how many students (arrive) ___ late since September?", ["have arrived"], "since September"],
+    ["Mr Clifton", "More than 200! And last Tuesday, 50 students (miss) ___ the first lesson.", ["missed"], "last Tuesday"],
+    ["Journalist", "___ you (talk) ___ to TfL about it yet?", ["Have", "talked"], "yet"],
+    ["Mr Clifton", "Yes, I (write) ___ them a letter in March, but they (not answer) ___ yet.", ["wrote", "haven't answered"], "in March · yet"],
+    ["Journalist", "When ___ you (stop) ___ the detentions?", ["did", "stop"], "When…?"],
+    ["Mr Clifton", "We (stop) ___ them two weeks ago.", ["stopped"], "two weeks ago"],
+    ["Journalist", "___ the situation (change) ___ since then?", ["Has", "changed"], "since then"],
+    ["Mr Clifton", "No, it (not change) ___: this morning, the W14 (be) ___ full again.", ["hasn't changed", "was"], "since then · this morning"],
+    ["", "Look! Ten students ___ just (arrive) ___, and the lesson (start) ___ at eight!", ["have", "arrived", "started"], "just · at eight"],
+    ["Journalist", "___ you ever (be) ___ late because of a bus, Mr Clifton?", ["Have", "been"], "ever"],
+    ["Mr Clifton", "Yes, once! In 1995, I (miss) ___ the bus and I (walk) ___ to school.", ["missed", "walked"], "in 1995"]
+  ];
+  function renderEcrit4() {
+    const fillQ = (t, a) => { let k = 0; return esc(t).replace(/ \([^)]+\)/g, "").replace(/___/g, () => `<b class="ok">${esc(a[k++] || "")}</b>`); };
+    $("#p-ecrit").innerHTML = `<div class="step-h"><span class="step-k">Contrôle écrit · 4e</span><h2 id="h4s"><em>Past simple</em> and present perfect</h2></div>
+      <div class="card"><div class="rule"><p><b>Barème sur 20 :</b> 1. Past simple = 5 · 2. Sounds of -ed = 3 · 3. Interview = 12</p></div></div>
+      <div class="card"><div class="card-h"><h3>1. Complete with the past simple</h3></div>
+        <p class="tip">Les verbes : run · forget · not have · wake · wait · be · miss · give · not hear · arrive</p>
+        <table class="tbl"><tr><th>Phrase corrigée</th><th>Pourquoi</th></tr>
+        ${STORY4.map(([t, a], i) => { let k = 0; const line = esc(t).replace(/___/g, () => `<b class="ok">${esc(a[k++][0])}</b>`); return `<tr><td lang="en"><b>${i + 1}.</b> ${line}</td><td>${a.map(x => `<b>${esc(x[0])}</b> : ${esc(x[1])}`).join("<br>")}</td></tr>`; }).join("")}</table>
+        <div class="rule" style="margin-top:10px"><p><b>Méthode :</b> lis toute la phrase avant de choisir le verbe. On ne <i>arrive</i> pas son réveil : on ne l'<i>entend</i> pas (didn't hear). On <i>arrive</i> à l'école (arrived at school). On <i>oublie</i> son sac (forgot).</p>
+        <p><b>Négatif au prétérit :</b> <b>didn't</b> + base verbale : didn't hear, didn't have (jamais « didn't heard », « didn't had »).</p></div></div>
+      <div class="card"><div class="card-h"><h3>2. The sounds of -ed</h3></div>
+        <table class="tbl"><tr><th><span class="ed t">/t/</span></th><th><span class="ed d">/d/</span></th><th><span class="ed id">/ɪd/</span></th></tr>
+        ${[0, 1, 2, 3].map(r => `<tr>${["t", "d", "id"].map(k => `<td><button type="button" class="listen" data-w="${SOUNDS[k][r]}">▶</button> <span class="ed ${k}">${SOUNDS[k][r]}</span></td>`).join("")}</tr>`).join("")}</table>
+        <p class="tip">Erreurs fréquentes : <i>waited</i> en /t/ (il finit par le son /t/ → /ɪd/, une syllabe en plus) ; <i>phoned</i> en /ɪd/ (n → son sonore → /d/) ; <i>missed</i> en /d/ (s → /t/).</p></div>
+      <div class="card"><div class="card-h"><h3>3. Interview · past simple or present perfect?</h3></div>
+        <table class="tbl"><tr><th></th><th>Réponse corrigée</th><th>L'indice</th></tr>
+        ${IV4.map(([w, t, a, c]) => `<tr><td><b>${esc(w)}</b></td><td lang="en">${fillQ(t, a)}</td><td><span class="cite">${esc(c)}</span></td></tr>`).join("")}</table>
+        <div class="rule" style="margin-top:10px"><p><b>Prétérit</b> avec un moment passé précis : <i>last Tuesday, in March, two weeks ago, this morning, at eight, in 1995</i>, et les questions avec <b>When…?</b> → <i>When did you stop…?</i> (jamais « When have you stopped »).</p>
+        <p><b>Present perfect</b> (have / has + participe passé) avec <i>since September, since then, yet, just, ever</i> : <i>have arrived, haven't answered, Has the situation changed?, have just arrived, Have you ever been…?</i></p>
+        <p><b>Attention :</b> <i>the students</i> → <b>have</b> (pluriel) ; <i>the situation, it</i> → <b>has</b>. Participe passé : write → written, be → been, answer → answered.</p></div>
+        <p style="margin-top:8px"><b>★★★ Exemples de questions :</b> <i>When did you write to TfL?</i> · <i>Have you ever taken the W14?</i></p></div>`;
+  }
   function renderEcrit() {
+    if (L() === "4e") { renderEcrit4(); return; }
     $("#p-ecrit").innerHTML = `<div class="step-h"><span class="step-k">Contrôle écrit · 5e</span><h2 id="h4s"><em>Past simple</em> · the sounds of -ed</h2></div>
       <div class="card"><div class="card-h"><h3>6. Complete with the past simple</h3></div>
         <table class="tbl"><tr><th>Phrase corrigée</th><th>Pourquoi</th></tr>
@@ -208,8 +252,8 @@
     $$("[data-ver]").forEach(b => b.setAttribute("aria-pressed", b.dataset.ver === L()));
     $("#lvname").textContent = L();
     renderOral(); renderDoko(); renderLect(); renderEcrit();
-    const five = L() === "5e"; $('[data-tab="ecrit"]').hidden = !five;
-    setTab(S.tab === "ecrit" && !five ? "oral" : S.tab || (five ? "ecrit" : "oral"));
+    $('[data-tab="ecrit"]').hidden = false;
+    setTab(S.tab || "ecrit");
     if (window.Consigne && Consigne.refresh) Consigne.refresh();
     if (window.SiteArt) $$("[data-art]").forEach(SiteArt.draw);
   }
