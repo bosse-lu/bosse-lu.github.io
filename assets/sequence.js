@@ -47,8 +47,8 @@
       {id: "xmas", href: "christmas/", art: "xmas", title: "Christmas · Snow or sun?",
         what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël d'Aldi avec Kevin the Carrot, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres.",
         skills: ["Culture", "Compréhension", "Prétérit", "Écrit"], key: "xmas", total: s => s.t || 30, count: s => s.n || 0},
-      // The corrections of the tests (speaking test, DÒKÒ, reading homework): teacher preview until opened for a class
-      {id: "corr", href: "corrections/", art: "write", title: "Corrections des contrôles", preview: true,
+      // The corrections of the tests (speaking test, DÒKÒ, reading homework, written test, Act out the scene): seen by each class once "corr" is in its open list
+      {id: "corr", href: "corrections/", art: "write", title: "Corrections des contrôles",
         what: "La correction de tes contrôles : le texte du speaking test avec le son des -ed et l'intonation, les situations de DÒKÒ et ton devoir de lecture.",
         skills: ["Correction", "Prononciation", "Lecture"], key: "corr", total: 3, count: s => Object.keys(s.seen || {}).length}
     ]
