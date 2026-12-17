@@ -160,11 +160,40 @@
         <ul>${R.faults.map(f => `<li>${f}</li>`).join("")}</ul></div>`;
   }
 
+  /* ---------- 4 · Written test (5e): past simple + the sounds of -ed ---------- */
+  const PAST = [
+    ["Yesterday, I (miss) ___ the bus.", [["missed", "régulier : miss + ed"]]],
+    ["I (wait) ___ for 20 minutes, so I (be) ___ late.", [["waited", "régulier : wait + ed"], ["was", "irrégulier : be → was (I, he, she, it) / were (you, we, they)"]]],
+    ["Last week, Helen (have) ___ the flu, so she (stay) ___ at home.", [["had", "irrégulier : have → had"], ["stayed", "régulier : stay + ed (voyelle + y : on garde le y)"]]],
+    ["Francis (oversleep) ___ and he (forget) ___ his late slip.", [["overslept", "irrégulier : oversleep → overslept (comme sleep → slept)"], ["forgot", "irrégulier : forget → forgot"]]],
+    ["The students (arrive) ___ late, so they (get) ___ a detention.", [["arrived", "régulier : arrive + d (le verbe finit déjà par e)"], ["got", "irrégulier : get → got"]]]
+  ];
+  const SOUNDS = {t: ["asked", "missed", "stopped", "walked"], d: ["changed", "arrived", "stayed", "phoned"], id: ["waited", "decided", "needed", "twisted"]};
+  const SYL = [["waited", 2], ["asked", 1], ["decided", 3], ["arrived", 2], ["changed", 1], ["needed", 2]];
+  function renderEcrit() {
+    $("#p-ecrit").innerHTML = `<div class="step-h"><span class="step-k">Contrôle écrit · 5e</span><h2 id="h4s"><em>Past simple</em> · the sounds of -ed</h2></div>
+      <div class="card"><div class="card-h"><h3>6. Complete with the past simple</h3></div>
+        <table class="tbl"><tr><th>Phrase corrigée</th><th>Pourquoi</th></tr>
+        ${PAST.map(([t, a], i) => { let k = 0; const line = esc(t).replace(/\(([^)]+)\) ___/g, () => `<b class="ok">${esc(a[k++][0])}</b>`); return `<tr><td lang="en"><b>${i + 1}.</b> ${line}</td><td>${a.map(x => `<b>${esc(x[0])}</b> : ${esc(x[1])}`).join("<br>")}</td></tr>`; }).join("")}</table>
+        <div class="rule" style="margin-top:10px"><p><b>Verbes réguliers :</b> base verbale + <b>-ed</b> (miss → missed). Si le verbe finit par <b>e</b> → + <b>d</b> (arrive → arrived). Après voyelle + <b>y</b>, on garde le y (stay → stayed).</p>
+        <p><b>Verbes irréguliers :</b> à apprendre par cœur : be → <b>was / were</b> · have → <b>had</b> · oversleep → <b>overslept</b> · forget → <b>forgot</b> · get → <b>got</b>.</p></div>
+        <p class="tip">Erreur fréquente : « oversleeped » ou « oversleept ». <i>oversleep</i> est irrégulier, comme <i>sleep</i> → <i>slept</i> : <b>overslept</b>.</p></div>
+      <div class="card"><div class="card-h"><h3>7. The sounds of -ed · Listen and classify</h3></div>
+        <table class="tbl"><tr><th><span class="ed t">/t/</span></th><th><span class="ed d">/d/</span></th><th><span class="ed id">/ɪd/</span></th></tr>
+        ${[0, 1, 2, 3].map(r => `<tr>${["t", "d", "id"].map(k => `<td><button type="button" class="listen" data-w="${SOUNDS[k][r]}">▶</button> <span class="ed ${k}">${SOUNDS[k][r]}</span></td>`).join("")}</tr>`).join("")}</table>
+        <p style="margin-top:12px"><b>Count the syllables</b></p>
+        <table class="tbl"><tr><th>Verb</th>${SYL.map(([w]) => `<th lang="en">${w}</th>`).join("")}</tr><tr><td><b>Syllables</b></td>${SYL.map(([w, n]) => `<td class="c"><b>${n}</b></td>`).join("")}</tr></table>
+        <div class="rule" style="margin-top:10px"><p><b>/ɪd/</b> seulement après les sons /t/ et /d/ : wai<b>t</b>ed, deci<b>d</b>ed, nee<b>d</b>ed, twis<b>t</b>ed → une syllabe en plus (wait-ed = 2, de-ci-ded = 3).</p>
+        <p><b>/t/</b> après /k/, /p/, /s/ : as<b>k</b>ed, mi<b>ss</b>ed, sto<b>pp</b>ed, wal<b>k</b>ed. <b>/d/</b> après un son sonore ou une voyelle : chan<b>g</b>ed, arri<b>v</b>ed, sta<b>y</b>ed, pho<b>n</b>ed.</p>
+        <p>Avec /t/ et /d/, <b>pas de syllabe en plus</b> : changed = 1 syllabe, arrived = 2 (ar-rived), comme arrive.</p></div>
+        <p class="tip">Erreurs fréquentes : mettre <i>waited</i> ou <i>decided</i> dans /t/ ou /d/ (ils sont en /ɪd/ : on entend une syllabe en plus) ; mettre <i>changed</i> dans /t/ (le son /dʒ/ est sonore → /d/) ; mettre <i>asked</i> ou <i>phoned</i> dans /ɪd/ (pas de /t/ ni de /d/ avant -ed).</p></div>`;
+  }
+
   /* ---------- tabs, version, events ---------- */
   function setTab(t) {
     S.tab = t; S.seen = S.seen || {}; S.seen[t] = 1; save();
     $$("[data-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === t));
-    ["oral", "doko", "lect"].forEach(x => { $("#p-" + x).hidden = x !== t; });
+    ["oral", "doko", "lect", "ecrit"].forEach(x => { $("#p-" + x).hidden = x !== t; });
   }
   document.addEventListener("click", e => {
     const tb = e.target.closest("[data-tab]"); if (tb) { setTab(tb.dataset.tab); return; }
@@ -178,8 +207,9 @@
     $("#ver-box").hidden = !admin();
     $$("[data-ver]").forEach(b => b.setAttribute("aria-pressed", b.dataset.ver === L()));
     $("#lvname").textContent = L();
-    renderOral(); renderDoko(); renderLect();
-    setTab(S.tab || "oral");
+    renderOral(); renderDoko(); renderLect(); renderEcrit();
+    const five = L() === "5e"; $('[data-tab="ecrit"]').hidden = !five;
+    setTab(S.tab === "ecrit" && !five ? "oral" : S.tab || (five ? "ecrit" : "oral"));
     if (window.Consigne && Consigne.refresh) Consigne.refresh();
     if (window.SiteArt) $$("[data-art]").forEach(SiteArt.draw);
   }
