@@ -43,6 +43,7 @@
   /* ---------- progress ---------- */
   let IDS = [];
   function progress() {
+    IDS = [...new Set(IDS)];
     const n = IDS.filter(i => S.res[i]).length;
     S.n = n; S.t = IDS.length; S.lvl = L(); save();
     $("#pc").textContent = `${n} / ${IDS.length}`; $("#pcbar").style.width = (IDS.length ? 100 * n / IDS.length : 0) + "%";
