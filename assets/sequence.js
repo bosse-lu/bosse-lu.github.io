@@ -47,12 +47,12 @@
       {id: "xmas", href: "christmas/", art: "xmas", title: "Christmas · Snow or sun?",
         what: "Pour finir l'année : le sapin de Trafalgar Square, la pub de Noël d'Aldi avec Kevin the Carrot, Noël en Australie, les traditions britanniques… puis écris une carte de vœux à un correspondant de Londres.",
         skills: ["Culture", "Compréhension", "Prétérit", "Écrit"], key: "xmas", total: s => s.t || 30, count: s => s.n || 0},
-      // Christmas short film (Disney 2026), teacher preview until opened
-      {id: "film", href: "invisible-horse/", art: "xmas", title: "Christmas film · The Invisible Horse", preview: true,
+      // Christmas short film (Disney 2026)
+      {id: "film", href: "invisible-horse/", art: "xmas", title: "Christmas film · The Invisible Horse",
         what: "Le court métrage de Noël de Disney : regarde le film sous-titré, remets les scènes dans l'ordre, puis raconte l'histoire de Jack au prétérit.",
         skills: ["Compréhension", "Culture", "Écrit"], key: "film", total: s => s.t || 21, count: s => s.n || 0},
-      // Extra lesson after Christmas: celebrations in the USA (teacher preview until opened)
-      {id: "usa", href: "america/", art: "xmas", title: "Celebrations in America", preview: true,
+      // Extra lesson after Christmas: celebrations in the USA
+      {id: "usa", href: "america/", art: "xmas", title: "Celebrations in America",
         what: "Séance bonus : le sapin du Rockefeller Center, Hanukkah, Noël et Kwanzaa, le Nouvel An à Times Square… puis écris ton vœu pour 2027.",
         skills: ["Culture", "Compréhension", "Écrit"], key: "usa", total: s => s.t || 22, count: s => s.n || 0},
       // The corrections of the tests (speaking test, DÒKÒ, reading homework, written test, Act out the scene): seen by each class once "corr" is in its open list
