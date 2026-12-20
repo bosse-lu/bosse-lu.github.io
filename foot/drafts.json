@@ -189,5 +189,98 @@
         "url": "https://www.101greatgoals.com/match-reports/manchester-city-5-0-bradford-report-result-goals/"
       }
     ]
+  },
+  {
+    "id": "2026-12-20-man-city-everton-wsl",
+    "date": "2026-12-20",
+    "level": "4e",
+    "topic": "Women's football",
+    "country": "England",
+    "flag": "england",
+    "emoji": "⚽",
+    "title": "Fujino scores twice as Man City beat Everton 5-1",
+    "lead": "Manchester City won their last WSL game of 2026, and they are now second in the table.",
+    "body": [
+      "On Sunday 20 December, Manchester City played Everton in the Women's Super League at the Joie Stadium, their home ground. City won 5-1.",
+      "The Japanese forward Aoba Fujino opened the scoring after only 7 minutes. But just before half-time, Everton got a penalty, and Holly McNamara scored it, so it was 1-1 at the break.",
+      "In the second half, City were much stronger. Beth Mead scored in the 56th minute: it was her first WSL goal for the club. Then Fujino scored again, so she got 2 goals in the match. Mary Fowler made it 4-1 in the 86th minute, and Carlotta Wamser chipped the goalkeeper in stoppage time.",
+      "City have now moved up to second place. They are 4 points behind Chelsea, who won at Brighton on Saturday. Now the players have a break. When the league starts again on 10 January, City play Chelsea. What a match!"
+    ],
+    "keywords": [
+      [
+        "forward",
+        "attaquante"
+      ],
+      [
+        "opened the scoring",
+        "a ouvert le score"
+      ],
+      [
+        "penalty",
+        "penalty"
+      ],
+      [
+        "at the break",
+        "à la mi-temps"
+      ],
+      [
+        "stronger",
+        "plus fortes"
+      ],
+      [
+        "chipped",
+        "a lobé"
+      ],
+      [
+        "stoppage time",
+        "temps additionnel"
+      ],
+      [
+        "behind",
+        "derrière"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored 2 goals for Manchester City?",
+        "options": [
+          "Beth Mead",
+          "Aoba Fujino",
+          "Holly McNamara"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What was the score at half-time?",
+        "options": [
+          "1-1",
+          "2-0",
+          "0-0"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which team will City play on 10 January?",
+        "options": [
+          "Everton",
+          "Brighton",
+          "Chelsea"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Your turn! You are a sports reporter. Tell the class about this match in 3 sentences. Start like this: “On Sunday, Manchester City played … The best player was … because …”",
+    "sources": [
+      {
+        "name": "Manchester City (England)",
+        "date": "20 December 2026",
+        "url": "https://www.mancity.com/news/womens/manchester-city-everton-202627-match-report-63933363"
+      },
+      {
+        "name": "Sky Sports (England)",
+        "date": "20 December 2026",
+        "url": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843"
+      }
+    ]
   }
 ]
