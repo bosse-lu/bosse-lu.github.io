@@ -100,5 +100,103 @@
         "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe"
       }
     ]
+  },
+  {
+    "id": "2026-12-20-tiny-shrew",
+    "date": "2026-12-20",
+    "level": "5e",
+    "topic": "Science",
+    "country": "USA",
+    "flag": "usa",
+    "emoji": "🐾",
+    "title": "A tiny new animal in the USA!",
+    "lead": "Scientists found a new kind of shrew in the mountains of Colorado. It is very, very small!",
+    "body": [
+      "A shrew is a very small animal. It looks a bit like a mouse, but it has a long, pointed nose. There are about 400 kinds of shrews in the world.",
+      "Christy McCain is a scientist at the University of Colorado. In 2012, she caught 7 shrews in the San Juan Mountains. She studied their teeth and skulls, and they were different! In 2024, she caught 2 more.",
+      "On 14 December 2026, her team presented a new species: the Miipuvuchi shrew. Its name comes from Ute, a Native American language, and it means \"tiny\". The animal is about 7 or 8 centimetres long, and it weighs less than 3 grams!",
+      "It is the first new land mammal found in the USA since 1938. It lives only high in the mountains, between 2,300 and 2,600 metres."
+    ],
+    "keywords": [
+      [
+        "pointed",
+        "pointu"
+      ],
+      [
+        "kinds",
+        "sortes, espèces"
+      ],
+      [
+        "caught",
+        "a attrapé"
+      ],
+      [
+        "teeth",
+        "dents"
+      ],
+      [
+        "skulls",
+        "crânes"
+      ],
+      [
+        "species",
+        "espèce"
+      ],
+      [
+        "weighs",
+        "pèse"
+      ],
+      [
+        "land mammal",
+        "mammifère terrestre"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where did Christy McCain catch the shrews?",
+        "options": [
+          "In the San Juan Mountains",
+          "In a garden in Texas",
+          "In a museum in New York"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does \"Miipuvuchi\" mean?",
+        "options": [
+          "fast",
+          "tiny",
+          "mountain"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many shrews did she catch in 2024?",
+        "options": [
+          "7",
+          "2",
+          "400"
+        ],
+        "answer": 1
+      }
+    ],
+    "turn": "Imagine you discover a new animal. Describe it in 2 or 3 sentences: its name, its size and where it lives. Start with: \"My new animal is called…\"",
+    "sources": [
+      {
+        "name": "CU Boulder Today (USA)",
+        "date": "15 December 2026",
+        "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+      },
+      {
+        "name": "Axios Boulder (USA)",
+        "date": "15 December 2026",
+        "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
+      },
+      {
+        "name": "AFP, via Yahoo News",
+        "date": "17 December 2026",
+        "url": "https://www.yahoo.com/news/science/articles/shrew-found-hiding-rockies-235608787.html"
+      }
+    ]
   }
 ]
