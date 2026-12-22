@@ -198,5 +198,102 @@
         "url": "https://www.yahoo.com/news/science/articles/shrew-found-hiding-rockies-235608787.html"
       }
     ]
+  },
+  {
+    "id": "2026-12-22-step-into-christmas",
+    "date": "2026-12-22",
+    "level": "4e",
+    "topic": "Music",
+    "country": "UK",
+    "flag": "uk",
+    "emoji": "🎄",
+    "title": "A Christmas song reaches number 1… after 53 years!",
+    "lead": "An old Christmas song by Elton John has gone to number 1 in the UK, and it has broken three records!",
+    "body": [
+      "\"Step Into Christmas\" is a happy Christmas song by Elton John, a famous British singer. He wrote it with his friend Bernie Taupin in 1973, as a thank-you card for his fans. At the time, it only reached number 24 in the UK charts.",
+      "This year, Elton recorded a new version with CMAT, a singer from Ireland. Lots of people have streamed it or bought it, so on 18 December 2026, it went to number 1!",
+      "The song has broken three records. No other song has waited so long to reach number 1: 53 years! Elton's first number 1 was in 1976, almost 50 years ago. And he is 79, so he is now the oldest singer with a UK number 1. It is his 11th number 1, but it is CMAT's first.",
+      "Elton said he was \"so proud\" of CMAT. But the race is not finished, because other songs want to be the Christmas number 1. The winner will be announced on 25 December, on BBC Radio 1."
+    ],
+    "keywords": [
+      [
+        "thank-you card",
+        "carte de remerciement"
+      ],
+      [
+        "charts",
+        "classement des meilleures ventes, hit-parade"
+      ],
+      [
+        "recorded",
+        "a enregistré"
+      ],
+      [
+        "streamed",
+        "écouté en streaming"
+      ],
+      [
+        "broken",
+        "battu"
+      ],
+      [
+        "waited",
+        "attendu"
+      ],
+      [
+        "oldest",
+        "le plus âgé"
+      ],
+      [
+        "race",
+        "course, compétition"
+      ],
+      [
+        "announced",
+        "annoncé"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When did Elton John write \"Step Into Christmas\"?",
+        "options": [
+          "In 1976",
+          "In 1973",
+          "In 2026"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Where is CMAT from?",
+        "options": [
+          "England",
+          "Australia",
+          "Ireland"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How old is Elton John?",
+        "options": [
+          "53",
+          "79",
+          "24"
+        ],
+        "answer": 1
+      }
+    ],
+    "turn": "What is your favourite song for Christmas or the holidays? Say what it is, who sings it and why you like it. Start with: \"My favourite song is… It is by… I like it because…\"",
+    "sources": [
+      {
+        "name": "Official Charts Company (UK)",
+        "date": "18 December 2026",
+        "url": "https://www.officialcharts.com/chart-news/elton-john-cmats-step-into-christmas-hits-number-1-after-53-years/"
+      },
+      {
+        "name": "PA Media, via The Irish News (Northern Ireland)",
+        "date": "18 December 2026",
+        "url": "https://www.irishnews.com/entertainment/elton-john-breaks-chart-records-with-step-into-christmas-cmat-duet-H6MQXGTJMVKYVN4ZUFUP3E2WDI/"
+      }
+    ]
   }
 ]
