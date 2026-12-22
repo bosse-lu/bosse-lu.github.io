@@ -282,5 +282,98 @@
         "url": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843"
       }
     ]
+  },
+  {
+    "id": "2026-12-22-vancouver-whitecaps-mls-cup",
+    "date": "2026-12-22",
+    "level": "4e",
+    "topic": "MLS",
+    "country": "Canada",
+    "flag": "canada",
+    "emoji": "🍁",
+    "title": "Vancouver Whitecaps win the MLS Cup for the first time",
+    "lead": "The Canadian club beat New England Revolution 1-0 in the final, in front of 54,620 fans.",
+    "body": [
+      "On Friday 18 December, Vancouver Whitecaps played New England Revolution in the MLS Cup final at BC Place, their home stadium in Vancouver, Canada. A crowd of 54,620 fans came to watch, and the stadium was sold out.",
+      "Vancouver attacked a lot in the first half: they had 14 shots, but New England had only 1. The Revolution goalkeeper, Matt Turner, made 6 great saves, so it was still 0-0 at half-time. Vancouver's Scottish captain, Ryan Gauld, was ill, so he didn't play in the second half.",
+      "In the 62nd minute, the defender Mathías Laborda scored with a shot into the bottom corner after a pass from a substitute, Emmanuel Sabbi. Laborda only played because a teammate got injured in the first half!",
+      "It is the first MLS Cup for Vancouver, who lost last year's final against Inter Miami. For New England, it is a sad night: they have now lost 6 MLS Cup finals."
+    ],
+    "keywords": [
+      [
+        "sold out",
+        "complet"
+      ],
+      [
+        "shots",
+        "tirs"
+      ],
+      [
+        "saves",
+        "arrêts (du gardien)"
+      ],
+      [
+        "ill",
+        "malade"
+      ],
+      [
+        "defender",
+        "défenseur"
+      ],
+      [
+        "substitute",
+        "remplaçant"
+      ],
+      [
+        "teammate",
+        "coéquipier"
+      ],
+      [
+        "got injured",
+        "s'est blessé"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored Vancouver's goal?",
+        "options": [
+          "Ryan Gauld",
+          "Mathías Laborda",
+          "Matt Turner"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many fans watched the final at BC Place?",
+        "options": [
+          "45,620",
+          "62,000",
+          "54,620"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why didn't Ryan Gauld play in the second half?",
+        "options": [
+          "He was ill",
+          "He got a red card",
+          "He was too tired"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "Your turn! You are a Vancouver fan at BC Place. Tell a friend about the final in 2 or 3 sentences. Start like this: “When Laborda scored, I … The best moment was … because …”",
+    "sources": [
+      {
+        "name": "ESPN (USA)",
+        "date": "18 December 2026",
+        "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+      },
+      {
+        "name": "KSL Sports (USA)",
+        "date": "19 December 2026",
+        "url": "https://sports.ksl.com/mls/vancouver-whitecaps-claim-first-mls-cup-with-victory-over-new-england/579649"
+      }
+    ]
   }
 ]
