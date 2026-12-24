@@ -295,5 +295,102 @@
         "url": "https://www.irishnews.com/entertainment/elton-john-breaks-chart-records-with-step-into-christmas-cmat-duet-H6MQXGTJMVKYVN4ZUFUP3E2WDI/"
       }
     ]
+  },
+  {
+    "id": "2026-12-24-mistletoe-genome",
+    "date": "2026-12-24",
+    "level": "5e · 4e",
+    "topic": "Nature",
+    "country": "UK",
+    "flag": "uk",
+    "emoji": "🌿",
+    "title": "A Christmas plant breaks a world record!",
+    "lead": "Mistletoe, the famous Christmas plant, has a new world record: its DNA is gigantic!",
+    "body": [
+      "Mistletoe is a plant with green leaves and white berries. In the UK, people hang it in their homes at Christmas. By tradition, two people under the mistletoe must kiss! Mistletoe is a parasite: it grows on trees and takes water from them.",
+      "On 23 December 2026, a university in London announced big news: the European mistletoe is now in Guinness World Records, because of its genome. A genome is all the DNA of a living thing. It has the instructions to build it.",
+      "Scientists from the Darwin Tree of Life project read all the mistletoe's DNA. It has 94 billion \"letters\": that is about 30 times more than a human! It is the biggest genome that scientists have ever put together, letter by letter. If you stretch the DNA of one mistletoe cell, it is about 60 metres long!",
+      "But only 2 centimetres of it has instructions to build the plant. What does the rest do? Nobody knows yet! Professor Andrew Leitch said that projects like this can \"discover weird things\"."
+    ],
+    "keywords": [
+      [
+        "berries",
+        "baies"
+      ],
+      [
+        "hang",
+        "accrochent"
+      ],
+      [
+        "kiss",
+        "s'embrasser"
+      ],
+      [
+        "grows",
+        "pousse"
+      ],
+      [
+        "living thing",
+        "être vivant"
+      ],
+      [
+        "put together",
+        "assemblé"
+      ],
+      [
+        "stretch",
+        "étires"
+      ],
+      [
+        "Nobody",
+        "Personne"
+      ],
+      [
+        "weird",
+        "bizarres"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What does mistletoe take from trees?",
+        "options": [
+          "Water",
+          "Light",
+          "Berries"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How many \"letters\" are there in the mistletoe's DNA?",
+        "options": [
+          "30",
+          "94 billion",
+          "60"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How long is the DNA of one mistletoe cell?",
+        "options": [
+          "2 centimetres",
+          "23 metres",
+          "About 60 metres"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "What plants or decorations do people use for Christmas or the holidays in your home or in French Guiana? Write 2 or 3 sentences. Start with: \"At Christmas, in my home, we…\"",
+    "sources": [
+      {
+        "name": "Queen Mary University of London (UK)",
+        "date": "23 December 2026",
+        "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/world-record-win-for-mistletoes-giant-genome.html"
+      },
+      {
+        "name": "Guinness World Records (UK)",
+        "date": "December 2026",
+        "url": "https://www.guinnessworldrecords.com/world-records/769848-largest-plant-genome-assembled"
+      }
+    ]
   }
 ]
