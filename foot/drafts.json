@@ -1,98 +1,5 @@
 [
   {
-    "id": "2026-12-15-hull-beat-spurs-top-six",
-    "date": "2026-12-15",
-    "level": "4e",
-    "topic": "Premier League",
-    "country": "England",
-    "flag": "england",
-    "emoji": "🐯",
-    "title": "Hull City beat Spurs and climb into the top six",
-    "lead": "Hull City, who were in the Championship last season, beat Tottenham 2-0 on Monday night.",
-    "body": [
-      "On Monday 14 December, Hull City played Tottenham Hotspur at the MKM Stadium, their home ground. Hull won 2-0, and they have now moved up to sixth place in the Premier League table.",
-      "Hull scored first after 10 minutes. The Tottenham goalkeeper, Antonin Kinsky, made a bad pass, and then he pushed a cross into his own net. It was an own goal! 11 minutes later, a Spurs player touched the ball with his hand, so the referee gave a penalty. Oli McBurnie scored it.",
-      "In the second half, Tottenham had a lot of shots, but Hull's goalkeeper made some great saves, and a Spurs header hit the crossbar.",
-      "This result is a big surprise because Hull were in the Championship last season. They won promotion in May when McBurnie scored a winner in the 95th minute of the play-off final at Wembley. Now the Tigers have won 4 of their last 5 league games. On Saturday, they play Manchester City."
-    ],
-    "keywords": [
-      [
-        "home ground",
-        "stade (à domicile)"
-      ],
-      [
-        "table",
-        "classement"
-      ],
-      [
-        "pushed",
-        "a poussé"
-      ],
-      [
-        "own goal",
-        "but contre son camp"
-      ],
-      [
-        "saves",
-        "arrêts (du gardien)"
-      ],
-      [
-        "crossbar",
-        "barre transversale"
-      ],
-      [
-        "won promotion",
-        "sont montés (en division supérieure)"
-      ],
-      [
-        "play-off final",
-        "finale des barrages"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Who scored Hull's second goal?",
-        "options": [
-          "Antonin Kinsky",
-          "Oli McBurnie",
-          "The Hull goalkeeper"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "What position are Hull in now in the Premier League?",
-        "options": [
-          "First",
-          "Sixth",
-          "Twelfth"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Where did Hull win the play-off final in May?",
-        "options": [
-          "At Wembley",
-          "At the MKM Stadium",
-          "At Old Trafford"
-        ],
-        "answer": 0
-      }
-    ],
-    "turn": "Hull were in the Championship last season, and now they are sixth in the Premier League! Which small club would you like to see in a big league? Say why. Start like this: “I would like to see … in the Premier League because …”",
-    "sources": [
-      {
-        "name": "101 Great Goals (England)",
-        "date": "14 December 2026",
-        "url": "https://www.101greatgoals.com/football/premier-league/hull-tottenham-report-result-goals-mcburnie-goal/"
-      },
-      {
-        "name": "Premier League (England)",
-        "date": "23 May 2026",
-        "url": "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league"
-      }
-    ]
-  },
-  {
     "id": "2026-12-17-man-city-bradford-cup",
     "date": "2026-12-17",
     "level": "4e",
@@ -373,6 +280,104 @@
         "name": "KSL Sports (USA)",
         "date": "19 December 2026",
         "url": "https://sports.ksl.com/mls/vancouver-whitecaps-claim-first-mls-cup-with-victory-over-new-england/579649"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-brighton-third-ipswich",
+    "date": "2026-12-24",
+    "level": "4e",
+    "topic": "Premier League",
+    "country": "England",
+    "flag": "england",
+    "emoji": "🕊️",
+    "title": "Brighton fly up to third in the Premier League",
+    "lead": "Diego Gómez scored twice when Brighton beat Ipswich Town 4-0 on Sunday.",
+    "body": [
+      "On Sunday 20 December, Brighton & Hove Albion played Ipswich Town at the Amex Stadium, their home ground. Brighton won 4-0, and they have now climbed to third place in the Premier League table.",
+      "The Paraguayan midfielder Diego Gómez opened the scoring in the 36th minute. A cross bounced off a defender, and he hit a volley into the top corner. In the 59th minute, he ran clear on the right and scored again.",
+      "Then Pascal Groß scored with a powerful shot from outside the box. Finally, Yankuba Minteh came on as a substitute, and he scored a header with his first touch of the ball!",
+      "Brighton, nicknamed the Seagulls, have 30 points, so they are only 1 point behind Manchester City. For Ipswich, it was a bad day: they haven't won for 10 games, and they are in the relegation zone at Christmas."
+    ],
+    "keywords": [
+      [
+        "climbed",
+        "sont montés"
+      ],
+      [
+        "midfielder",
+        "milieu de terrain"
+      ],
+      [
+        "bounced off",
+        "a rebondi sur"
+      ],
+      [
+        "volley",
+        "reprise de volée"
+      ],
+      [
+        "ran clear",
+        "s'est échappé"
+      ],
+      [
+        "powerful",
+        "puissant"
+      ],
+      [
+        "came on",
+        "est entré en jeu"
+      ],
+      [
+        "relegation zone",
+        "zone de relégation"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored 2 goals for Brighton?",
+        "options": [
+          "Pascal Groß",
+          "Diego Gómez",
+          "Yankuba Minteh"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How did Yankuba Minteh score?",
+        "options": [
+          "With a header",
+          "With a penalty",
+          "With a volley"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How many points do Brighton have now?",
+        "options": [
+          "37",
+          "30",
+          "12"
+        ],
+        "answer": 1
+      }
+    ],
+    "turn": "Your turn! You are Yankuba Minteh. You came on and scored with your first touch! Tell a friend about it in 2 or 3 sentences. Start like this: “On Sunday, I came on and … I felt … because …”",
+    "sources": [
+      {
+        "name": "Sky Sports (England)",
+        "date": "20 December 2026",
+        "url": "https://www.skysports.com/football/brighton-vs-ipswich/report/559597"
+      },
+      {
+        "name": "TSN (Canada)",
+        "date": "20 December 2026",
+        "url": "https://www.tsn.ca/soccer/epl/article/gomez-brace-helps-brighton-thrash-ipswich-go-third-in-premier-league-n1-50813132/"
+      },
+      {
+        "name": "101 Great Goals (England)",
+        "date": "20 December 2026",
+        "url": "https://www.101greatgoals.com/football/premier-league/brighton-4-0-ipswich-no-festive-cheer-for-oneil-as-seagulls-soar-into-third/"
       }
     ]
   }
