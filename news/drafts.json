@@ -1,107 +1,5 @@
 [
   {
-    "id": "2026-12-17-roman-telescope",
-    "date": "2026-12-17",
-    "level": "5e · 4e",
-    "topic": "Space",
-    "country": "USA",
-    "flag": "usa",
-    "emoji": "🔭",
-    "title": "Roman, a new space telescope, sends its first pictures!",
-    "lead": "NASA's new space telescope has sent its first images. They are some of the biggest pictures of space ever!",
-    "body": [
-      "Roman is a new space telescope from NASA, the American space agency. It left Florida on 30 August 2026. Then it travelled about 1.6 million kilometres into space.",
-      "On 7 December 2026, NASA showed Roman's first images. One picture shows the Carina Nebula, a giant cloud of gas and dust where stars are born. The image has 1.3 billion pixels and 2.5 million stars! The head of NASA, Jared Isaacman, said that \"no screen on Earth\" can show the images at full size.",
-      "Roman can see a part of the sky 100 times bigger than the Hubble telescope. So it can study billions of stars and galaxies quickly. Scientists want to understand mysterious things like dark matter, and they want to find new planets around other stars. The real science work starts in January 2027.",
-      "The telescope's name comes from Nancy Grace Roman. She was NASA's first chief astronomer, and people called her the \"Mother of Hubble\". And NASA invites everybody to adopt a pixel of the first images!"
-    ],
-    "keywords": [
-      [
-        "left",
-        "a quitté"
-      ],
-      [
-        "dust",
-        "poussière"
-      ],
-      [
-        "born",
-        "nées"
-      ],
-      [
-        "screen",
-        "écran"
-      ],
-      [
-        "bigger than",
-        "plus grand(e) que"
-      ],
-      [
-        "quickly",
-        "rapidement"
-      ],
-      [
-        "mysterious",
-        "mystérieux"
-      ],
-      [
-        "chief astronomer",
-        "astronome en chef"
-      ],
-      [
-        "adopt",
-        "adopter"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "When did NASA show Roman's first images?",
-        "options": [
-          "On 30 August 2026",
-          "On 7 December 2026",
-          "In January 2027"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "How many stars are there in the picture of the Carina Nebula?",
-        "options": [
-          "2.5 million",
-          "100",
-          "1.6 million"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "Who was Nancy Grace Roman?",
-        "options": [
-          "The first woman on the Moon",
-          "The head of NASA today",
-          "NASA's first chief astronomer"
-        ],
-        "answer": 2
-      }
-    ],
-    "turn": "Imagine you can adopt a pixel of space. What do you want to see in it: a star, a planet, a galaxy? Write 2 or 3 sentences. Start with: \"In my pixel, I want to see…\"",
-    "sources": [
-      {
-        "name": "ABC News (USA)",
-        "date": "7 December 2026",
-        "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
-      },
-      {
-        "name": "NASA (USA)",
-        "date": "7 December 2026",
-        "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
-      },
-      {
-        "name": "Live Science (USA)",
-        "date": "December 2026",
-        "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe"
-      }
-    ]
-  },
-  {
     "id": "2026-12-20-tiny-shrew",
     "date": "2026-12-20",
     "level": "5e",
@@ -390,6 +288,103 @@
         "name": "Guinness World Records (UK)",
         "date": "December 2026",
         "url": "https://www.guinnessworldrecords.com/world-records/769848-largest-plant-genome-assembled"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-baby-pygmy-hippo",
+    "date": "2026-12-27",
+    "level": "5e",
+    "topic": "Animals",
+    "country": "USA",
+    "flag": "usa",
+    "emoji": "🦛",
+    "title": "A baby brother for Poppy the hippo!",
+    "lead": "A famous little hippo in the USA has a new baby brother. He was born just before Christmas!",
+    "body": [
+      "Poppy is a famous pygmy hippo. She lives at Metro Richmond Zoo, in Virginia, in the USA. She was born in December 2024, so she is now 2 years old.",
+      "On 21 December 2026, her mother, Iris, had a new baby: a little boy! His father is Corwin. At birth, the baby weighed about 6 kilograms. He doesn't have a name yet.",
+      "Pygmy hippos are small hippos from the forests of West Africa. An adult can weigh about 270 kilograms. They are endangered: there are fewer than 2,500 in the wild.",
+      "Right now, the baby and his mother are inside, away from visitors. On 24 December, the zoo said: \"We must be on Santa's nice list!\" Poppy's little brother was a very nice Christmas present!"
+    ],
+    "keywords": [
+      [
+        "born",
+        "né(e)"
+      ],
+      [
+        "weighed",
+        "pesait"
+      ],
+      [
+        "forests",
+        "forêts"
+      ],
+      [
+        "adult",
+        "adulte"
+      ],
+      [
+        "endangered",
+        "en danger (d'extinction)"
+      ],
+      [
+        "in the wild",
+        "à l'état sauvage"
+      ],
+      [
+        "away from",
+        "loin de"
+      ],
+      [
+        "nice list",
+        "liste des enfants sages"
+      ],
+      [
+        "present",
+        "cadeau"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where is Metro Richmond Zoo?",
+        "options": [
+          "In Virginia",
+          "In Florida",
+          "In Texas"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How much did the baby weigh at birth?",
+        "options": [
+          "About 2 kilograms",
+          "About 6 kilograms",
+          "About 270 kilograms"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many pygmy hippos are there in the wild?",
+        "options": [
+          "More than 25,000",
+          "About 270",
+          "Fewer than 2,500"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Imagine you can choose a name for the baby hippo. What name do you choose, and why? Write 2 sentences. Start with: \"I want to call him… because…\"",
+    "sources": [
+      {
+        "name": "ABC News (USA)",
+        "date": "24 December 2026",
+        "url": "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200"
+      },
+      {
+        "name": "WTVR CBS 6 (USA)",
+        "date": "24 December 2026",
+        "url": "https://www.wtvr.com/news/local-news/baby-pygmy-hippo-born-dec-24-2026"
       }
     ]
   }
