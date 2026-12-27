@@ -1,103 +1,5 @@
 [
   {
-    "id": "2026-12-17-man-city-bradford-cup",
-    "date": "2026-12-17",
-    "level": "4e",
-    "topic": "Carabao Cup",
-    "country": "England",
-    "flag": "england",
-    "emoji": "🏆",
-    "title": "Young stars shine as Man City beat 10-man Bradford",
-    "lead": "Manchester City beat Bradford City 5-0 on Tuesday night, and they are now in the semi-finals of the Carabao Cup.",
-    "body": [
-      "On Tuesday 15 December, Manchester City played Bradford City in the Carabao Cup quarter-finals. City are the holders, and they won easily, 5-0.",
-      "It was a hard night for Bradford, a club from League One, the third division. After only 3 minutes, Nico O'Reilly scored from a corner. 4 minutes later, the Bradford defender Matthew Pennington fouled Antoine Semenyo when he was running towards goal, so the referee sent him off. Bradford played with 10 men for 83 minutes.",
-      "Rico Lewis made it 2-0 before half-time. In the second half, City scored 3 more goals in only 6 minutes: Rayan Aït-Nouri scored his first goal for the club, Rayan Cherki shot into the top corner, and a shot from Semenyo went in off a defender. Cherki was the star of the match: he scored once and made 3 assists.",
-      "O'Reilly and Lewis both grew up in the club's academy, and an 18-year-old midfielder, Dexter Oliver, made his debut for the first team. City have now reached the semi-finals for the 15th time."
-    ],
-    "keywords": [
-      [
-        "quarter-finals",
-        "quarts de finale"
-      ],
-      [
-        "holders",
-        "tenants du titre"
-      ],
-      [
-        "fouled",
-        "a fait une faute sur"
-      ],
-      [
-        "sent him off",
-        "l'a expulsé"
-      ],
-      [
-        "assists",
-        "passes décisives"
-      ],
-      [
-        "academy",
-        "centre de formation"
-      ],
-      [
-        "made his debut",
-        "a joué son premier match"
-      ],
-      [
-        "semi-finals",
-        "demi-finales"
-      ]
-    ],
-    "questions": [
-      {
-        "q": "Which Bradford player did the referee send off?",
-        "options": [
-          "Nico O'Reilly",
-          "Matthew Pennington",
-          "Rayan Cherki"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "How many assists did Rayan Cherki make?",
-        "options": [
-          "1",
-          "5",
-          "3"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "How old is Dexter Oliver?",
-        "options": [
-          "18",
-          "15",
-          "21"
-        ],
-        "answer": 0
-      }
-    ],
-    "turn": "Your turn! You are Dexter Oliver. You have just played your first match for Manchester City. Tell a friend about your night in 2 or 3 sentences. Start like this: “Last night, I played against … I felt … because …”",
-    "sources": [
-      {
-        "name": "Manchester City (England)",
-        "date": "15 December 2026",
-        "url": "https://mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953"
-      },
-      {
-        "name": "theScore (Canada)",
-        "date": "15 December 2026",
-        "url": "https://www.thescore.com/epl/news/3685077/man-city-thrash-bradford-to-reach-league-cup-semifinals"
-      },
-      {
-        "name": "101 Great Goals (England)",
-        "date": "15 December 2026",
-        "url": "https://www.101greatgoals.com/match-reports/manchester-city-5-0-bradford-report-result-goals/"
-      }
-    ]
-  },
-  {
     "id": "2026-12-20-man-city-everton-wsl",
     "date": "2026-12-20",
     "level": "4e",
@@ -378,6 +280,103 @@
         "name": "101 Great Goals (England)",
         "date": "20 December 2026",
         "url": "https://www.101greatgoals.com/football/premier-league/brighton-4-0-ipswich-no-festive-cheer-for-oneil-as-seagulls-soar-into-third/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-hull-liverpool-boxing-day",
+    "date": "2026-12-27",
+    "level": "4e",
+    "topic": "Premier League",
+    "country": "England",
+    "flag": "england",
+    "emoji": "🐯",
+    "title": "The Tigers hold Liverpool 1-1 on Boxing Day",
+    "lead": "Hull City came back to draw 1-1 against Liverpool, and they are still unbeaten at home this season.",
+    "body": [
+      "On Saturday 26 December, Boxing Day, Hull City played Liverpool in the Premier League at the MKM Stadium. Hull came up from the Championship last season, but they have been very strong at home.",
+      "Liverpool had a lot of chances. Early in the match, Hull's goalkeeper, Konstantinos Tzolakis, made a great save from Alexander Isak, and later Isak hit the crossbar with a header. Then, in stoppage time, Dominik Szoboszlai took a corner and Alexis Mac Allister scored with a header, so Liverpool led 1-0 at half-time.",
+      "After about an hour, the Liverpool defender Joe Gomez was off the pitch for treatment. At that moment, Sorba Thomas crossed the ball from the left, and the Hull defender John Egan scored from close range. It was his first Premier League goal since July 2020!",
+      "Hull, nicknamed the Tigers, have now played 9 home games in the Premier League this season, and they haven't lost any of them. They are 8th in the table. Liverpool are 4th, only 5 points ahead."
+    ],
+    "keywords": [
+      [
+        "came up",
+        "ont été promus"
+      ],
+      [
+        "save",
+        "arrêt (du gardien)"
+      ],
+      [
+        "crossbar",
+        "barre transversale"
+      ],
+      [
+        "header",
+        "tête"
+      ],
+      [
+        "stoppage time",
+        "temps additionnel"
+      ],
+      [
+        "led",
+        "menaient"
+      ],
+      [
+        "treatment",
+        "soins"
+      ],
+      [
+        "crossed",
+        "a centré"
+      ],
+      [
+        "close range",
+        "bout portant"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Who scored Hull's goal?",
+        "options": [
+          "Alexis Mac Allister",
+          "John Egan",
+          "Sorba Thomas"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why was Joe Gomez off the pitch when Hull scored?",
+        "options": [
+          "He had a red card",
+          "He was too tired",
+          "He was getting treatment"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Where are Hull in the Premier League table?",
+        "options": [
+          "8th",
+          "4th",
+          "1st"
+        ],
+        "answer": 0
+      }
+    ],
+    "turn": "Your turn! You are a Hull fan at the MKM Stadium. Tell a friend about the match in 2 or 3 sentences. Start like this: “When Egan scored, I … The best player was … because …”",
+    "sources": [
+      {
+        "name": "Liverpool FC (England)",
+        "date": "26 December 2026",
+        "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day"
+      },
+      {
+        "name": "Opta Analyst (England)",
+        "date": "26 December 2026",
+        "url": "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026"
       }
     ]
   }
