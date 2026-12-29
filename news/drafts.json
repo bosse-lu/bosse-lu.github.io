@@ -1,1 +1,99 @@
-[]
+[
+  {
+    "id": "2026-12-29-curiosity-record",
+    "date": "2026-12-29",
+    "level": "4e",
+    "topic": "Space",
+    "country": "USA",
+    "flag": "usa",
+    "emoji": "🤖",
+    "title": "Curiosity breaks a record on Mars!",
+    "lead": "NASA's Curiosity rover has now worked on Mars for longer than any other robot.",
+    "body": [
+      "Curiosity is a robot on Mars. It is as big as a car and it has 6 wheels. It landed on 6 August 2012, in a big crater called Gale Crater. At first, NASA planned a mission of only 2 years… but the rover is still working today!",
+      "On 23 December 2026, Curiosity broke a record. A day on Mars is called a \"sol\", and it lasts 24 hours and 39 minutes. Curiosity has worked for 5,112 sols: that is one more than Opportunity, another NASA rover. Opportunity's mission ended in 2018.",
+      "Since 2012, Curiosity has driven almost 38 kilometres. It has also climbed a mountain called Mount Sharp, because scientists want to know if Mars had good conditions for tiny life forms a long time ago.",
+      "To celebrate, Curiosity took a selfie with its long arm. It is its first selfie since 2021! A rover driver said that Curiosity is \"still collecting valuable science data\"."
+    ],
+    "keywords": [
+      [
+        "landed",
+        "a atterri"
+      ],
+      [
+        "crater",
+        "cratère"
+      ],
+      [
+        "still",
+        "toujours"
+      ],
+      [
+        "broke a record",
+        "a battu un record"
+      ],
+      [
+        "lasts",
+        "dure"
+      ],
+      [
+        "driven",
+        "parcouru"
+      ],
+      [
+        "climbed",
+        "a escaladé"
+      ],
+      [
+        "tiny life forms",
+        "minuscules formes de vie"
+      ],
+      [
+        "celebrate",
+        "fêter"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "When did Curiosity land on Mars?",
+        "options": [
+          "On 6 August 2012",
+          "On 23 December 2026",
+          "In 2018"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How long is a day on Mars?",
+        "options": [
+          "Exactly 24 hours",
+          "24 hours and 39 minutes",
+          "2 years"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did Curiosity do to celebrate its record?",
+        "options": [
+          "It climbed Mount Sharp",
+          "It called Opportunity",
+          "It took a selfie"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Imagine you are Curiosity. Write 3 sentences about your life on Mars with the present perfect. Start with: \"I have been on Mars since 2012. I have…\"",
+    "sources": [
+      {
+        "name": "NASA (USA)",
+        "date": "23 December 2026",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+        "name": "Popular Science (USA)",
+        "date": "23 December 2026",
+        "url": "https://www.popsci.com/science/nasa-curiosity-mars-rover-longest-mission/"
+      }
+    ]
+  }
+]
