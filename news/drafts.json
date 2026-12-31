@@ -95,5 +95,102 @@
         "url": "https://www.popsci.com/science/nasa-curiosity-mars-rover-longest-mission/"
       }
     ]
+  },
+  {
+    "id": "2026-12-31-sydney-hobart-race",
+    "date": "2026-12-31",
+    "level": "5e · 4e",
+    "topic": "Sport",
+    "country": "Australia",
+    "flag": "australia",
+    "emoji": "⛵",
+    "title": "A big boat wins a big race in Australia!",
+    "lead": "The giant yacht Tribeca Loyal was the first boat to finish the famous Sydney to Hobart race.",
+    "body": [
+      "Every year on 26 December, the day after Christmas, sailors leave Sydney Harbour in Australia. They race to Hobart, a city on the island of Tasmania. The race is 1,163 kilometres long! This year, 91 boats started.",
+      "The first boat to arrive was Tribeca Loyal, a giant yacht called a supermaxi. It is 30 metres long. Its skipper, Anthony Bell, and his crew arrived in Hobart on 28 December, after 2 days, 5 hours and 46 minutes at sea.",
+      "The race was not easy. On the first night, there were storms. Then the wind was very weak, so the boats were often slow. Tribeca Loyal also had a torn sail, but the crew didn't give up. Their rival, InfoTrack, arrived about 1 hour and a half later.",
+      "It is the 6th victory for this boat. It has had different names: last year, it won as Master Lock Comanche! Anthony Bell was very happy: \"that's the way to win,\" he said."
+    ],
+    "keywords": [
+      [
+        "sailors",
+        "marins"
+      ],
+      [
+        "Harbour",
+        "port"
+      ],
+      [
+        "skipper",
+        "skipper (chef de bord)"
+      ],
+      [
+        "crew",
+        "équipage"
+      ],
+      [
+        "at sea",
+        "en mer"
+      ],
+      [
+        "storms",
+        "tempêtes"
+      ],
+      [
+        "weak",
+        "faible"
+      ],
+      [
+        "torn",
+        "déchirée"
+      ],
+      [
+        "give up",
+        "abandonner"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "Where does the race finish?",
+        "options": [
+          "In Sydney",
+          "In Hobart",
+          "In Auckland"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How long did Tribeca Loyal take to finish the race?",
+        "options": [
+          "5 hours and 46 minutes",
+          "26 days",
+          "2 days, 5 hours and 46 minutes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What happened on the first night?",
+        "options": [
+          "The crew got lost",
+          "There were storms",
+          "The boat changed its name"
+        ],
+        "answer": 1
+      }
+    ],
+    "turn": "Imagine you are in the crew of Tribeca Loyal. Write 3 or 4 sentences about your race with the preterite. Start with: \"On 26 December, we left Sydney. On the first night…\"",
+    "sources": [
+      {
+        "name": "AP / ABC News (USA)",
+        "date": "28 December 2026",
+        "url": "https://abcnews.com/Sports/wireStory/tribeca-loyal-wins-line-honors-81st-sydney-hobart-139205214"
+      },
+      {
+        "name": "AAP / InDaily (Australia)",
+        "date": "29 December 2026",
+        "url": "https://www.indailysa.com.au/news/just-in/2026/12/29/tribeca-loyal-sydney-to-hobart-win"
+      }
+    ]
   }
 ]
