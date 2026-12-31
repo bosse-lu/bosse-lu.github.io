@@ -91,5 +91,98 @@
         "url": "https://malaymail.com/amp/news/sports/2026/12/28/im-back-joao-pedro-hits-hat-trick-for-chelsea-on-first-start-since-october-then-limps-off/248691"
       }
     ]
+  },
+  {
+    "id": "2026-12-31-liverpool-comeback-villa",
+    "date": "2026-12-31",
+    "level": "4e",
+    "topic": "Premier League",
+    "country": "England",
+    "flag": "england",
+    "emoji": "🔥",
+    "title": "From 2-0 down to 5-2! Liverpool's great comeback at Villa",
+    "lead": "Liverpool lost 2-0 after 26 minutes at Aston Villa, but they scored 5 goals and won 5-2.",
+    "body": [
+      "On Wednesday 30 December 2026, Liverpool played away at Aston Villa in the Premier League. Villa had a great start. Pau Torres scored after 21 minutes, then John McGinn scored a penalty in the 26th minute. It was 2-0!",
+      "But in the 40th minute, Villa defender Tyrone Mings made a dangerous tackle on Alexis Mac Allister. The referee watched the video and gave him a red card, so Villa played with only 10 players.",
+      "Just before half-time, young midfielder Trey Nyoni scored for Liverpool. In the second half, Mac Allister made it 2-2. Then Federico Chiesa came on as a substitute and he scored with his first touch! Lewis Koumas and Florian Wirtz added two more goals at the end. Final score: 2-5.",
+      "Villa had not lost for 13 games, but their unbeaten run has now ended. Liverpool have finished 2026 in the top 4 of the table."
+    ],
+    "keywords": [
+      [
+        "penalty",
+        "penalty (tir de réparation)"
+      ],
+      [
+        "defender",
+        "défenseur"
+      ],
+      [
+        "tackle",
+        "tacle"
+      ],
+      [
+        "red card",
+        "carton rouge"
+      ],
+      [
+        "midfielder",
+        "milieu de terrain"
+      ],
+      [
+        "substitute",
+        "remplaçant"
+      ],
+      [
+        "first touch",
+        "premier ballon touché"
+      ],
+      [
+        "unbeaten run",
+        "série d'invincibilité"
+      ]
+    ],
+    "questions": [
+      {
+        "q": "What was the score after 26 minutes?",
+        "options": [
+          "Villa 2-0 Liverpool",
+          "Villa 0-2 Liverpool",
+          "Villa 1-1 Liverpool"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why did Tyrone Mings get a red card?",
+        "options": [
+          "He hit the referee",
+          "He made a dangerous tackle",
+          "He touched the ball with his hand"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who scored with his first touch?",
+        "options": [
+          "Trey Nyoni",
+          "Florian Wirtz",
+          "Federico Chiesa"
+        ],
+        "answer": 2
+      }
+    ],
+    "turn": "Imagine you are a Liverpool fan at the match. Tell a friend what happened: \"At half-time I was sad, but then…\"",
+    "sources": [
+      {
+        "name": "Sky Sports (UK)",
+        "date": "30 December 2026",
+        "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614"
+      },
+      {
+        "name": "ESPN (UK)",
+        "date": "30 December 2026",
+        "url": "https://www.espn.co.uk/football/report/_/gameId/401879194"
+      }
+    ]
   }
 ]
